@@ -1,5 +1,5 @@
 {
-"count": 2163,
+"count": 2164,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -12399,6 +12399,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://github.com/tlcheah2/stoic-quote-lambda-public-api",
+        "Category": "Personality"
+    },
+    {
+        "API": "Taro's Tarot Card Data",
+        "Description": "Tarot card API: all 78 cards with filters, one card by id or a random draw. Meanings, keywords, yes or no answers, astrology, public-domain images",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://tarostarot.com/tarot-card-data",
         "Category": "Personality"
     },
     {
