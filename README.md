@@ -1093,6 +1093,7 @@
 | [SeatGeek](https://platform.seatgeek.com/) | Search events, venues and performers | `apiKey` | Unknown |
 | [Things To Do](https://thingstodoapi.com) | Search local events in plain words: concerts, comedy, pop-ups, markets and classes, with times, venues and prices | No | Yes |
 | [Ticketmaster](https://developer.ticketmaster.com/products-and-docs/apis/getting-started/) | Search events, attractions, or venues | `apiKey` | Unknown |
+| [VenuNite](https://venunite.com) | U.S. local events by city or radius, with source links and cursor pagination; limited free trial, paid ongoing access | `apiKey` | No |
 
 **[⬆ Back to Index](#index)**
 
