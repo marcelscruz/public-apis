@@ -1,5 +1,5 @@
 {
-"count": 2164,
+"count": 2165,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6319,6 +6319,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://emailvalidation.io/email-validation-api/",
+        "Category": "Email"
+    },
+    {
+        "API": "Emailverifier",
+        "Description": "Email verification API for deliverability, disposable and temp-mail detection, role addresses and typo suggestions",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://emailverifier.dev",
         "Category": "Email"
     },
     {
