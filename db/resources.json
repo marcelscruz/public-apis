@@ -1,5 +1,5 @@
 {
-"count": 2162,
+"count": 2163,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -559,6 +559,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://teamorouter.com",
+        "Category": "AI"
+    },
+    {
+        "API": "TokenCalc AI",
+        "Description": "Public REST endpoints for LLM token pricing JSON (/api/price-index), live Claude/OpenAI latency probes (/api/status), and dynamic SVG/JSON cost badges",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://tokencalcai.com/api-docs",
         "Category": "AI"
     },
     {
