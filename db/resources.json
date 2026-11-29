@@ -1,5 +1,5 @@
 {
-"count": 2178,
+"count": 2179,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -10887,6 +10887,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://rrmacademy.org/connect/",
+        "Category": "Health"
+    },
+    {
+        "API": "US RN Labor Market",
+        "Description": "US registered nurse (RN) wages, employment and job outlook by state and metro area from official BLS OEWS May 2025 data. Free, keyless, CORS, OpenAPI 3.1",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://roundlyhq.com/data/api/",
         "Category": "Health"
     },
     {
