@@ -1,5 +1,5 @@
 {
-"count": 2177,
+"count": 2178,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7271,6 +7271,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://eunormia.com",
+        "Category": "Finance"
+    },
+    {
+        "API": "Fear Gauge by Trifecta Signals",
+        "Description": "Daily close-based stock market sentiment gauge (0-100) as free JSON",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://github.com/trifectasignals/fear-gauge-feed",
         "Category": "Finance"
     },
     {
