@@ -1113,6 +1113,7 @@
 | [AlphaSMO](https://alphasmo.com) | SEC 13F institutional holdings, Form 4 insider trading, and smart money convergence signals. Free anonymous tier, no signup required | No | Yes |
 | [AlQANAAS Gold Data](https://alqanaas.com) | Live XAUUSD, country gold prices, and weekly gold research in JSON and CSV | No | Yes |
 | [APIllow](https://apillow.co) | Zillow property data with 50+ fields per listing | `apiKey` | Yes |
+| [Apiwren Yahoo Finance Turbo](https://apiwren.com/yahoo-finance-api) | Yahoo Finance quotes, charts, fundamentals, options, holders, SEC filings, screeners, earnings calendars and news as JSON | `apiKey` | Yes |
 | [ArgentoFX](https://fastapiproject-1-eziw.onrender.com/docs) | Real-time foreign exchange rates for Argentina | No | Yes |
 | [Banco do Brasil](https://developers.bb.com.br) | All Banco do Brasil financial transaction APIs | `OAuth` | Yes |
 | [Bargo Congress Trades](https://www.bargo.ai/free-apis/congress) | U.S. Congress STOCK Act stock trades with per-trade performance | No | Yes |
