@@ -1,5 +1,5 @@
 {
-"count": 2169,
+"count": 2170,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -9359,6 +9359,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://ipgeolocation.io/",
+        "Category": "Geocoding"
+    },
+    {
+        "API": "IPIDB",
+        "Description": "IP geolocation, ASN, blacklist and MAC vendor lookup",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://ipidb.com",
         "Category": "Geocoding"
     },
     {
