@@ -1,5 +1,5 @@
 {
-"count": 2171,
+"count": 2172,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -11399,6 +11399,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://phish.in/api-docs",
+        "Category": "Music"
+    },
+    {
+        "API": "PlayScan",
+        "Description": "Convert photos, scans and PDFs of printed sheet music to MusicXML, MXL and MIDI (optical music recognition)",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://developer.playscan.app",
         "Category": "Music"
     },
     {
