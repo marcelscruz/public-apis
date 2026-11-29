@@ -1,5 +1,5 @@
 {
-"count": 2165,
+"count": 2166,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6991,6 +6991,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://developer.ticketmaster.com/products-and-docs/apis/getting-started/",
+        "Category": "Events"
+    },
+    {
+        "API": "VenuNite",
+        "Description": "U.S. local events by city or radius, with source links and cursor pagination; limited free trial, paid ongoing access",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://venunite.com",
         "Category": "Events"
     },
     {
