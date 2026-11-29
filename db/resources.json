@@ -1,5 +1,5 @@
 {
-"count": 2173,
+"count": 2174,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -15143,6 +15143,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://sportsapi365.com",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "Sports Data Platform",
+        "Description": "Historical football standings (1938-2026), match statistics and closing odds archive via OpenAPI 3.1",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://sportsdataplatform.me/docs",
         "Category": "Sports & Fitness"
     },
     {
