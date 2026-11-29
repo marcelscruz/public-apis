@@ -1,5 +1,5 @@
 {
-"count": 2174,
+"count": 2175,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -8607,6 +8607,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://playerdb.co/",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "PokeInvest",
+        "Description": "Pokémon card prices from real sales by grade, PSA populations and a card scanner",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://www.pokeinvest.io/data-api",
         "Category": "Games & Comics"
     },
     {
