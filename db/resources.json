@@ -1,5 +1,5 @@
 {
-"count": 2168,
+"count": 2169,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -16983,6 +16983,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://transcript-yt.com",
+        "Category": "Video"
+    },
+    {
+        "API": "TubePull",
+        "Description": "Turn public video URLs from YouTube, TikTok, Instagram, X, Reddit and 9 more platforms into MP4 (up to 4K) or MP3 files on signed links",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://tubepull.com/developers",
         "Category": "Video"
     },
     {
