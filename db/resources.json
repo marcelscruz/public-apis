@@ -1,5 +1,5 @@
 {
-"count": 2176,
+"count": 2177,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -16495,6 +16495,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://helipaddy.com/api/",
+        "Category": "Vehicle"
+    },
+    {
+        "API": "Karoto",
+        "Description": "Used car valuations, de-duplicated listings, import costs and market data for France and Germany",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://karoto.fr/data",
         "Category": "Vehicle"
     },
     {
