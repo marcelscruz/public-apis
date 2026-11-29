@@ -1,5 +1,5 @@
 {
-"count": 2167,
+"count": 2168,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2431,6 +2431,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://www.lectserve.com",
+        "Category": "Calendar"
+    },
+    {
+        "API": "Moed",
+        "Description": "Shabbat candle lighting and Havdalah times, zmanim and Jewish holidays by city, as JSON and iCal",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://moedcal.com/en/widget/",
         "Category": "Calendar"
     },
     {
