@@ -1,5 +1,5 @@
 {
-"count": 2166,
+"count": 2167,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7495,6 +7495,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://docs.data.nasdaq.com/",
+        "Category": "Finance"
+    },
+    {
+        "API": "OAIO",
+        "Description": "Live market sentiment scores (0-100) for stocks and cryptocurrencies",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://oaio.io/developers",
         "Category": "Finance"
     },
     {
