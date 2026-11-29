@@ -1,5 +1,5 @@
 {
-"count": 2175,
+"count": 2176,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -13999,6 +13999,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://shopify.dev/docs/api",
+        "Category": "Shopping"
+    },
+    {
+        "API": "Shopify Products",
+        "Description": "Product catalogue, variants, prices and stock for any Shopify storefront, up to 100 products a call",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://rapidapi.com/luzivanlt/api/shopify-product-scraper3",
         "Category": "Shopping"
     },
     {
