@@ -1,5 +1,5 @@
 {
-"count": 2172,
+"count": 2173,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2071,6 +2071,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://developers.google.com/analytics/",
+        "Category": "Business"
+    },
+    {
+        "API": "Google Trends Explore",
+        "Description": "Unofficial Google Trends data as JSON: interest over time, interest by region and related queries for up to 5 compared terms, any country",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/librevlad/api/google-trends-explore",
         "Category": "Business"
     },
     {
