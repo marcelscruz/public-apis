@@ -4163,7 +4163,7 @@
     },
     {
         "API": "cloro",
-        "Description": "Google and Bing results with the AI Overview, and ChatGPT, Google AI Mode, Bing AI Mode and Gemini answers with their cited sources, by country",
+        "Description": "Google and Bing results with the AI Overview, and ChatGPT, Google AI Mode, Bing AI Mode, Gemini and Meta AI answers with their cited sources, by country",
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://cloro.dev",
