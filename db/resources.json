@@ -1,5 +1,5 @@
 {
-"count": 2170,
+"count": 2171,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -15023,6 +15023,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://pinnradar.com",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "PitchAPI",
+        "Description": "Football data: 77 leagues, shots with xG, lineups, momentum and per-half player stats",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://pitchapi.dev",
         "Category": "Sports & Fitness"
     },
     {
