@@ -2244,6 +2244,7 @@
 | [Sportmonks Cricket](https://docs.sportmonks.com/cricket/) | Live cricket score, player statistics and fantasy API | `apiKey` | Unknown |
 | [Sportmonks Football](https://docs.sportmonks.com/football/) | Football score/schedule, news api, tv channels, stats, history, display standing e.g. epl, la liga | `apiKey` | Unknown |
 | [Sports API (Tennis / Cricket / Soccer)](https://sportsapi365.com) | The best sports API for tennis, cricket and soccer live scores, fixtures, results, stats, match data, odds and predictions | `apiKey` | Yes |
+| [Sports Data Platform](https://sportsdataplatform.me/docs) | Historical football standings (1938-2026), match statistics and closing odds archive via OpenAPI 3.1 | `apiKey` | No |
 | [SportScore](https://sportscore.com/developers/api/) | Live scores, fixtures, standings, and top scorers for football, basketball, cricket, and tennis | No | Yes |
 | [SportsDataIO](https://sportsdata.io/) | Get sports data from all over the world | `apiKey` | Unknown |
 | [SportStatsAPI](https://sportstatsapi.com/) | Live scores, fixtures, standings and historical data across 10 sports; free tier: 300 requests/day | `apiKey` | Unknown |
