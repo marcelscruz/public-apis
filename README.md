@@ -1692,6 +1692,7 @@
 | [Musixmatch](https://www.musixmatch.com/pro/api/) | Access lyrics, subtitles and music data | `apiKey` | Yes |
 | [Openwhyd](https://openwhyd.github.io/openwhyd/API) | Download curated playlists of streaming tracks (YouTube, SoundCloud, etc...) | No | No |
 | [Phishin](https://phish.in/api-docs) | A web-based archive of legal live audio recordings of the improvisational rock band Phish | `apiKey` | No |
+| [PlayScan](https://developer.playscan.app) | Convert photos, scans and PDFs of printed sheet music to MusicXML, MXL and MIDI (optical music recognition) | `apiKey` | No |
 | [Radio Browser](https://api.radio-browser.info/) | List of internet radio stations | No | Yes |
 | [Songkick](https://www.songkick.com/developer/) | Music Events | `apiKey` | Unknown |
 | [Songlink / Odesli](https://www.notion.so/API-d0ebe08a5e304a55928405eb682f6741) | Get all the services on which a song is available | `apiKey` | Yes |
