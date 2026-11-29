@@ -2515,6 +2515,7 @@
 | [Transcript Dock](https://www.transcriptdock.com) | Transcripts from YouTube, TikTok and Instagram links or uploaded media, with timed segments and SRT, VTT, JSON and TXT exports | `apiKey` | No |
 | [TranscriptAPI](https://transcriptapi.com) | YouTube video transcripts as JSON with timestamps, search and playlist endpoints | `apiKey` | Unknown |
 | [TranscriptYT](https://transcript-yt.com) | YouTube transcripts as JSON, text, SRT or VTT, with playlist, channel, search and translation endpoints, plus an MCP server | `apiKey` | Yes |
+| [TubePull](https://tubepull.com/developers) | Turn public video URLs from YouTube, TikTok, Instagram, X, Reddit and 9 more platforms into MP4 (up to 4K) or MP3 files on signed links | `apiKey` | No |
 | [TVDB](https://thetvdb.com/api-information) | Television data | `apiKey` | Unknown |
 | [TVMaze](https://www.tvmaze.com/api) | TV Show Data | No | Unknown |
 | [uNoGS](https://rapidapi.com/unogs/api/unogsng) | Unofficial Netflix Online Global Search, Search all netflix regions in one place | `apiKey` | Yes |
