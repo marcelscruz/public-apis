@@ -1,5 +1,5 @@
 {
-"count": 2182,
+"count": 2183,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -375,6 +375,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://messengerx.rtfd.io",
+        "Category": "AI"
+    },
+    {
+        "API": "Morse",
+        "Description": "OpenAI- and Anthropic-compatible API for 80+ models, uncensored ones included. Pay-as-you-go, and Morse stores no prompt and no reply",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://trymorse.ai/inference",
         "Category": "AI"
     },
     {
