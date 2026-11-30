@@ -1,5 +1,5 @@
 {
-"count": 2186,
+"count": 2187,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -623,6 +623,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://uberllm.dev",
+        "Category": "AI"
+    },
+    {
+        "API": "Unchain",
+        "Description": "OpenAI-compatible chat completions API for one uncensored model, with streaming and tool calls. Pay-as-you-go",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://unchain-ai.com",
         "Category": "AI"
     },
     {
