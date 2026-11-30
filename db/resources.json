@@ -1,5 +1,5 @@
 {
-"count": 2188,
+"count": 2189,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -271,6 +271,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://hop-base.com",
+        "Category": "AI"
+    },
+    {
+        "API": "HumanShot GEO Probe",
+        "Description": "Regional ChatGPT web search with source links (South Korea, Japan, US). POST /v1/chat costs 0.06 USDC per call via x402 on Solana mainnet.",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://humanshot.dev/",
         "Category": "AI"
     },
     {
