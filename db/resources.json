@@ -1,5 +1,5 @@
 {
-"count": 2184,
+"count": 2185,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -4399,6 +4399,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://fluentedi.com",
+        "Category": "Development"
+    },
+    {
+        "API": "flypod",
+        "Description": "Publish a static site, Markdown or one HTML file at an HTTPS link with one POST and no signup; also a CLI and a remote MCP server",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://flypod.dev",
         "Category": "Development"
     },
     {
