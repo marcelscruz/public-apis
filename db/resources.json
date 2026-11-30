@@ -1,5 +1,5 @@
 {
-"count": 2179,
+"count": 2180,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -79,6 +79,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apimodels.app",
+        "Category": "AI"
+    },
+    {
+        "API": "AssetFeed",
+        "Description": "Embedding, reranking, OCR and AI text detection models behind one API key, plus market data over remote MCP",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://assetfeed.com",
         "Category": "AI"
     },
     {
