@@ -1979,6 +1979,7 @@
 | [ITIS](https://www.itis.gov/ws_description.html) | Integrated Taxonomic Information System | No | Unknown |
 | [Launch Library 2](https://thespacedevs.com/llapi) | Spaceflight launches and events database | No | Yes |
 | [Materials Platform for Data Science](https://mpds.io) | Curated experimental data for materials science | `apiKey` | No |
+| [Moon Phase](https://api.tasta.space/moon) | The Moon on any date: how much of it is lit, what the phase is called, a phase calendar and an SVG or PNG drawing of exactly that phase | No | Yes |
 | [Moonlora](https://moonlora.com) | Moon phases, illumination, moon signs, full/new moon dates (1900–2100), moonrise/moonset by coordinates | No | Yes |
 | [NASA](https://api.nasa.gov) | NASA data, including imagery | No | No |
 | [NASA ADS](https://ui.adsabs.harvard.edu/help/api/api-docs.html) | NASA Astrophysics Data System | `OAuth` | Yes |
