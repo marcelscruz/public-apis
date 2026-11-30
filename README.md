@@ -21,6 +21,13 @@
 </div>
 
 <br/>
+
+<div>
+    <p align="center"><a href="https://www.thordata.com/?ls=publicapis&lk=publicapis&ref=dr-pa&utm_source=public-apis-repo-readme&utm_medium=referral&utm_content=sponsored"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/thordata-dark-mode.svg" width="131px"><source media="(prefers-color-scheme: light)" srcset="./assets/thordata-light-mode.svg" width="131px"><img alt="Thordata logo" src="./assets/thordata-dark-mode.svg" width="131px"></picture></a></p>
+    <p align="center"><a href="https://www.thordata.com/?ls=publicapis&lk=publicapis&ref=dr-pa&utm_source=public-apis-repo-readme&utm_medium=referral&utm_content=sponsored">Thordata</a>: Scrap any webpage or search engine with built-in residential proxies across 190+ countries. Web Scraping API, Search API, and Web Unlocker — pay as you go.</p>
+</div>
+
+<br/>
 <!-- SPONSORS:END -->
 <br/>
 <hr/>
