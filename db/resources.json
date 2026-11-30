@@ -1,5 +1,5 @@
 {
-"count": 2187,
+"count": 2188,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -4071,6 +4071,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.autom.dev",
+        "Category": "Development"
+    },
+    {
+        "API": "AutoWP",
+        "Description": "WordPress content automation: AI writes, illustrates and publishes SEO-ready posts on a schedule, plus hosted sites and a remote MCP server",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://autowp.cloud",
         "Category": "Development"
     },
     {
