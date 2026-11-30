@@ -1,5 +1,5 @@
 {
-"count": 2185,
+"count": 2186,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14855,6 +14855,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://cricket-api.net",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "DataSports",
+        "Description": "Live scores, fixtures, lineups, statistics and standings for 25 sports, with a free tier of 100 requests a day",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://datasportsapi.com",
         "Category": "Sports & Fitness"
     },
     {
