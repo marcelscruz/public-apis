@@ -1,5 +1,5 @@
 {
-"count": 2181,
+"count": 2182,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -10927,6 +10927,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://vitality-fit.de/api/",
+        "Category": "Health"
+    },
+    {
+        "API": "Wellnizz",
+        "Description": "Free, EU-hosted API and MCP server that explains lab results, DNA files and wearable data, with trends across panels and a weekly action plan",
+        "Auth": "OAuth",
+        "Cors": "no",
+        "Link": "https://wellnizz.com",
         "Category": "Health"
     },
     {
