@@ -1,5 +1,5 @@
 {
-"count": 2183,
+"count": 2184,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -343,6 +343,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://kunavo.com",
+        "Category": "AI"
+    },
+    {
+        "API": "Latentide",
+        "Description": "Multi-model LLM API gateway: one key for OpenAI Chat Completions, OpenAI Responses and Anthropic Messages, pay as you go with public per-model prices",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://latentide.com",
         "Category": "AI"
     },
     {
