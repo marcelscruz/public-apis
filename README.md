@@ -134,6 +134,7 @@
 | [HiAPI](https://hiapi.ai) | Pay-as-you-go key for image, video, audio and text models (GPT Image, Seedance, Kling, Veo, DeepSeek), OpenAI-compatible text and async media task APIs | `apiKey` | No |
 | [HOL Registry Broker](https://hol.org/docs/registry-broker/) | Discovery API for AI agents & MCP servers (search, verify, UAID, chat) | `apiKey` | Yes |
 | [HopBase](https://hop-base.com) | Text, image and video models such as Claude, GPT, Gemini, DeepSeek and Qwen through one OpenAI-, Anthropic- and Gemini-compatible API | `apiKey` | Yes |
+| [HumanShot GEO Probe](https://humanshot.dev/) | Regional ChatGPT web search with source links (South Korea, Japan, US). POST /v1/chat costs 0.06 USDC per call via x402 on Solana mainnet. | No | No |
 | [Imagera](https://imagera.ai/developers) | One API key for 328 image, video and audio models plus 320+ language models on an OpenAI-compatible endpoint, paid from a prepaid balance | `apiKey` | Yes |
 | [Imagga](https://imagga.com/) | Image Recognition Solutions like Tagging, Visual Search, NSFW moderation | `apiKey` | Unknown |
 | [Inferdo](https://rapidapi.com/user/inferdo) | Computer Vision services like Facial detection, Image labeling, NSFW classification | `apiKey` | Unknown |
