@@ -1,5 +1,5 @@
 {
-"count": 2180,
+"count": 2181,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7183,6 +7183,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://borbur.net/developers/",
+        "Category": "Finance"
+    },
+    {
+        "API": "brapi",
+        "Description": "REST API for Brazilian financial market data: quotes, price history, dividends, fundamentals, funds and macro indicators",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://brapi.dev",
         "Category": "Finance"
     },
     {
