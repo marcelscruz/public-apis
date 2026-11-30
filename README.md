@@ -136,6 +136,7 @@
 | [Keen IO](https://keen.io/) | Data Analytics | `apiKey` | Unknown |
 | [Keenable](https://keenable.ai) | Web search and page fetch API for AI agents, backed by an independent web index | `apiKey` | Unknown |
 | [Kunavo](https://kunavo.com) | Prepaid AI model API with client key groups, per-key usage reporting and CSV cost exports | `apiKey` | Yes |
+| [Latentide](https://latentide.com) | Multi-model LLM API gateway: one key for OpenAI Chat Completions, OpenAI Responses and Anthropic Messages, pay as you go with public per-model prices | `apiKey` | No |
 | [LLMTR](https://llmtr.com) | OpenAI- and Anthropic-compatible LLM API gateway with one prepaid key for models from many vendors | `apiKey` | Unknown |
 | [Machinetutors](https://machinetutors.com/api/) | AI Solutions: Video/Image Classification & Tagging, NSFW, Icon/Image/Audio Search, NLP | `apiKey` | Yes |
 | [Magic Hour](https://magichour.ai/api) | Generate and edit AI videos, images, and audio through a self-serve REST API | `apiKey` | Yes |
