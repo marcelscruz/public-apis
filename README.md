@@ -1672,6 +1672,7 @@
 | [Parlel](https://parlel.com/search.md) | Open jobs, hiring companies and public profiles from an AI-native professional network | No | Yes |
 | [Reed](https://www.reed.co.uk/developers) | Job board aggregator | `apiKey` | Unknown |
 | [Reqbeat](https://reqbeat.com) | Hiring signals: search job postings by role and geo, subscribe to companies, and receive new reqs via webhook | `apiKey` | Unknown |
+| [Signalkin](https://rapidapi.com/signalkin/api/career-site-jobs-api-dach-tech-jobs-hiring-companies) | Open jobs and hiring companies from company career sites in Germany, Austria and Switzerland, filterable by technology and seniority | `apiKey` | Unknown |
 | [Techmap's Job Postings](https://jobdatafeeds.com/job-api) | API for International Job postings | `apiKey` | Unknown |
 | [The Jobs](https://thejobsapi.com) | US and Canada job listings from employer career sites, with search filters, full descriptions, apply links and a resumable change feed. | `apiKey` | No |
 | [The Muse](https://www.themuse.com/developers/api/v2) | Job board and company profiles | `apiKey` | Unknown |
