@@ -1,5 +1,5 @@
 {
-"count": 2194,
+"count": 2195,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7071,6 +7071,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://venunite.com",
+        "Category": "Events"
+    },
+    {
+        "API": "What's On Miami",
+        "Description": "Miami and Miami Beach events as JSON, each with what a typical hotel cost on its nights against a quiet night and how many hotels were sold out",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://whatsonmiami.com",
         "Category": "Events"
     },
     {
