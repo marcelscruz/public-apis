@@ -1,5 +1,5 @@
 {
-"count": 2193,
+"count": 2194,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14831,6 +14831,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.api-football.com/documentation-v3",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "Arbifold",
+        "Description": "Australian sports and racing odds: head to head, lines, totals, player props, each bookmaker's own same game multi price, closing prices and results",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://arbifold.com/api/",
         "Category": "Sports & Fitness"
     },
     {
