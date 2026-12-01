@@ -1,5 +1,5 @@
 {
-"count": 2190,
+"count": 2191,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7783,6 +7783,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://siliconfloor.com",
+        "Category": "Finance"
+    },
+    {
+        "API": "SLDX",
+        "Description": "Brazilian B3 stock quotes, dividends, fundamentals, FIIs, investment funds and exchange rates",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://api.sldx.com.br",
         "Category": "Finance"
     },
     {
