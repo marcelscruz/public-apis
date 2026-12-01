@@ -1631,6 +1631,7 @@
 | [Peptide Library](https://peptidelibrary.app/developers) | Peptide research profiles, cited studies and regulatory status, plus a vendor directory and current prices (free key) | No | Yes |
 | [Psychologie et Sérénité](https://psychologieetserenite.com/api) | French psychology articles metadata and validated psychological tests catalog | No | Yes |
 | [RRM Academy Research Library](https://rrmacademy.org/connect/) | Physician-curated restorative reproductive medicine research: endometriosis, PCOS, NaProTechnology, fertility awareness | `apiKey` | No |
+| [Seal GxP & FDA Regulatory API](https://seal.run/agents) | Free, keyless OpenAPI 3.1 and MCP server for FDA Form 483 citations, live FY2026 QMSR clauses, 1,608 warning letters, openFDA recalls, 503B sites and 116 GxP clauses | No | Yes |
 | [US RN Labor Market](https://roundlyhq.com/data/api/) | US registered nurse (RN) wages, employment and job outlook by state and metro area from official BLS OEWS May 2025 data. Free, keyless, CORS, OpenAPI 3.1 | No | Yes |
 | [Verified Supplement Data](https://verifiedsupplementdata.com) | Supplement dosing, form comparisons and drug-nutrient interactions with PubMed citations | No | Yes |
 | [Vitalityfit](https://vitality-fit.de/api/) | Current prices of medicines, supplements and care products from German online pharmacies and shops, by name, PZN or EAN | No | Yes |
