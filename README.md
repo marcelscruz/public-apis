@@ -1441,6 +1441,7 @@
 ### Open Data
 | API | Description | Auth | CORS |
 |---|---|---|---|
+| [APIFor](https://apifor.dev) | Postal codes, airports, World Bank indicators, LEI and 45 data services (tax, sanctions, holidays, weather) for many countries | `apiKey` | Yes |
 | [Archive.org](https://archive.readme.io/docs) | The Internet Archive | No | No |
 | [ArgentinaDatos](https://argentinadatos.com/) | Unofficial Argentinian data API | No | Yes |
 | [Black History Facts](https://www.blackhistoryapi.io/docs) | Contribute or search one of the largest black history fact databases on the web | `apiKey` | Yes |
