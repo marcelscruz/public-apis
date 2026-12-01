@@ -14938,7 +14938,7 @@
         "Category": "Sports & Fitness"
     },
     {
-        "API": "DataSports",
+        "API": "DataSportsAPI",
         "Description": "Live scores, fixtures, lineups, statistics and standings for 25 sports, with a free tier of 100 requests a day",
         "Auth": "apiKey",
         "Cors": "yes",
