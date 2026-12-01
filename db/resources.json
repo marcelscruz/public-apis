@@ -6990,7 +6990,7 @@
         "Description": "Calculators for home energy cost, lighting, air quality limits and GS1 barcode prefixes, in Swedish",
         "Auth": "",
         "Cors": "yes",
-        "Link": "https://smartatest.se/api",
+        "Link": "https://smartatest.se",
         "Category": "Environment"
     },
     {
