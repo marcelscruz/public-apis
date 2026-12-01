@@ -1,5 +1,5 @@
 {
-"count": 2193,
+"count": 2194,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -11223,6 +11223,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://reqbeat.com",
+        "Category": "Jobs"
+    },
+    {
+        "API": "Signalkin",
+        "Description": "Open jobs and hiring companies from company career sites in Germany, Austria and Switzerland, filterable by technology and seniority",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://rapidapi.com/signalkin/api/career-site-jobs-api-dach-tech-jobs-hiring-companies",
         "Category": "Jobs"
     },
     {
