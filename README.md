@@ -1113,6 +1113,7 @@
 | [Ticketmaster](https://developer.ticketmaster.com/products-and-docs/apis/getting-started/) | Search events, attractions, or venues | `apiKey` | Unknown |
 | [VenuNite](https://venunite.com) | U.S. local events by city or radius, with source links and cursor pagination; limited free trial, paid ongoing access | `apiKey` | No |
 | [What's On Miami](https://whatsonmiami.com) | Miami and Miami Beach events as JSON, each with what a typical hotel cost on its nights against a quiet night and how many hotels were sold out | No | Yes |
+| [What's On Vegas](https://whatsonvegas.com) | Las Vegas events and conventions as JSON, each with what a typical Strip hotel cost on its nights against a quiet night and how many resorts were sold out | No | Yes |
 
 **[⬆ Back to Index](#index)**
 
