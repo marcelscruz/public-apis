@@ -1,5 +1,5 @@
 {
-"count": 2189,
+"count": 2190,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -10951,6 +10951,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://rrmacademy.org/connect/",
+        "Category": "Health"
+    },
+    {
+        "API": "Seal GxP & FDA Regulatory API",
+        "Description": "Free, keyless OpenAPI 3.1 and MCP server for FDA Form 483 citations, live FY2026 QMSR clauses, 1,608 warning letters, openFDA recalls, 503B sites and 116 GxP clauses",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://seal.run/agents",
         "Category": "Health"
     },
     {
