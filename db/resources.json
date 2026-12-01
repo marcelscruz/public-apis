@@ -1,5 +1,5 @@
 {
-"count": 2196,
+"count": 2197,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -16639,6 +16639,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://censusev.com/api/v1",
+        "Category": "Vehicle"
+    },
+    {
+        "API": "GetFreeCarCheck",
+        "Description": "UK car reliability, MOT history, mileage, recalls, ULEZ and car tax",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://getfreecarcheck.co.uk/developers",
         "Category": "Vehicle"
     },
     {
