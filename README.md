@@ -1205,6 +1205,7 @@
 | [Seiche](https://seiche.info) | Free public funding, FX and capital-market evidence with source clocks | No | Yes |
 | [SiftingIO](https://sifting.io/) | Market data for stocks, forex, crypto, commodities and DEX | `apiKey` | Yes |
 | [Silicon Floor](https://siliconfloor.com) | Ownership, insider trades and filed fundamentals of listed AI and semiconductor companies, sourced from SEC and FINRA filings | No | No |
+| [SLDX](https://api.sldx.com.br) | Brazilian B3 stock quotes, dividends, fundamentals, FIIs, investment funds and exchange rates | `apiKey` | Yes |
 | [SmartAPI](https://smartapi.angelbroking.com/) | Gain access to set of <SmartAPI> and create end-to-end broking services | `apiKey` | Unknown |
 | [SmarterDividends](https://smarterdividends.com) | Free dividend data for U.S. stocks and ETFs: yield, payment history, ex-dividend calendar, raises and cuts, safety grades. JSON or CSV | No | Yes |
 | [Statistics of the World](https://statisticsoftheworld.com/api-docs) | GDP, population, inflation & 440+ indicators for 218 countries | No | Yes |
