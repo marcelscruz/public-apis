@@ -1227,6 +1227,7 @@
 | [xChangeApi](https://xchangeapi.com/) | Exchange rates & real time market data | `apiKey` | Yes |
 | [YNAB](https://api.youneedabudget.com/) | Budgeting & Planning | `OAuth` | Yes |
 | [Zoho Books](https://www.zoho.com/books/api/v3/) | Online accounting software, built for your business | `OAuth` | Unknown |
+| [2WinPower](https://2wpower.com) | iGaming market reference data on regulations, GGR taxes, local payment methods, slot metadata and wagering calculations | No | Unknown |
 
 **[⬆ Back to Index](#index)**
 
