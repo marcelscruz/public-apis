@@ -1,5 +1,5 @@
 {
-"count": 2195,
+"count": 2196,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2847,6 +2847,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://blockfrost.io/",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "Blokbay",
+        "Description": "Non-custodial crypto payment API: USDT, USDC, BTC, ETH and SOL paid straight to the merchant's wallet, 1% per payment, signed webhooks",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://blokbay.com/crypto-payment-gateway",
         "Category": "Cryptocurrency"
     },
     {
