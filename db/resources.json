@@ -1,5 +1,5 @@
 {
-"count": 2191,
+"count": 2192,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -13927,6 +13927,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.asin.dev",
+        "Category": "Shopping"
+    },
+    {
+        "API": "Banner & Booth",
+        "Description": "Trade show display catalog, booth plans, venue fire codes, order deadlines, artwork preflight and orders",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://docs.bannerandbooth.com/reference/api",
         "Category": "Shopping"
     },
     {
