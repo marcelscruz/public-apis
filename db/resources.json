@@ -1,5 +1,5 @@
 {
-"count": 2197,
+"count": 2193,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -1560,14 +1560,6 @@
         "Cors": "yes",
         "Link": "https://docs.warrant.dev/",
         "Category": "Authentication & Authorization"
-    },
-    {
-        "API": "Animica",
-        "Description": "Post-quantum proof-of-work L1 blockchain explorer REST API and node JSON-RPC, with OpenAPI and OpenRPC documents",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://explorer.animica.org",
-        "Category": "Blockchain"
     },
     {
         "API": "Bitquery",
@@ -4426,14 +4418,6 @@
         "Category": "Development"
     },
     {
-        "API": "FluentEDI",
-        "Description": "Deterministic tools for AI agents: X12 EDI, check digits, time, cron, JSON repair",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://fluentedi.com",
-        "Category": "Development"
-    },
-    {
         "API": "flypod",
         "Description": "Publish a static site, Markdown or one HTML file at an HTTPS link with one POST and no signup; also a CLI and a remote MCP server",
         "Auth": "",
@@ -7082,14 +7066,6 @@
         "Category": "Events"
     },
     {
-        "API": "What's On Miami",
-        "Description": "Miami and Miami Beach events as JSON, each with what a typical hotel cost on its nights against a quiet night and how many hotels were sold out",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://whatsonmiami.com",
-        "Category": "Events"
-    },
-    {
         "API": "Abstract VAT Validation",
         "Description": "Validate VAT numbers and return VAT rates. 100 free requests on signup",
         "Auth": "apiKey",
@@ -7607,14 +7583,6 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://oaio.io/developers",
-        "Category": "Finance"
-    },
-    {
-        "API": "OilPriceAPI",
-        "Description": "Crude oil, natural gas, refined product and marine fuel prices, each with its source timestamp",
-        "Auth": "apiKey",
-        "Cors": "yes",
-        "Link": "https://www.oilpriceapi.com",
         "Category": "Finance"
     },
     {
