@@ -1,5 +1,5 @@
 {
-"count": 2192,
+"count": 2193,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -12711,6 +12711,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://proweblook.com/whatsapp-number-checker",
+        "Category": "Phone"
+    },
+    {
+        "API": "SimGate",
+        "Description": "Send and receive SMS through your own Android phone and SIM: REST API, webhooks, bulk sending. Needs the SimGate app on the phone. Free plan: 250 SMS a month",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.simgate.app",
         "Category": "Phone"
     },
     {
