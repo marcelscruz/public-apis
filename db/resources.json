@@ -1,5 +1,5 @@
 {
-"count": 2196,
+"count": 2197,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -5919,6 +5919,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://docspring.com",
+        "Category": "Documents & Productivity"
+    },
+    {
+        "API": "Dynamic Document",
+        "Description": "Turn HTML, URLs, Markdown or templates plus JSON into PDFs and images; free tier, ZUGFeRD/XRechnung e-invoices on paid plans",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://dynamicdocumentapi.com",
         "Category": "Documents & Productivity"
     },
     {
