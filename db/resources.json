@@ -1,5 +1,5 @@
 {
-"count": 2194,
+"count": 2195,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -17471,6 +17471,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://openweathermap.org/api",
+        "Category": "Weather"
+    },
+    {
+        "API": "Ourea",
+        "Description": "Probabilistic US weather and snow forecasts from blended ensembles; no key for named places",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://oureawx.com/weather-api/",
         "Category": "Weather"
     },
     {
