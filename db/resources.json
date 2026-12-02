@@ -1,5 +1,5 @@
 {
-"count": 2195,
+"count": 2196,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2255,6 +2255,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://restosignals.com",
+        "Category": "Business"
+    },
+    {
+        "API": "Sirenic",
+        "Description": "French and European company data from official registers: search, filed accounts, officers, KYB files, sanctions screening, VAT and IBAN checks",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://api.sirenic.eu/en",
         "Category": "Business"
     },
     {
