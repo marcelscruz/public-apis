@@ -407,6 +407,7 @@
 | [ESA Vendors](https://esavendors.fyi) | Learning vendors that education funds reimburse | No | Yes |
 | [FalcoScan](https://falcoscan.com) | Data on 7,000+ AI products across 29 markets, with market scores and shut-down and acquisition records | `apiKey` | No |
 | [Fantastic Forms API](https://fantasticforms.com) | REST API for Fantastic Forms — a modern form builder SaaS. Programmatically create forms, list submissions, export data, and manage workspaces / team members | No | Yes |
+| [FoxAPIs](https://foxapis.com) | Company data from one key: Form D raises, layoff notices, executive changes, vendor risk. Free sample lists need no key | `apiKey` | No |
 | [Freelancer](https://developers.freelancer.com) | Hire freelancers to get work done | `OAuth` | Unknown |
 | [FuneralCompare](https://funeralcompare.fyi) | Funeral homes and cremation providers, compared by the fees they publish | No | Yes |
 | [Genaya](https://www.genaya.com) | Read and write a service business's appointments, clients, invoices, estimates, leads and tasks, with webhooks for new events | `apiKey` | No |
