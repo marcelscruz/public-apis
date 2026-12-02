@@ -2441,6 +2441,7 @@
 | [Uber](https://developer.uber.com/products) | Uber ride requests and price estimation | `OAuth` | Yes |
 | [Velib metropolis, Paris, France](https://www.velib-metropole.fr/donnees-open-data-gbfs-du-service-velib-metropole) | Velib Open Data API | No | No |
 | [Wander Atlas](https://wanderatlasguides.com/api/) | Hourly quiet and busy windows for 671 tourist attractions in 20 countries | No | Yes |
+| [Weeple Logistics](https://www.weeple.in/tools/api) | Free logistics calculators (CFT, CBM, volumetric and chargeable weight, truck freight, container loading, customs duty) and India pincode search | No | Yes |
 
 **[⬆ Back to Index](#index)**
 
