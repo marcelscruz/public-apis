@@ -1,5 +1,5 @@
 {
-"count": 2197,
+"count": 2198,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -11047,6 +11047,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.careerjet.com/partners/api/",
+        "Category": "Jobs"
+    },
+    {
+        "API": "Cerulean",
+        "Description": "Search luxury job openings by role, brand and location",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://ceruleanjobs.com/",
         "Category": "Jobs"
     },
     {
