@@ -2034,6 +2034,7 @@
 | [BinaryEdge](https://docs.binaryedge.io/api-v2.html) | Provide access to BinaryEdge 40fy scanning platform | `apiKey` | Yes |
 | [BitWarden](https://bitwarden.com/help/api/) | Best open-source password manager | `OAuth` | Unknown |
 | [Botd](https://github.com/fingerprintjs/botd) | Botd is a browser library for JavaScript bot detection | `apiKey` | Yes |
+| [Breach House](https://breach.house) | Search ransomware and breach posts from leak sites, with the source and discovery date of each post | `apiKey` | No |
 | [Bugcrowd](https://docs.bugcrowd.com/api/getting-started/) | Bugcrowd API for interacting and tracking the reported issues programmatically | `apiKey` | Unknown |
 | [Censys](https://search.censys.io/api) | Search engine for Internet connected host and devices | `apiKey` | No |
 | [CheckLeaked](https://checkleaked.cc/developers) | Data breach search by email, username, phone, domain, password or hash, with the source breach named | `apiKey` | Yes |
