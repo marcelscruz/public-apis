@@ -1907,6 +1907,7 @@
 | [DiOTP](https://diotp.diorbit.com) | Send and verify OTPs to Indian mobile numbers by SMS or WhatsApp in two REST calls, no DLT registration needed. 10 free test messages | `apiKey` | No |
 | [Fax for Agents](https://faxforagents.com) | Fax API, hosted MCP server and SDKs built so AI agents can send and receive faxes, with a free sandbox | `apiKey` | No |
 | [HumanCalls](https://humancalls.ai) | A trained person phones a US or Canadian business for your AI agent and returns typed answers, a summary, recording and transcript. REST API and MCP server | `apiKey` | No |
+| [InternationalCall.co](https://internationalcall.co/docs/api) | Free overseas bank/agency phone directory (1,734 lines, 113 countries), international dialing rules (241 destinations) and calling rates. OpenAPI 3.1 & MCP | No | Yes |
 | [MobileAPI](https://mobileapi.dev/docs/) | Smartphone, tablet, and wearable device specifications | `apiKey` | Yes |
 | [NumlookupAPI](https://numlookupapi.com) | Worldwide Phone Number Lookup & Verification API | `apiKey` | Yes |
 | [Phone Specification](https://github.com/azharimm/phone-specs-api) | Rest Api for Phone specifications | No | Yes |
@@ -1920,7 +1921,6 @@
 | [Veriphone](https://veriphone.io) | Phone number validation & carrier lookup | `apiKey` | Yes |
 
 **[⬆ Back to Index](#index)**
-
 ### Photography
 | API | Description | Auth | CORS |
 |---|---|---|---|
