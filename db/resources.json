@@ -1,5 +1,5 @@
 {
-"count": 2198,
+"count": 2199,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2063,6 +2063,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://fantasticforms.com",
+        "Category": "Business"
+    },
+    {
+        "API": "FoxAPIs",
+        "Description": "Company data from one key: Form D raises, layoff notices, executive changes, vendor risk. Free sample lists need no key",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://foxapis.com",
         "Category": "Business"
     },
     {
