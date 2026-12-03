@@ -1,5 +1,5 @@
 {
-"count": 2199,
+"count": 2200,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7015,6 +7015,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://srpenergy-api-client-python.readthedocs.io/en/latest/api.html",
+        "Category": "Environment"
+    },
+    {
+        "API": "strompreis-morgen.de",
+        "Description": "German (DE-LU) day-ahead electricity spot prices for today and tomorrow in 15-minute intervals, with the cheapest 1–4 hour windows",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://strompreis-morgen.de/",
         "Category": "Environment"
     },
     {
