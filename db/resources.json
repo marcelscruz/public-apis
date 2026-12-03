@@ -1,5 +1,5 @@
 {
-"count": 2207,
+"count": 2208,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -9463,6 +9463,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://ipapi.is",
+        "Category": "Geocoding"
+    },
+    {
+        "API": "IPCheckHQ",
+        "Description": "Free IP and ASN lookups with approximate location, ISP and network type, plus the caller's own IP, as JSON or plain text",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://ipcheckhq.com",
         "Category": "Geocoding"
     },
     {
