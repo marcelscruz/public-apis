@@ -1,5 +1,5 @@
 {
-"count": 2219,
+"count": 2220,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -4591,6 +4591,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://ghost.org/",
+        "Category": "Development"
+    },
+    {
+        "API": "GimmePage",
+        "Description": "Fetch public pages as HTML or Markdown with optional browser rendering and prepaid credits",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://gimmepage.com/",
         "Category": "Development"
     },
     {
