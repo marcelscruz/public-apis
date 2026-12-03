@@ -1,5 +1,5 @@
 {
-"count": 2205,
+"count": 2206,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -13543,6 +13543,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://github.com/fingerprintjs/botd",
+        "Category": "Security"
+    },
+    {
+        "API": "Breach House",
+        "Description": "Search ransomware and breach posts from leak sites, with the source and discovery date of each post",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://breach.house",
         "Category": "Security"
     },
     {
