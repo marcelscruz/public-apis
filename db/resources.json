@@ -1,5 +1,5 @@
 {
-"count": 2216,
+"count": 2217,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7087,6 +7087,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://www.eventbrite.com/platform/api/",
+        "Category": "Events"
+    },
+    {
+        "API": "LONG Events",
+        "Description": "Search events, schedules, artists and venues through REST or MCP. Free discovery, then pay per call over x402 or with an API key",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://long.events",
         "Category": "Events"
     },
     {
