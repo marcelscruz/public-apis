@@ -1,5 +1,5 @@
 {
-"count": 2215,
+"count": 2216,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2855,6 +2855,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.blockchain.com/api",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "Blockchain Academics",
+        "Description": "API of an independent crypto news, research, data and education publication. A free key gives 2,000 calls a month",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://blockchainacademics.com/crypto-api",
         "Category": "Cryptocurrency"
     },
     {
