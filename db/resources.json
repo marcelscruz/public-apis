@@ -1,5 +1,5 @@
 {
-"count": 2204,
+"count": 2205,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -13695,6 +13695,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://api.hackerone.com/",
+        "Category": "Security"
+    },
+    {
+        "API": "Have I Been Ransomed?",
+        "Description": "Check if an email, phone, username or domain appears in ransomware gang leaks, stealer logs or data breaches",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://haveibeenransom.com",
         "Category": "Security"
     },
     {
