@@ -1797,6 +1797,7 @@
 | [Edgepedia](https://www.edgepedia.org/) | Search and read Edgepedia, a free and growing encyclopedia with citations. No key. | No | Yes |
 | [ek litre](https://eklitre.pk/data/#h-api) | Pakistan's petrol, diesel and kerosene prices since 2006, with OGRA's line-by-line price build-up | No | Yes |
 | [Enigma Public](https://developers.enigma.com/docs) | Broadest collection of public data | `apiKey` | Yes |
+| [FAIR Appraisers](https://fairappraisers.org) | Read-only directory of 6,400+ U.S. art, antique and personal-property appraiser profiles, plus CC BY 4.0 fee benchmarks | No | No |
 | [French Address Search](https://geo.api.gouv.fr/adresse) | Address search via the French Government | No | Unknown |
 | [Generate Link Preview (including checking for malicious links)](https://apyhub.com/utility/link-preview) | Fetches metadata from any URL passed to it, including Open Graph tags. | `apiKey` | Yes |
 | [GENESIS](https://www.destatis.de/EN/Service/OpenData/api-webservice.html) | Federal Statistical Office Germany | `OAuth` | Unknown |
