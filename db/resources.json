@@ -1,5 +1,5 @@
 {
-"count": 2214,
+"count": 2215,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -17047,6 +17047,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://github.com/SpEcHiDe/IMDbOT",
+        "Category": "Video"
+    },
+    {
+        "API": "Importly",
+        "Description": "Turn a video, podcast or audio link into downloadable files, transcripts and metadata",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.importly.io",
         "Category": "Video"
     },
     {
