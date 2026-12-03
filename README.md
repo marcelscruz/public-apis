@@ -1049,6 +1049,7 @@
 | [Sweep Emails](https://sweepemails.com/) | Reliable email validation API with Free tier | `apiKey` | No |
 | [Temp Mail Agency](https://temp-mail.agency) | Free, zero-signup disposable email REST API with automatic OTP & link extraction across .com, .org.uk & .edu.pl pools | No | Yes |
 | [Tempboxy](https://tempboxy.com) | Free disposable .com and .edu.pl temporary email API with automatic OTP code extraction, attachment access and custom TTLs | No | Yes |
+| [TempMailo](https://tempmailo.co/api/) | Create temporary receive-only email addresses and read the mail they get as JSON, for sign-up and end-to-end tests. Free tier, signed webhooks included | `apiKey` | No |
 | [Temporary and Disposable emails API](https://apyhub.com/utility/boomlify-temp-mail) | This API provides temporary & disposable email addresses | `apiKey` | Yes |
 | [Trueguard](https://trueguard.io) | Trueguard offers API for detecting temporary emails, free-tier abusers and automated bots | `apiKey` | No |
 | [Zyntra](https://docs.zyntra.app/) | Unlimited e-mail inboxes with API access. Catch OTPs, reset links, and sign-up emails in test flows | `apiKey` | Unknown |
