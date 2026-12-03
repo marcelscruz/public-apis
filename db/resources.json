@@ -1,5 +1,5 @@
 {
-"count": 2211,
+"count": 2212,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7431,6 +7431,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://finfeedapi.com",
+        "Category": "Finance"
+    },
+    {
+        "API": "FinHot",
+        "Description": "Near-real-time bilingual financial news and market intelligence, hot topics, curated items, reports and event timelines",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://finhot.wangdada8208.xyz/en/agent",
         "Category": "Finance"
     },
     {
