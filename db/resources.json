@@ -1,5 +1,5 @@
 {
-"count": 2210,
+"count": 2211,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -13631,6 +13631,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://compliapi.com",
+        "Category": "Security"
+    },
+    {
+        "API": "cve.day",
+        "Description": "Public vulnerability records merged from the CVE List, NVD, GitHub Advisories, OSV, CISA KEV and EPSS, with semantic search",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://cve.day",
         "Category": "Security"
     },
     {
