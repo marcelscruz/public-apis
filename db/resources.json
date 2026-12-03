@@ -1,5 +1,5 @@
 {
-"count": 2213,
+"count": 2214,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -12743,6 +12743,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://cloudmersive.com/phone-number-validation-API",
+        "Category": "Phone"
+    },
+    {
+        "API": "DiOTP",
+        "Description": "Send and verify OTPs to Indian mobile numbers by SMS or WhatsApp in two REST calls, no DLT registration needed. 10 free test messages",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://diotp.diorbit.com",
         "Category": "Phone"
     },
     {
