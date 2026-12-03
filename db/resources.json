@@ -1,5 +1,5 @@
 {
-"count": 2218,
+"count": 2219,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -1951,6 +1951,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.arvancloud.ir/en/dev/sdk",
+        "Category": "Business"
+    },
+    {
+        "API": "BestAffiliatePrograms.cc",
+        "Description": "Verified affiliate program directory API covering 6,500+ programs with commission, cookie window and modelled value",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://bestaffiliateprograms.cc/developers",
         "Category": "Business"
     },
     {
