@@ -1,5 +1,5 @@
 {
-"count": 2217,
+"count": 2218,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6727,6 +6727,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://tempboxy.com",
+        "Category": "Email"
+    },
+    {
+        "API": "TempMailo",
+        "Description": "Create temporary receive-only email addresses and read the mail they get as JSON, for sign-up and end-to-end tests. Free tier, signed webhooks included",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://tempmailo.co/api/",
         "Category": "Email"
     },
     {
