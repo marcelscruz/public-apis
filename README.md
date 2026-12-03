@@ -181,6 +181,7 @@
 | [TrustedRouter](https://trustedrouter.com) | OpenAI-compatible LLM API gateway that routes requests to models from many vendors through one API key | `apiKey` | Yes |
 | [UberLLM](https://uberllm.dev) | OpenAI- and Anthropic-compatible API for GPT, Claude, Gemini, DeepSeek and uncensored models plus image, video and music, billed at provider cost | `apiKey` | Yes |
 | [Unchain](https://unchain-ai.com) | OpenAI-compatible chat completions API for one uncensored model, with streaming and tool calls. Pay-as-you-go | `apiKey` | No |
+| [UncensoredLabs](https://uncensoredlabs.dev) | OpenAI- and Anthropic-compatible API for standard and abliterated models with zero prompt retention | `apiKey` | Yes |
 | [UnoRouter](https://unorouter.com) | OpenAI compatible gateway with one key for every major model provider, automatic failover and a free tier | `apiKey` | Yes |
 | [Unplugg](https://unplu.gg/test_api.html) | Forecasting API for timeseries data | `apiKey` | Unknown |
 | [UpRes](https://upres.ai) | Image, video and speech restoration up to 8K through a self-serve REST API | `apiKey` | No |
