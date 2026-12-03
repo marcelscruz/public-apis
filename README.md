@@ -530,6 +530,7 @@
 | [BlackForge](https://blackforge.so) | Order book depth, resting-liquidity lifetimes and taker buy/sell flow for ~11,800 pairs on 9 spot exchanges, per 5-minute window | `apiKey` | No |
 | [BlockBee](https://docs.blockbee.io/) | Cryptocurrency Payment Processor | `apiKey` | Unknown |
 | [Blockchain](https://www.blockchain.com/api) | Bitcoin Payment, Wallet & Transaction Data | `apiKey` | Unknown |
+| [Blockchain Academics](https://blockchainacademics.com/crypto-api) | API of an independent crypto news, research, data and education publication. A free key gives 2,000 calls a month | `apiKey` | No |
 | [blockfrost Cardano](https://blockfrost.io/) | Interaction with the Cardano mainnet and several testnets | `apiKey` | Unknown |
 | [Blokbay](https://blokbay.com/crypto-payment-gateway) | Non-custodial crypto payment API: USDT, USDC, BTC, ETH and SOL paid straight to the merchant's wallet, 1% per payment, signed webhooks | `apiKey` | No |
 | [Brave NewCoin](https://bravenewcoin.com/developers) | Real-time and historic crypto data from more than 200+ exchanges | `apiKey` | Unknown |
