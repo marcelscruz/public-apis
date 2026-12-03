@@ -763,6 +763,7 @@
 | [Genderize.io](https://genderize.io) | Estimates a gender from a first name | No | Yes |
 | [Generate Full Webpage Screenshot](https://apyhub.com/utility/generate-webpage-screenshot) | Dynamically capture full page screenshots of websites. | `apiKey` | Yes |
 | [Ghost](https://ghost.org/) | Get Published content into your Website, App or other embedded media | `apiKey` | Yes |
+| [GimmePage](https://gimmepage.com/) | Fetch public pages as HTML or Markdown with optional browser rendering and prepaid credits | `apiKey` | No |
 | [GitHub](https://docs.github.com/en/free-pro-team@latest/rest) | Make use of GitHub repositories, code and user info programmatically | `OAuth` | Yes |
 | [Gitlab](https://docs.gitlab.com/ee/api/) | Automate GitLab interaction programmatically | `OAuth` | Unknown |
 | [Google Docs](https://developers.google.com/docs/api/reference/rest) | API to read, write, and format Google Docs documents | `OAuth` | Unknown |
