@@ -1,5 +1,5 @@
 {
-"count": 2201,
+"count": 2202,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -11055,6 +11055,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://jobsuche.api.bund.dev/",
+        "Category": "Jobs"
+    },
+    {
+        "API": "Bordfeed",
+        "Description": "Job postings from employer career sites and ATS boards, via REST API, feeds and MCP",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://bordfeed.com",
         "Category": "Jobs"
     },
     {
