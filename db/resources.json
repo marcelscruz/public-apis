@@ -1,5 +1,5 @@
 {
-"count": 2202,
+"count": 2203,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7831,6 +7831,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://statisticsoftheworld.com/api-docs",
+        "Category": "Finance"
+    },
+    {
+        "API": "Stavice Private Credit",
+        "Description": "US BDC private credit cross-lender fair-value mark dispersion (560 same-date pairs), SEC debt maturity walls, and active SOX 404 material weaknesses; permanent free RapidAPI tier (50 req/mo)",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://stavice.com/research/bdc-private-credit/",
         "Category": "Finance"
     },
     {
