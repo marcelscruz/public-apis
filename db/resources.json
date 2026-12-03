@@ -1,5 +1,5 @@
 {
-"count": 2209,
+"count": 2210,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -12087,6 +12087,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://developers.enigma.com/docs",
+        "Category": "Open Data"
+    },
+    {
+        "API": "FAIR Appraisers",
+        "Description": "Read-only directory of 6,400+ U.S. art, antique and personal-property appraiser profiles, plus CC BY 4.0 fee benchmarks",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://fairappraisers.org",
         "Category": "Open Data"
     },
     {
