@@ -1,5 +1,5 @@
 {
-"count": 2212,
+"count": 2213,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -5463,6 +5463,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://sqlable.com/csv-to-jsonl/",
+        "Category": "Development"
+    },
+    {
+        "API": "SqueezyBridge",
+        "Description": "Drop-in Lemon Squeezy /v1/licenses/{activate,validate,deactivate} compatibility API backed by Stripe webhooks, with a keyless curl demo sandbox",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://tools.intellifin.org/squeezy-bridge",
         "Category": "Development"
     },
     {
