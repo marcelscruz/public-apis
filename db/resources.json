@@ -1,5 +1,5 @@
 {
-"count": 2200,
+"count": 2201,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -15135,6 +15135,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://appac.github.io/mlb-data-api-docs/",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "MoveKit",
+        "Description": "588 looping 3D exercise animation videos, posters, and JSON metadata for fitness apps (12-exercise keyless sample)",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://movekit.com",
         "Category": "Sports & Fitness"
     },
     {
