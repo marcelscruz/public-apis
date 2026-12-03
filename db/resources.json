@@ -1,5 +1,5 @@
 {
-"count": 2220,
+"count": 2221,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6399,6 +6399,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.autentify.com.br/verify/",
+        "Category": "Email"
+    },
+    {
+        "API": "BounceNot",
+        "Description": "Single and batch email verification with SMTP reachability, MX records, and disposable, role and catch-all flags",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://bouncenot.com/",
         "Category": "Email"
     },
     {
