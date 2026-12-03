@@ -2059,6 +2059,7 @@
 | [Have I Been Ransomed?](https://haveibeenransom.com) | Check if an email, phone, username or domain appears in ransomware gang leaks, stealer logs or data breaches | `apiKey` | No |
 | [HaveIBeenPwned](https://haveibeenpwned.com/API/v3) | Passwords which have previously been exposed in data breaches | `apiKey` | Unknown |
 | [HostDeFi](https://hostdefi.com) | Token-safety grades (A+–F) for Solana and EVM tokens; keyless REST API, 100 checks/day/IP | No | Yes |
+| [Intelliacore](https://intelliacore.fr/en/) | Fraud intelligence API for URLs, IBANs, 7-chain crypto wallets (OFAC + 5-chain RPC), lookalikes and RAM PDF forensics | `apiKey` | No |
 | [Intelligence X](https://github.com/IntelligenceX/SDK/blob/master/Intelligence%20X%20API.pdf) | Perform OSINT via Intelligence X | `apiKey` | Unknown |
 | [IPASIS](https://ipasis.com) | Bot detection and fraud prevention API with IP reputation and email validation | `apiKey` | Yes |
 | [IPScanner](https://ipscanner.io) | IP network class (residential, mobile, hosting, VPN, residential proxy, Tor) with a confidence score, plus AI crawler and bot detection | `apiKey` | Yes |
