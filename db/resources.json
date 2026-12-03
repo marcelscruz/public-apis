@@ -1,5 +1,5 @@
 {
-"count": 2208,
+"count": 2209,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -13743,6 +13743,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://hostdefi.com",
+        "Category": "Security"
+    },
+    {
+        "API": "Intelliacore",
+        "Description": "Fraud intelligence API for URLs, IBANs, 7-chain crypto wallets (OFAC + 5-chain RPC), lookalikes and RAM PDF forensics",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://intelliacore.fr/en/",
         "Category": "Security"
     },
     {
