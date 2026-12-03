@@ -1,5 +1,5 @@
 {
-"count": 2203,
+"count": 2204,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -11047,6 +11047,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://aidevboard.com",
+        "Category": "Jobs"
+    },
+    {
+        "API": "AI Training Pay",
+        "Description": "Open AI training and data annotation jobs from 16 platforms, with hourly pay, plus a pay index by platform and field. CC BY 4.0",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://www.aitrainingpay.com",
         "Category": "Jobs"
     },
     {
