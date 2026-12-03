@@ -1,5 +1,5 @@
 {
-"count": 2206,
+"count": 2207,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -231,6 +231,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://genrelay.ai",
+        "Category": "AI"
+    },
+    {
+        "API": "Giky",
+        "Description": "Asynchronous image and video generation over REST, with a public model and pricing catalog and prepaid credits.",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://gikyapi.com/",
         "Category": "AI"
     },
     {
