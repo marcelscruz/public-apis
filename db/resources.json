@@ -1,5 +1,5 @@
 {
-"count": 2228,
+"count": 2229,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14407,6 +14407,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://woocommerce.github.io/woocommerce-rest-api-docs/",
+        "Category": "Shopping"
+    },
+    {
+        "API": "ZalTrack",
+        "Description": "Zalando product search and price history by article reference, with stock, coupons and price-drop alerts",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.zaltrack.dev",
         "Category": "Shopping"
     },
     {
