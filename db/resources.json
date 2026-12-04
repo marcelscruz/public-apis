@@ -1,5 +1,5 @@
 {
-"count": 2230,
+"count": 2228,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -1951,14 +1951,6 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.arvancloud.ir/en/dev/sdk",
-        "Category": "Business"
-    },
-    {
-        "API": "BestAffiliatePrograms.cc",
-        "Description": "Verified affiliate program directory API covering 6,500+ programs with commission, cookie window and modelled value",
-        "Auth": "apiKey",
-        "Cors": "yes",
-        "Link": "https://bestaffiliateprograms.cc/developers",
         "Category": "Business"
     },
     {
@@ -14167,14 +14159,6 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://bestbuyapis.github.io/api-documentation/#overview",
-        "Category": "Shopping"
-    },
-    {
-        "API": "BestPrintOnDemand",
-        "Description": "Live US print-on-demand supplier base costs, shipping rates, net margins and holiday cutoffs",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://bestprintondemand.co/data",
         "Category": "Shopping"
     },
     {
