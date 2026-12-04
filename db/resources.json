@@ -1,5 +1,5 @@
 {
-"count": 2226,
+"count": 2227,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14383,6 +14383,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://developer.tokopedia.com/openapi/guide/#/",
+        "Category": "Shopping"
+    },
+    {
+        "API": "Waltrack",
+        "Description": "Walmart product search and price history by item ID, with seller, stock, coupons and price-drop alerts",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.waltrack.dev",
         "Category": "Shopping"
     },
     {
