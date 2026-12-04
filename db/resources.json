@@ -1,5 +1,5 @@
 {
-"count": 2229,
+"count": 2230,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6191,6 +6191,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://pdfbolt.com/docs",
+        "Category": "Documents & Productivity"
+    },
+    {
+        "API": "PDFCraft",
+        "Description": "Layout-aware OCR API to convert scanned PDFs into Markdown or EPUB and translate PDF/EPUB books across 22 languages",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://pdfcraft.ai",
         "Category": "Documents & Productivity"
     },
     {
