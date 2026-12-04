@@ -1,5 +1,5 @@
 {
-"count": 2228,
+"count": 2229,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -15815,6 +15815,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://www.uuidtools.com/docs",
+        "Category": "Test Data"
+    },
+    {
+        "API": "uuidgen",
+        "Description": "Generate, decode and validate UUIDs of all RFC 9562 versions (v1 to v8, Nil, Max), as plain text or JSON",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://uuidgen.net/en/",
         "Category": "Test Data"
     },
     {
