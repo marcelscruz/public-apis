@@ -390,6 +390,7 @@
 ### Business
 | API | Description | Auth | CORS |
 |---|---|---|---|
+| [Agent Desk](https://gist.github.com/bjorn0811/aa01faf21031cf3eec16544cfaf089a5#file-00-agent-desk-api-md) | Get cited U.S. insurance outreach rules by state and evaluate local calling windows at a supplied time | No | Yes |
 | [akta.pro](https://akta.pro/) | Private company data, news signals and alternative data on 20M+ companies via one API | `apiKey` | Yes |
 | [Apache Superset](https://superset.apache.org/docs/api) | API to manage your BI dashboards and data sources on Superset | `apiKey` | Yes |
 | [ArvanCloud](https://www.arvancloud.ir/en/dev/sdk) | Enables you to use ArvanCloud services | `apiKey` | No |
