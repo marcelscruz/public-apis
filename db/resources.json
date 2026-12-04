@@ -1,5 +1,5 @@
 {
-"count": 2227,
+"count": 2228,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14167,6 +14167,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://bestprintondemand.co/data",
+        "Category": "Shopping"
+    },
+    {
+        "API": "BrickTrack",
+        "Description": "LEGO set search by name, theme or number, price history by set number and price-drop alerts",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.bricktrack.dev",
         "Category": "Shopping"
     },
     {
