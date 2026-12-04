@@ -390,6 +390,7 @@
 ### Business
 | API | Description | Auth | CORS |
 |---|---|---|---|
+| [Agent Desk](https://yellowstake.com/tools/agent-desk) | Look up cited US insurance outreach rules by state and evaluate sales-call windows at a given time | No | Yes |
 | [akta.pro](https://akta.pro/) | Private company data, news signals and alternative data on 20M+ companies via one API | `apiKey` | Yes |
 | [Apache Superset](https://superset.apache.org/docs/api) | API to manage your BI dashboards and data sources on Superset | `apiKey` | Yes |
 | [ArvanCloud](https://www.arvancloud.ir/en/dev/sdk) | Enables you to use ArvanCloud services | `apiKey` | No |
