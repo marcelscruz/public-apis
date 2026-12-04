@@ -1,5 +1,5 @@
 {
-"count": 2231,
+"count": 2232,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7431,6 +7431,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://eunormia.com",
+        "Category": "Finance"
+    },
+    {
+        "API": "EZ Rails",
+        "Description": "Argentina Mercado Pago & bank transfer reconciliation, CBU/CVU inspection and ARCA e-invoicing API",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://huggian.com/ez-rails/",
         "Category": "Finance"
     },
     {
