@@ -1,5 +1,5 @@
 {
-"count": 2229,
+"count": 2230,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -12311,6 +12311,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://petrolcast.com",
+        "Category": "Open Data"
+    },
+    {
+        "API": "ProductGuru",
+        "Description": "Consumer product-safety recall notices from 43 public registers, lookup by product barcode",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://myproduct.guru/developers",
         "Category": "Open Data"
     },
     {
