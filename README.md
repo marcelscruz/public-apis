@@ -1695,6 +1695,7 @@
 | [The Jobs](https://thejobsapi.com) | US and Canada job listings from employer career sites, with search filters, full descriptions, apply links and a resumable change feed. | `apiKey` | No |
 | [The Muse](https://www.themuse.com/developers/api/v2) | Job board and company profiles | `apiKey` | Unknown |
 | [TheirStack's Job Postings](https://theirstack.com/en/job-posting-api) | Access simultaneously to jobs from Linkedin, Glassdoor, Indeed and 16+ other job sites | `apiKey` | Unknown |
+| [Tivrin](https://tivrin.com/connector) | Live global job search and employer-stated salary benchmarks via Streamable HTTP MCP | No | Yes |
 | [Upwork](https://developers.upwork.com) | Freelance job board and management system | `OAuth` | Unknown |
 | [USAJOBS](https://developer.usajobs.gov/) | US government job board | `apiKey` | Unknown |
 | [WhatJobs](https://www.whatjobs.com/affiliates) | Job search engine | `apiKey` | Unknown |
