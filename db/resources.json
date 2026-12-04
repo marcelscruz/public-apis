@@ -1,5 +1,5 @@
 {
-"count": 2221,
+"count": 2222,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14135,6 +14135,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://bestbuyapis.github.io/api-documentation/#overview",
+        "Category": "Shopping"
+    },
+    {
+        "API": "BestPrintOnDemand",
+        "Description": "Live US print-on-demand supplier base costs, shipping rates, net margins and holiday cutoffs",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://bestprintondemand.co/data",
         "Category": "Shopping"
     },
     {
