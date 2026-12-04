@@ -1,5 +1,5 @@
 {
-"count": 2222,
+"count": 2223,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -12295,6 +12295,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://petrolcast.com",
+        "Category": "Open Data"
+    },
+    {
+        "API": "Propheus Digital Atlas",
+        "Description": "Live 2026 U.S. location intelligence: 269 metrics across 10 divisions, age-sex pyramids, H3 hex grids, catchments, rankings and area lookalikes",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://propheus.com/digital-atlas/api",
         "Category": "Open Data"
     },
     {
