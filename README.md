@@ -2551,6 +2551,7 @@
 | [Mux](https://www.mux.com/) | Mux Video is an API that enables developers to build unique live and on-demand video experiences | `apiKey` | Unknown |
 | [Open Movie Database](https://www.omdbapi.com/) | Movie information | `apiKey` | Unknown |
 | [PennyCompute](https://pennycompute.com) | Pay-per-job API for FFmpeg, Remotion rendering and MiniMax H3 video | `apiKey` | No |
+| [Red5 Pro Server API](https://red5.net) | Red5 Pro Server API provides REST endpoints for managing and monitoring Red5 Pro streaming servers | `apiKey` | No |
 | [Rendi](https://rendi.dev) | FFmpeg API | `apiKey` | No |
 | [Rendobar](https://rendobar.com) | Serverless FFmpeg in the cloud for video and audio transcoding, trimming and conversion | `apiKey` | No |
 | [Ron Swanson Quotes](https://github.com/jamesseanwright/ron-swanson-quotes#ron-swanson-quotes-api) | Television | No | Unknown |
