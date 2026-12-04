@@ -1,5 +1,5 @@
 {
-"count": 2225,
+"count": 2226,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -11415,6 +11415,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://theirstack.com/en/job-posting-api",
+        "Category": "Jobs"
+    },
+    {
+        "API": "Tivrin",
+        "Description": "Live global job search and employer-stated salary benchmarks via Streamable HTTP MCP",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://tivrin.com/connector",
         "Category": "Jobs"
     },
     {
