@@ -2342,6 +2342,7 @@
 | [RandomUser](https://randomuser.me) | Generates and list user data | No | Unknown |
 | [RoboHash](https://robohash.org/) | Generate random robot/alien avatars | No | Unknown |
 | [UUID Generator](https://www.uuidtools.com/docs) | Generate UUIDs | No | No |
+| [uuidgen](https://uuidgen.net/en/) | Generate, decode and validate UUIDs of all RFC 9562 versions (v1 to v8, Nil, Max), as plain text or JSON | No | Yes |
 | [What The Commit](https://whatthecommit.com/index.txt) | Random commit message generator | No | Yes |
 | [Yes No](https://yesno.wtf/api) | Generate yes or no randomly | No | Unknown |
 
