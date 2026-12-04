@@ -1,5 +1,5 @@
 {
-"count": 2230,
+"count": 2231,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14247,6 +14247,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://www.etsy.com/developers/documentation/getting_started/api_basics",
+        "Category": "Shopping"
+    },
+    {
+        "API": "EZ Catalog",
+        "Description": "Barcode lookup API (EAN-13, UPC-12, ISBN) across 87 product sources with normalized retail metadata",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://huggian.com/ez-catalog/",
         "Category": "Shopping"
     },
     {
