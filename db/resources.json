@@ -15155,7 +15155,7 @@
     },
     {
         "API": "DataSportsAPI",
-        "Description": "Live scores, fixtures, lineups, statistics and standings for 25 sports, with a free tier of 100 requests a day",
+        "Description": "Live scores, fixtures, lineups, statistics and standings for 25 sports, with a 3-day free trial",
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://datasportsapi.com",
