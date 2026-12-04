@@ -1,5 +1,5 @@
 {
-"count": 2223,
+"count": 2224,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -3415,6 +3415,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://www.tradingview.com/rest-api-spec/",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "traql",
+        "Description": "Crypto AML risk scoring: screen addresses and transactions on Ethereum, BSC, TRON, TON and Bitcoin against sanctions, mixer and scam data",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://traql.io",
         "Category": "Cryptocurrency"
     },
     {
