@@ -1,5 +1,5 @@
 {
-"count": 2235,
+"count": 2236,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14551,6 +14551,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://feedframer.com",
+        "Category": "Social"
+    },
+    {
+        "API": "FeedMCP",
+        "Description": "Public social media, creator, ad library & trend data across 21 global and Chinese platforms",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://feedmcp.com",
         "Category": "Social"
     },
     {
