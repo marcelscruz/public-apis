@@ -1,5 +1,5 @@
 {
-"count": 2235,
+"count": 2236,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -1928,6 +1928,14 @@
         "Cors": "unknown",
         "Link": "https://wolnelektury.pl/api/",
         "Category": "Books"
+    },
+    {
+        "API": "AIreceptionists.cc",
+        "Description": "Published pricing, 300-call bills, integrations, HIPAA/BAA status, and 2am emergency handling for 65 AI receptionists",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://aireceptionists.cc/data",
+        "Category": "Business"
     },
     {
         "API": "akta.pro",
