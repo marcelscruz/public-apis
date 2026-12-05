@@ -390,7 +390,6 @@
 ### Business
 | API | Description | Auth | CORS |
 |---|---|---|---|
-| [AIreceptionists.cc](https://aireceptionists.cc/data) | Published pricing, 300-call bills, integrations, HIPAA/BAA status, and 2am emergency handling for 65 AI receptionists | No | Yes |
 | [akta.pro](https://akta.pro/) | Private company data, news signals and alternative data on 20M+ companies via one API | `apiKey` | Yes |
 | [Apache Superset](https://superset.apache.org/docs/api) | API to manage your BI dashboards and data sources on Superset | `apiKey` | Yes |
 | [ArvanCloud](https://www.arvancloud.ir/en/dev/sdk) | Enables you to use ArvanCloud services | `apiKey` | No |
@@ -1631,7 +1630,6 @@
 | [COVID-19 Tracker Sri Lanka](https://www.hpb.health.gov.lk/en/api-documentation) | Provides situation of the COVID-19 patients reported in Sri Lanka | No | Unknown |
 | [Dataflow Kit COVID-19](https://covid-19.dataflowkit.com) | COVID-19 live statistics into sites per hour | No | Unknown |
 | [FoodData Central](https://fdc.nal.usda.gov/) | National Nutrient Database for Standard Reference | `apiKey` | Unknown |
-| [GLPcompare](https://glpcompare.co/partners) | Live US self-pay cash prices for GLP-1 medications across telehealth sellers and pharmacies, dated and ranked per 30 days | No | Yes |
 | [Healthcare.gov](https://www.healthcare.gov/developers/) | Educational content about the US Health Insurance Marketplace | No | Unknown |
 | [Humanitarian Data Exchange](https://data.humdata.org/) | Humanitarian Data Exchange (HDX) is open platform for sharing data across crises and organisations | No | Unknown |
 | [Infermedica](https://developer.infermedica.com/docs/) | NLP based symptom checker and patient triage API for health diagnosis from text | `apiKey` | Yes |
@@ -1651,7 +1649,6 @@
 | [Psychologie et Sérénité](https://psychologieetserenite.com/api) | French psychology articles metadata and validated psychological tests catalog | No | Yes |
 | [RRM Academy Research Library](https://rrmacademy.org/connect/) | Physician-curated restorative reproductive medicine research: endometriosis, PCOS, NaProTechnology, fertility awareness | `apiKey` | No |
 | [Seal GxP & FDA Regulatory API](https://seal.run/agents) | Free, keyless OpenAPI 3.1 and MCP server for FDA Form 483 citations, live FY2026 QMSR clauses, 1,608 warning letters, openFDA recalls, 503B sites and 116 GxP clauses | No | Yes |
-| [TRTcompare](https://trtcompare.co/partners) | Live US self-pay cash prices for online TRT clinics and testosterone therapies, dated and ranked by 30-day and first-year cost | No | Yes |
 | [US RN Labor Market](https://roundlyhq.com/data/api/) | US registered nurse (RN) wages, employment and job outlook by state and metro area from official BLS OEWS May 2025 data. Free, keyless, CORS, OpenAPI 3.1 | No | Yes |
 | [Verified Supplement Data](https://verifiedsupplementdata.com) | Supplement dosing, form comparisons and drug-nutrient interactions with PubMed citations | No | Yes |
 | [Vitalityfit](https://vitality-fit.de/api/) | Current prices of medicines, supplements and care products from German online pharmacies and shops, by name, PZN or EAN | No | Yes |
@@ -1830,7 +1827,6 @@
 | [OpenCorporates](https://api.opencorporates.com/documentation/API-Reference) | Data on corporate entities and directors in many countries | `apiKey` | Unknown |
 | [OpenSanctions](https://www.opensanctions.org/docs/api/) | Data on international sanctions, crime and politically exposed persons | No | Yes |
 | [PetrolCast](https://petrolcast.com) | Official fuel prices by country, with history, forecasts and their accuracy record | `apiKey` | No |
-| [ProductGuru](https://myproduct.guru/developers) | Consumer product-safety recall notices from 43 public registers, lookup by product barcode | No | Yes |
 | [Propheus Digital Atlas](https://propheus.com/digital-atlas/api) | Live 2026 U.S. location intelligence: 269 metrics across 10 divisions, age-sex pyramids, H3 hex grids, catchments, rankings and area lookalikes | No | Yes |
 | [RateDeed City Home Facts](https://www.ratedeed.com/developers/city-data) | Housing age, heating fuel, climate normals, trade wages, licensing boards and permit offices for 724 US cities from Census, NOAA and BLS under CC BY 4.0 | No | Yes |
 | [Recreation Information Database](https://ridb.recreation.gov/) | Recreational areas, federal lands, historic sites, museums, and other attractions/resources(US) | `apiKey` | Unknown |
