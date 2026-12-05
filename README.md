@@ -1439,7 +1439,7 @@
 | [ip-api](https://ip-api.com/docs) | Find location with IP address or domain | No | Unknown |
 | [ip.app](https://ip.app) | IP, ASN, geolocation, timezone, security, user-agent in plain text, JSON or HTTP headers | No | Yes |
 | [IP2Location](https://www.ip2location.com/web-service/ip2location) | IP geolocation web service to get more than 55 parameters | `apiKey` | Unknown |
-| [IP2Location.io](https://www.ip2location.io) | Bundle of Free IP geolocation and WHOIS API | `apiKey` | Unknown |
+| [IP2Location.io](https://www.ip2location.io) | IP geolocation, ASN and proxy lookups with a free plan of 50,000 queries a month, plus domain WHOIS | `apiKey` | Unknown |
 | [IP2Proxy](https://www.ip2location.com/web-service/ip2proxy) | Detect proxy and VPN using IP address | `apiKey` | Unknown |
 | [IP99](https://ip99.com/) | IP geolocation with proxy, VPN and datacenter risk, each verdict carrying the age of the evidence behind it | No | Yes |
 | [ipapi.co](https://ipapi.co/api/#introduction) | Find IP address location information | No | Yes |
