@@ -1,5 +1,5 @@
 {
-"count": 2233,
+"count": 2234,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -15583,6 +15583,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://sportscore.com/developers/api/",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "SportsDataHQ",
+        "Description": "Stats, play-by-play and sportsbook odds for NHL, NFL, NBA, MLB, soccer, tennis, golf, UFC and cricket",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://sportsdatahq.com",
         "Category": "Sports & Fitness"
     },
     {
