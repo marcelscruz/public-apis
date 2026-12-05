@@ -1,5 +1,5 @@
 {
-"count": 2232,
+"count": 2233,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -10935,6 +10935,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://fdc.nal.usda.gov/",
+        "Category": "Health"
+    },
+    {
+        "API": "GLPcompare",
+        "Description": "Live US self-pay cash prices for GLP-1 medications across telehealth sellers and pharmacies, dated and ranked per 30 days",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://glpcompare.co/partners",
         "Category": "Health"
     },
     {
