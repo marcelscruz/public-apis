@@ -1,5 +1,5 @@
 {
-"count": 2234,
+"count": 2235,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -1695,6 +1695,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://thegraph.com",
+        "Category": "Blockchain"
+    },
+    {
+        "API": "TronixRent",
+        "Description": "Read TRON Energy and Bandwidth package sizes and their total quoted prices in TRX",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://tronix.rent/",
         "Category": "Blockchain"
     },
     {
