@@ -1,5 +1,5 @@
 {
-"count": 2234,
+"count": 2235,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -11095,6 +11095,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://seal.run/agents",
+        "Category": "Health"
+    },
+    {
+        "API": "TRTcompare",
+        "Description": "Live US self-pay cash prices for online TRT clinics and testosterone therapies, dated and ranked by 30-day and first-year cost",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://trtcompare.co/partners",
         "Category": "Health"
     },
     {
