@@ -1,5 +1,5 @@
 {
-"count": 2236,
+"count": 2232,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -1928,14 +1928,6 @@
         "Cors": "unknown",
         "Link": "https://wolnelektury.pl/api/",
         "Category": "Books"
-    },
-    {
-        "API": "AIreceptionists.cc",
-        "Description": "Published pricing, 300-call bills, integrations, HIPAA/BAA status, and 2am emergency handling for 65 AI receptionists",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://aireceptionists.cc/data",
-        "Category": "Business"
     },
     {
         "API": "akta.pro",
@@ -10946,14 +10938,6 @@
         "Category": "Health"
     },
     {
-        "API": "GLPcompare",
-        "Description": "Live US self-pay cash prices for GLP-1 medications across telehealth sellers and pharmacies, dated and ranked per 30 days",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://glpcompare.co/partners",
-        "Category": "Health"
-    },
-    {
         "API": "Healthcare.gov",
         "Description": "Educational content about the US Health Insurance Marketplace",
         "Auth": "",
@@ -11103,14 +11087,6 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://seal.run/agents",
-        "Category": "Health"
-    },
-    {
-        "API": "TRTcompare",
-        "Description": "Live US self-pay cash prices for online TRT clinics and testosterone therapies, dated and ranked by 30-day and first-year cost",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://trtcompare.co/partners",
         "Category": "Health"
     },
     {
@@ -12343,14 +12319,6 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://petrolcast.com",
-        "Category": "Open Data"
-    },
-    {
-        "API": "ProductGuru",
-        "Description": "Consumer product-safety recall notices from 43 public registers, lookup by product barcode",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://myproduct.guru/developers",
         "Category": "Open Data"
     },
     {
