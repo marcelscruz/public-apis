@@ -1,5 +1,5 @@
 {
-"count": 2236,
+"count": 2237,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -4023,6 +4023,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://getanyapi.com",
+        "Category": "Development"
+    },
+    {
+        "API": "Apex Flow Web Scraper",
+        "Description": "Firecrawl-compatible web scraping: pages to clean Markdown, site crawl and map, web search with page content, change tracking",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://webscraper.apexflowlabs.com",
         "Category": "Development"
     },
     {
