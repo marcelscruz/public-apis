@@ -1,5 +1,5 @@
 {
-"count": 2232,
+"count": 2233,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14407,6 +14407,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.waltrack.dev",
+        "Category": "Shopping"
+    },
+    {
+        "API": "Watchlog",
+        "Description": "Luxury watch search with the lowest asking price per reference, price history and price-drop alerts",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.watchlog.dev",
         "Category": "Shopping"
     },
     {
