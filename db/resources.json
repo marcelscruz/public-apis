@@ -1,5 +1,5 @@
 {
-"count": 2239,
+"count": 2240,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7367,6 +7367,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://rapidapi.com/otha1920/api/bullbear-advisor",
+        "Category": "Finance"
+    },
+    {
+        "API": "CardAPI",
+        "Description": "Credit card fees, reward rates, welcome offers and benefits for US and Canadian cards",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://cardapi.dev",
         "Category": "Finance"
     },
     {
