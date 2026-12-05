@@ -1,5 +1,5 @@
 {
-"count": 2237,
+"count": 2238,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6799,6 +6799,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://trueguard.io",
+        "Category": "Email"
+    },
+    {
+        "API": "VeriBulk",
+        "Description": "Verify single emails or bulk lists (CSV, TSV, TXT, XLSX) with mailbox, MX, disposable, role and catch-all checks, filtered CSV results and signed webhooks",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://veribulk.com",
         "Category": "Email"
     },
     {
