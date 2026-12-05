@@ -1,5 +1,5 @@
 {
-"count": 2238,
+"count": 2239,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -12927,6 +12927,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://proweblook.com/whatsapp-number-checker",
+        "Category": "Phone"
+    },
+    {
+        "API": "SelfPing",
+        "Description": "Send an SMS to your own verified phone with one POST request and no recipient field",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.selfping.com",
         "Category": "Phone"
     },
     {
