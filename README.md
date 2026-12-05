@@ -390,10 +390,10 @@
 ### Business
 | API | Description | Auth | CORS |
 |---|---|---|---|
+| [AIreceptionists.cc](https://aireceptionists.cc/data) | Published pricing, 300-call bills, integrations, HIPAA/BAA status, and 2am emergency handling for 65 AI receptionists | No | Yes |
 | [akta.pro](https://akta.pro/) | Private company data, news signals and alternative data on 20M+ companies via one API | `apiKey` | Yes |
 | [Apache Superset](https://superset.apache.org/docs/api) | API to manage your BI dashboards and data sources on Superset | `apiKey` | Yes |
 | [ArvanCloud](https://www.arvancloud.ir/en/dev/sdk) | Enables you to use ArvanCloud services | `apiKey` | No |
-| [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc/developers) | Verified affiliate program directory API covering 6,500+ programs with commission, cookie window and modelled value | `apiKey` | Yes |
 | [BizStats.me](https://bizstats.me) | Montenegro company financials, CRPS registry, public tenders and state treasury payments | No | Yes |
 | [Bolagskvarnen](https://bolagskvarnen.se) | Swedish company data: profile, board, signatories, history and financials; free sandbox | `apiKey` | No |
 | [CarbonSutra - Carbon Footprint Estimation for Organizations](https://www.carbonsutra.com/) | Carbon footprint for business travel, hotel stays, vehicles, freight, shipments, fuel and electricity with supplementary APIs on airports and locations | No | No |
@@ -600,6 +600,7 @@
 | [SODAX](https://sodax.com) | Cross-network swap quotes, intents, oracle prices and protocol stats | No | Yes |
 | [Solana JSON RPC](https://docs.solana.com/developing/clients/jsonrpc-api) | Provides various endpoints to interact with the Solana Blockchain | No | Unknown |
 | [Trading View](https://www.tradingview.com/rest-api-spec/) | Market price, data, graph for brokers and traders | `OAuth` | Unknown |
+| [traql](https://traql.io) | Crypto AML risk scoring: screen addresses and transactions on Ethereum, BSC, TRON, TON and Bitcoin against sanctions, mixer and scam data | `apiKey` | No |
 | [Tron Network](https://developers.tron.network/reference/api-key) | Provides various endpoints to interact with the Tron Blockchain | No | Unknown |
 | [VALR](https://docs.valr.com/) | Cryptocurrency Exchange based in South Africa | `apiKey` | Unknown |
 | [VaultVision](https://vaultvision.tech/developers) | Read-only Hyperliquid vault data, risk rankings, and research signals | No | Yes |
@@ -976,6 +977,7 @@
 | [PDF Conversion API](https://pdfconversionapi.com) | 556 file conversions in one REST call: Office, HTML, images, email and CAD to PDF and back, plus PDF tools. Free for 250 conversions a month | `apiKey` | No |
 | [Pdfblocks](https://pdfblocks.com) | Generate PDF documents using API | `apiKey` | Yes |
 | [PDFBolt](https://pdfbolt.com/docs) | High-quality HTML to PDF conversion with templates and AI generation | `apiKey` | Yes |
+| [PDFCraft](https://pdfcraft.ai) | Layout-aware OCR API to convert scanned PDFs into Markdown or EPUB and translate PDF/EPUB books across 22 languages | `apiKey` | Unknown |
 | [PDFEndpoint](https://pdfendpoint.com) | HTML and URL to PDF API | `apiKey` | No |
 | [PDFGate](https://pdfgate.com/html-to-pdf-api) | HTML to PDF API with support for custom headers, footers, fillable form fields, and encryption | `apiKey` | Yes |
 | [PDFMint](https://pdf.mintapis.com) | HTML, Markdown or a URL to PDF, PNG or JPEG, plus PDF merging. The file comes back in the same response. Free for 10 documents/month | `apiKey` | No |
@@ -1161,6 +1163,7 @@
 | [Earnings Feed](https://earningsfeed.com/api/docs) | SEC filings, insider transactions, institutional holdings | `apiKey` | No |
 | [Econdb](https://www.econdb.com/api/) | Global macroeconomic data | No | Yes |
 | [eunormia E-Invoice API](https://eunormia.com) | eunormia turns your invoice data into a ZUGFeRD/Factur-X PDF/A-3 per EN 16931 — and validates every result before it is delivered | `apiKey` | Unknown |
+| [EZ Rails](https://huggian.com/ez-rails/) | Argentina Mercado Pago & bank transfer reconciliation, CBU/CVU inspection and ARCA e-invoicing API | `apiKey` | Unknown |
 | [Fear Gauge by Trifecta Signals](https://github.com/trifectasignals/fear-gauge-feed) | Daily close-based stock market sentiment gauge (0-100) as free JSON | No | Yes |
 | [Fed Treasury](https://fiscaldata.treasury.gov/api-documentation/) | U.S. Department of the Treasury Data | No | Unknown |
 | [Filingrail](https://filingrail.hudsonenterprisesllc.com) | SEC EDGAR filings, XBRL financials, Form 4 insider trades, 8-K events and 13F holdings, each record linked to its source filing | `apiKey` | Unknown |
@@ -1437,7 +1440,7 @@
 | [ip-api](https://ip-api.com/docs) | Find location with IP address or domain | No | Unknown |
 | [ip.app](https://ip.app) | IP, ASN, geolocation, timezone, security, user-agent in plain text, JSON or HTTP headers | No | Yes |
 | [IP2Location](https://www.ip2location.com/web-service/ip2location) | IP geolocation web service to get more than 55 parameters | `apiKey` | Unknown |
-| [IP2Location.io](https://www.ip2location.io) | Bundle of Free IP geolocation and WHOIS API | `apiKey` | Unknown |
+| [IP2Location.io](https://www.ip2location.io) | IP geolocation, ASN and proxy lookups with a free plan of 50,000 queries a month, plus domain WHOIS | `apiKey` | Unknown |
 | [IP2Proxy](https://www.ip2location.com/web-service/ip2proxy) | Detect proxy and VPN using IP address | `apiKey` | Unknown |
 | [IP99](https://ip99.com/) | IP geolocation with proxy, VPN and datacenter risk, each verdict carrying the age of the evidence behind it | No | Yes |
 | [ipapi.co](https://ipapi.co/api/#introduction) | Find IP address location information | No | Yes |
@@ -1628,6 +1631,7 @@
 | [COVID-19 Tracker Sri Lanka](https://www.hpb.health.gov.lk/en/api-documentation) | Provides situation of the COVID-19 patients reported in Sri Lanka | No | Unknown |
 | [Dataflow Kit COVID-19](https://covid-19.dataflowkit.com) | COVID-19 live statistics into sites per hour | No | Unknown |
 | [FoodData Central](https://fdc.nal.usda.gov/) | National Nutrient Database for Standard Reference | `apiKey` | Unknown |
+| [GLPcompare](https://glpcompare.co/partners) | Live US self-pay cash prices for GLP-1 medications across telehealth sellers and pharmacies, dated and ranked per 30 days | No | Yes |
 | [Healthcare.gov](https://www.healthcare.gov/developers/) | Educational content about the US Health Insurance Marketplace | No | Unknown |
 | [Humanitarian Data Exchange](https://data.humdata.org/) | Humanitarian Data Exchange (HDX) is open platform for sharing data across crises and organisations | No | Unknown |
 | [Infermedica](https://developer.infermedica.com/docs/) | NLP based symptom checker and patient triage API for health diagnosis from text | `apiKey` | Yes |
@@ -1647,6 +1651,7 @@
 | [Psychologie et Sérénité](https://psychologieetserenite.com/api) | French psychology articles metadata and validated psychological tests catalog | No | Yes |
 | [RRM Academy Research Library](https://rrmacademy.org/connect/) | Physician-curated restorative reproductive medicine research: endometriosis, PCOS, NaProTechnology, fertility awareness | `apiKey` | No |
 | [Seal GxP & FDA Regulatory API](https://seal.run/agents) | Free, keyless OpenAPI 3.1 and MCP server for FDA Form 483 citations, live FY2026 QMSR clauses, 1,608 warning letters, openFDA recalls, 503B sites and 116 GxP clauses | No | Yes |
+| [TRTcompare](https://trtcompare.co/partners) | Live US self-pay cash prices for online TRT clinics and testosterone therapies, dated and ranked by 30-day and first-year cost | No | Yes |
 | [US RN Labor Market](https://roundlyhq.com/data/api/) | US registered nurse (RN) wages, employment and job outlook by state and metro area from official BLS OEWS May 2025 data. Free, keyless, CORS, OpenAPI 3.1 | No | Yes |
 | [Verified Supplement Data](https://verifiedsupplementdata.com) | Supplement dosing, form comparisons and drug-nutrient interactions with PubMed citations | No | Yes |
 | [Vitalityfit](https://vitality-fit.de/api/) | Current prices of medicines, supplements and care products from German online pharmacies and shops, by name, PZN or EAN | No | Yes |
@@ -1695,6 +1700,7 @@
 | [The Jobs](https://thejobsapi.com) | US and Canada job listings from employer career sites, with search filters, full descriptions, apply links and a resumable change feed. | `apiKey` | No |
 | [The Muse](https://www.themuse.com/developers/api/v2) | Job board and company profiles | `apiKey` | Unknown |
 | [TheirStack's Job Postings](https://theirstack.com/en/job-posting-api) | Access simultaneously to jobs from Linkedin, Glassdoor, Indeed and 16+ other job sites | `apiKey` | Unknown |
+| [Tivrin](https://tivrin.com/connector) | Live global job search and employer-stated salary benchmarks via Streamable HTTP MCP | No | Yes |
 | [Upwork](https://developers.upwork.com) | Freelance job board and management system | `OAuth` | Unknown |
 | [USAJOBS](https://developer.usajobs.gov/) | US government job board | `apiKey` | Unknown |
 | [WhatJobs](https://www.whatjobs.com/affiliates) | Job search engine | `apiKey` | Unknown |
@@ -1824,6 +1830,7 @@
 | [OpenCorporates](https://api.opencorporates.com/documentation/API-Reference) | Data on corporate entities and directors in many countries | `apiKey` | Unknown |
 | [OpenSanctions](https://www.opensanctions.org/docs/api/) | Data on international sanctions, crime and politically exposed persons | No | Yes |
 | [PetrolCast](https://petrolcast.com) | Official fuel prices by country, with history, forecasts and their accuracy record | `apiKey` | No |
+| [ProductGuru](https://myproduct.guru/developers) | Consumer product-safety recall notices from 43 public registers, lookup by product barcode | No | Yes |
 | [Propheus Digital Atlas](https://propheus.com/digital-atlas/api) | Live 2026 U.S. location intelligence: 269 metrics across 10 divisions, age-sex pyramids, H3 hex grids, catchments, rankings and area lookalikes | No | Yes |
 | [RateDeed City Home Facts](https://www.ratedeed.com/developers/city-data) | Housing age, heating fuel, climate normals, trade wages, licensing boards and permit offices for 724 US cities from Census, NOAA and BLS under CC BY 4.0 | No | Yes |
 | [Recreation Information Database](https://ridb.recreation.gov/) | Recreational areas, federal lands, historic sites, museums, and other attractions/resources(US) | `apiKey` | Unknown |
@@ -2115,7 +2122,7 @@
 | [Asin](https://www.asin.dev) | Track Amazon products and prices across 11 marketplaces, with price history, offers and alerts | `apiKey` | No |
 | [Banner & Booth](https://docs.bannerandbooth.com/reference/api) | Trade show display catalog, booth plans, venue fire codes, order deadlines, artwork preflight and orders | No | Yes |
 | [Best Buy](https://bestbuyapis.github.io/api-documentation/#overview) | Products, Buying Options, Categories, Recommendations, Stores and Commerce | `apiKey` | Unknown |
-| [BestPrintOnDemand](https://bestprintondemand.co/data) | Live US print-on-demand supplier base costs, shipping rates, net margins and holiday cutoffs | No | Yes |
+| [BrickTrack](https://www.bricktrack.dev) | LEGO set search by name, theme or number, price history by set number and price-drop alerts | `apiKey` | No |
 | [Canopy](https://www.canopyapi.co/) | A modern API for Amazon Data | `apiKey` | Unknown |
 | [Clickwise](https://partners.clickwise.net/) | Affiliate product search by GTIN with tracked links, affiliate programs and deals; free sandbox key | `apiKey` | No |
 | [CompsAPI](https://compsapi.com) | Sold eBay listings with 3 years of price history, plus sold prices from 12 more marketplaces | `apiKey` | Yes |
@@ -2125,6 +2132,7 @@
 | [E-Commerce APIs](https://apyhub.com/catalog/commerce-quick-tools) | All around e-commerce APIs. Generate QR codes, product categories and thumbnails, barcodes and many more. | `apiKey` | Yes |
 | [eBay](https://developer.ebay.com/) | Sell and Buy on eBay | `OAuth` | Unknown |
 | [Etsy](https://www.etsy.com/developers/documentation/getting_started/api_basics) | Manage shop and interact with listings | `OAuth` | Unknown |
+| [EZ Catalog](https://huggian.com/ez-catalog/) | Barcode lookup API (EAN-13, UPC-12, ISBN) across 87 product sources with normalized retail metadata | `apiKey` | Unknown |
 | [Flipkart Marketplace](https://seller.flipkart.com/api-docs/FMSAPI.html) | Product listing management, Order Fulfilment in the Flipkart Marketplace | `OAuth` | Yes |
 | [Lazada](https://open.lazada.com/doc/doc.htm) | Retrieve product ratings and seller performance metrics | `apiKey` | Unknown |
 | [Mercadolibre](https://developers.mercadolibre.cl/es_ar/api-docs-es) | Manage sales, ads, products, services and Shops | `apiKey` | Unknown |
@@ -2143,8 +2151,10 @@
 | [SoldFetch](https://soldfetch.com) | eBay sold and active listings via REST and MCP; not affiliated with eBay | `apiKey` | Yes |
 | [Soldgraph](https://soldgraph.com) | Sold prices and live resale listings from eBay, Poshmark, Mercari and more via REST and MCP; not affiliated with the marketplaces | `apiKey` | No |
 | [Tokopedia](https://developer.tokopedia.com/openapi/guide/#/) | Tokopedia's Official API for integration of various services from Tokopedia | `OAuth` | Unknown |
+| [Waltrack](https://www.waltrack.dev) | Walmart product search and price history by item ID, with seller, stock, coupons and price-drop alerts | `apiKey` | No |
 | [Watchlog](https://www.watchlog.dev) | Luxury watch search with the lowest asking price per reference, price history and price-drop alerts | `apiKey` | No |
 | [WooCommerce](https://woocommerce.github.io/woocommerce-rest-api-docs/) | WooCommerce REST APIS to create, read, update, and delete data on wordpress website in JSON format | `apiKey` | Yes |
+| [ZalTrack](https://www.zaltrack.dev) | Zalando product search and price history by article reference, with stock, coupons and price-drop alerts | `apiKey` | No |
 | [Zinc](https://www.zinc.com) | Place, track and return orders at Amazon, Walmart, Target and other online retailers | `apiKey` | No |
 
 **[⬆ Back to Index](#index)**
@@ -2250,7 +2260,7 @@
 | [Cloudbet](https://www.cloudbet.com/api/) | Official Cloudbet API provides real-time sports odds and betting API to place bets programmatically | `apiKey` | Yes |
 | [CollegeFootballData.com](https://collegefootballdata.com) | Unofficial detailed American college football statistics, records, and results API | `apiKey` | Unknown |
 | [Cricket API](https://cricket-api.net) | Comprehensive Cricket API for live scores, fixtures, results, player stats, match data, and smarter digital cricket experiences | `apiKey` | Yes |
-| [DataSportsAPI](https://datasportsapi.com) | Live scores, fixtures, lineups, statistics and standings for 25 sports, with a free tier of 100 requests a day | `apiKey` | Yes |
+| [DataSportsAPI](https://datasportsapi.com) | Live scores, fixtures, lineups, statistics and standings for 25 sports, with a 3-day free trial | `apiKey` | Yes |
 | [DunkAPI](https://dunkapi.com) | NBA, WNBA and NCAA basketball: play-by-play with shot locations, box scores, player props and sportsbook odds | `apiKey` | Yes |
 | [EndzoneAPI](https://endzoneapi.com) | NFL data since 1999: play-by-play with EPA, stats, schedules, injuries and sportsbook odds; also college football | `apiKey` | Yes |
 | [F1 API](https://f1api.dev) | Open F1 API with realtime data | No | Unknown |
@@ -2300,6 +2310,7 @@
 | [Sports API (Tennis / Cricket / Soccer)](https://sportsapi365.com) | The best sports API for tennis, cricket and soccer live scores, fixtures, results, stats, match data, odds and predictions | `apiKey` | Yes |
 | [Sports Data Platform](https://sportsdataplatform.me/docs) | Historical football standings (1938-2026), match statistics and closing odds archive via OpenAPI 3.1 | `apiKey` | No |
 | [SportScore](https://sportscore.com/developers/api/) | Live scores, fixtures, standings, and top scorers for football, basketball, cricket, and tennis | No | Yes |
+| [SportsDataHQ](https://sportsdatahq.com) | Stats, play-by-play and sportsbook odds for NHL, NFL, NBA, MLB, soccer, tennis, golf, UFC and cricket | `apiKey` | Yes |
 | [SportsDataIO](https://sportsdata.io/) | Get sports data from all over the world | `apiKey` | Unknown |
 | [SportStatsAPI](https://sportstatsapi.com/) | Live scores, fixtures, standings and historical data across 10 sports; free tier: 300 requests/day | `apiKey` | Unknown |
 | [Squiggle](https://api.squiggle.com.au) | Fixtures, results and predictions for Australian Football League matches | No | Yes |
@@ -2339,6 +2350,7 @@
 | [RandomUser](https://randomuser.me) | Generates and list user data | No | Unknown |
 | [RoboHash](https://robohash.org/) | Generate random robot/alien avatars | No | Unknown |
 | [UUID Generator](https://www.uuidtools.com/docs) | Generate UUIDs | No | No |
+| [uuidgen](https://uuidgen.net/en/) | Generate, decode and validate UUIDs of all RFC 9562 versions (v1 to v8, Nil, Max), as plain text or JSON | No | Yes |
 | [What The Commit](https://whatthecommit.com/index.txt) | Random commit message generator | No | Yes |
 | [Yes No](https://yesno.wtf/api) | Generate yes or no randomly | No | Unknown |
 
@@ -2551,6 +2563,7 @@
 | [Mux](https://www.mux.com/) | Mux Video is an API that enables developers to build unique live and on-demand video experiences | `apiKey` | Unknown |
 | [Open Movie Database](https://www.omdbapi.com/) | Movie information | `apiKey` | Unknown |
 | [PennyCompute](https://pennycompute.com) | Pay-per-job API for FFmpeg, Remotion rendering and MiniMax H3 video | `apiKey` | No |
+| [Red5 Pro Server API](https://red5.net) | Red5 Pro Server API provides REST endpoints for managing and monitoring Red5 Pro streaming servers | `apiKey` | No |
 | [Rendi](https://rendi.dev) | FFmpeg API | `apiKey` | No |
 | [Rendobar](https://rendobar.com) | Serverless FFmpeg in the cloud for video and audio transcoding, trimming and conversion | `apiKey` | No |
 | [Ron Swanson Quotes](https://github.com/jamesseanwright/ron-swanson-quotes#ron-swanson-quotes-api) | Television | No | Unknown |

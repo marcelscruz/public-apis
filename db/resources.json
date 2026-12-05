@@ -1,5 +1,5 @@
 {
-"count": 2223,
+"count": 2236,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -1930,6 +1930,14 @@
         "Category": "Books"
     },
     {
+        "API": "AIreceptionists.cc",
+        "Description": "Published pricing, 300-call bills, integrations, HIPAA/BAA status, and 2am emergency handling for 65 AI receptionists",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://aireceptionists.cc/data",
+        "Category": "Business"
+    },
+    {
         "API": "akta.pro",
         "Description": "Private company data, news signals and alternative data on 20M+ companies via one API",
         "Auth": "apiKey",
@@ -1951,14 +1959,6 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.arvancloud.ir/en/dev/sdk",
-        "Category": "Business"
-    },
-    {
-        "API": "BestAffiliatePrograms.cc",
-        "Description": "Verified affiliate program directory API covering 6,500+ programs with commission, cookie window and modelled value",
-        "Auth": "apiKey",
-        "Cors": "yes",
-        "Link": "https://bestaffiliateprograms.cc/developers",
         "Category": "Business"
     },
     {
@@ -3415,6 +3415,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://www.tradingview.com/rest-api-spec/",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "traql",
+        "Description": "Crypto AML risk scoring: screen addresses and transactions on Ethereum, BSC, TRON, TON and Bitcoin against sanctions, mixer and scam data",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://traql.io",
         "Category": "Cryptocurrency"
     },
     {
@@ -6186,6 +6194,14 @@
         "Category": "Documents & Productivity"
     },
     {
+        "API": "PDFCraft",
+        "Description": "Layout-aware OCR API to convert scanned PDFs into Markdown or EPUB and translate PDF/EPUB books across 22 languages",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://pdfcraft.ai",
+        "Category": "Documents & Productivity"
+    },
+    {
         "API": "PDFEndpoint",
         "Description": "HTML and URL to PDF API",
         "Auth": "apiKey",
@@ -7423,6 +7439,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://eunormia.com",
+        "Category": "Finance"
+    },
+    {
+        "API": "EZ Rails",
+        "Description": "Argentina Mercado Pago & bank transfer reconciliation, CBU/CVU inspection and ARCA e-invoicing API",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://huggian.com/ez-rails/",
         "Category": "Finance"
     },
     {
@@ -9491,7 +9515,7 @@
     },
     {
         "API": "IP2Location.io",
-        "Description": "Bundle of Free IP geolocation and WHOIS API",
+        "Description": "IP geolocation, ASN and proxy lookups with a free plan of 50,000 queries a month, plus domain WHOIS",
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.ip2location.io",
@@ -10922,6 +10946,14 @@
         "Category": "Health"
     },
     {
+        "API": "GLPcompare",
+        "Description": "Live US self-pay cash prices for GLP-1 medications across telehealth sellers and pharmacies, dated and ranked per 30 days",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://glpcompare.co/partners",
+        "Category": "Health"
+    },
+    {
         "API": "Healthcare.gov",
         "Description": "Educational content about the US Health Insurance Marketplace",
         "Auth": "",
@@ -11071,6 +11103,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://seal.run/agents",
+        "Category": "Health"
+    },
+    {
+        "API": "TRTcompare",
+        "Description": "Live US self-pay cash prices for online TRT clinics and testosterone therapies, dated and ranked by 30-day and first-year cost",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://trtcompare.co/partners",
         "Category": "Health"
     },
     {
@@ -11407,6 +11447,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://theirstack.com/en/job-posting-api",
+        "Category": "Jobs"
+    },
+    {
+        "API": "Tivrin",
+        "Description": "Live global job search and employer-stated salary benchmarks via Streamable HTTP MCP",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://tivrin.com/connector",
         "Category": "Jobs"
     },
     {
@@ -12295,6 +12343,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://petrolcast.com",
+        "Category": "Open Data"
+    },
+    {
+        "API": "ProductGuru",
+        "Description": "Consumer product-safety recall notices from 43 public registers, lookup by product barcode",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://myproduct.guru/developers",
         "Category": "Open Data"
     },
     {
@@ -14146,11 +14202,11 @@
         "Category": "Shopping"
     },
     {
-        "API": "BestPrintOnDemand",
-        "Description": "Live US print-on-demand supplier base costs, shipping rates, net margins and holiday cutoffs",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://bestprintondemand.co/data",
+        "API": "BrickTrack",
+        "Description": "LEGO set search by name, theme or number, price history by set number and price-drop alerts",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.bricktrack.dev",
         "Category": "Shopping"
     },
     {
@@ -14223,6 +14279,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://www.etsy.com/developers/documentation/getting_started/api_basics",
+        "Category": "Shopping"
+    },
+    {
+        "API": "EZ Catalog",
+        "Description": "Barcode lookup API (EAN-13, UPC-12, ISBN) across 87 product sources with normalized retail metadata",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://huggian.com/ez-catalog/",
         "Category": "Shopping"
     },
     {
@@ -14370,11 +14434,27 @@
         "Category": "Shopping"
     },
     {
+        "API": "Waltrack",
+        "Description": "Walmart product search and price history by item ID, with seller, stock, coupons and price-drop alerts",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.waltrack.dev",
+        "Category": "Shopping"
+    },
+    {
         "API": "WooCommerce",
         "Description": "WooCommerce REST APIS to create, read, update, and delete data on wordpress website in JSON format",
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://woocommerce.github.io/woocommerce-rest-api-docs/",
+        "Category": "Shopping"
+    },
+    {
+        "API": "ZalTrack",
+        "Description": "Zalando product search and price history by article reference, with stock, coupons and price-drop alerts",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.zaltrack.dev",
         "Category": "Shopping"
     },
     {
@@ -15123,7 +15203,7 @@
     },
     {
         "API": "DataSportsAPI",
-        "Description": "Live scores, fixtures, lineups, statistics and standings for 25 sports, with a free tier of 100 requests a day",
+        "Description": "Live scores, fixtures, lineups, statistics and standings for 25 sports, with a 3-day free trial",
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://datasportsapi.com",
@@ -15522,6 +15602,14 @@
         "Category": "Sports & Fitness"
     },
     {
+        "API": "SportsDataHQ",
+        "Description": "Stats, play-by-play and sportsbook odds for NHL, NFL, NBA, MLB, soccer, tennis, golf, UFC and cricket",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://sportsdatahq.com",
+        "Category": "Sports & Fitness"
+    },
+    {
         "API": "SportsDataIO",
         "Description": "Get sports data from all over the world",
         "Auth": "apiKey",
@@ -15783,6 +15871,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://www.uuidtools.com/docs",
+        "Category": "Test Data"
+    },
+    {
+        "API": "uuidgen",
+        "Description": "Generate, decode and validate UUIDs of all RFC 9562 versions (v1 to v8, Nil, Max), as plain text or JSON",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://uuidgen.net/en/",
         "Category": "Test Data"
     },
     {
@@ -17191,6 +17287,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://pennycompute.com",
+        "Category": "Video"
+    },
+    {
+        "API": "Red5 Pro Server API",
+        "Description": "Red5 Pro Server API provides REST endpoints for managing and monitoring Red5 Pro streaming servers",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://red5.net",
         "Category": "Video"
     },
     {
