@@ -1,5 +1,5 @@
 {
-"count": 2233,
+"count": 2234,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -11279,6 +11279,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://jobicy.com/jobs-rss-feed",
+        "Category": "Jobs"
+    },
+    {
+        "API": "Jobo",
+        "Description": "Live jobs read from employer career sites across 200+ applicant tracking systems, with search, feeds, company data and hiring signals",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://jobo.world",
         "Category": "Jobs"
     },
     {
