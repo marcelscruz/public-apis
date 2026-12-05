@@ -390,6 +390,7 @@
 ### Business
 | API | Description | Auth | CORS |
 |---|---|---|---|
+| [AIreceptionists.cc](https://aireceptionists.cc/data) | Published pricing, 300-call bills, integrations, HIPAA/BAA status, and 2am emergency handling for 65 AI receptionists | No | Yes |
 | [akta.pro](https://akta.pro/) | Private company data, news signals and alternative data on 20M+ companies via one API | `apiKey` | Yes |
 | [Apache Superset](https://superset.apache.org/docs/api) | API to manage your BI dashboards and data sources on Superset | `apiKey` | Yes |
 | [ArvanCloud](https://www.arvancloud.ir/en/dev/sdk) | Enables you to use ArvanCloud services | `apiKey` | No |
