@@ -1,5 +1,5 @@
 {
-"count": 2249,
+"count": 2250,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2151,6 +2151,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://instatus.com/help/api",
+        "Category": "Business"
+    },
+    {
+        "API": "Kausate",
+        "Description": "Real-time company data from official registers worldwide: search, register reports, officers, shareholders and UBOs, filed financials and original documents",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://kausate.com",
         "Category": "Business"
     },
     {
