@@ -1211,6 +1211,7 @@
 | [Plaid](https://plaid.com/) | Connect with user's bank accounts and access transaction data | `apiKey` | Unknown |
 | [Polygon](https://polygon.io/) | Historical stock market data | `apiKey` | Unknown |
 | [Polymarket](https://docs.polymarket.com) | Prediction market data including markets, prices, and order book | `apiKey` | Yes |
+| [POPS4 Company Financials](https://apify.com/pops4/sec-filings-company-financials) | 60 metrics for any US public company from its own SEC filings, each beside its source; scheduled runs return only companies with new filings | `apiKey` | Yes |
 | [Portfolio Optimizer](https://portfoliooptimizer.io/) | Portfolio analysis and optimization | No | Yes |
 | [Priorcase](https://priorcase.com) | Precedent search for markets: past moments that look like a given one, with what followed each | `apiKey` | No |
 | [Quotelinks](https://www.quotelinks.com/api/) | Free SEC EDGAR financial statements, filings and company profiles by ticker or CIK, plus ECB exchange rates since 1999 | No | Yes |
