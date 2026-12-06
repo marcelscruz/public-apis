@@ -1,5 +1,5 @@
 {
-"count": 2243,
+"count": 2244,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -11271,6 +11271,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://findwork.dev/developers/",
+        "Category": "Jobs"
+    },
+    {
+        "API": "Green Jobs HQ",
+        "Description": "Live climate, renewable-energy and sustainability jobs worldwide with public API and MCP server",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://greenjobshq.com/mcp",
         "Category": "Jobs"
     },
     {
