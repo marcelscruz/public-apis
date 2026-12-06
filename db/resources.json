@@ -1,5 +1,5 @@
 {
-"count": 2250,
+"count": 2251,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -10903,6 +10903,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://pollenapi.com",
+        "Category": "Health"
+    },
+    {
+        "API": "CC INDEX API",
+        "Description": "Free 1–100 hazard scores for 660 chemicals, with evidence sources",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://chemicalcentury.com/data/api/",
         "Category": "Health"
     },
     {
