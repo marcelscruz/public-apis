@@ -1,5 +1,5 @@
 {
-"count": 2253,
+"count": 2254,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -535,6 +535,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://routerbase.com",
+        "Category": "AI"
+    },
+    {
+        "API": "Rubk",
+        "Description": "OpenAI-, Anthropic-, and Gemini-compatible LLM API gateway with permanent $0 free models (GPT-6.2, Claude 5.5, Gemini 4) and public per-model pricing",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rubk.ai",
         "Category": "AI"
     },
     {
