@@ -1,5 +1,5 @@
 {
-"count": 2248,
+"count": 2249,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -15759,6 +15759,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://tennis-api.com",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "TheRundown",
+        "Description": "Sports data API: odds from 25+ books, scores, stats and play-by-play, free plan with no card",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://therundown.io",
         "Category": "Sports & Fitness"
     },
     {
