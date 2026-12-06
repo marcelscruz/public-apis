@@ -1,5 +1,5 @@
 {
-"count": 2240,
+"count": 2241,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -3647,6 +3647,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://fxfeed.io",
+        "Category": "Currency Exchange"
+    },
+    {
+        "API": "FXpeek",
+        "Description": "Source-linked historical reference exchange rates with CSV, JSON and an MCP server",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://fxpeek.com",
         "Category": "Currency Exchange"
     },
     {
