@@ -1,5 +1,5 @@
 {
-"count": 2245,
+"count": 2246,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -4927,6 +4927,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://logbrew.co",
+        "Category": "Development"
+    },
+    {
+        "API": "LogPose",
+        "Description": "Web scraping API for Amazon, Instagram, Zillow, TripAdvisor and more, returning JSON with webhooks and monitoring",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://logposervices.com",
         "Category": "Development"
     },
     {
