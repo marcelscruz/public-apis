@@ -1,5 +1,5 @@
 {
-"count": 2246,
+"count": 2247,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -5279,6 +5279,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://scrape.ly",
+        "Category": "Development"
+    },
+    {
+        "API": "ScrapeBeaver",
+        "Description": "Google Search, News, Images, Videos and AI Overview results as JSON for developers and AI agents, with an MCP server and 100 free credits a month",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://scrapebeaver.com",
         "Category": "Development"
     },
     {
