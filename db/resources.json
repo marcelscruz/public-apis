@@ -1,5 +1,5 @@
 {
-"count": 2241,
+"count": 2242,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -9319,6 +9319,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://freegeoip.app/",
+        "Category": "Geocoding"
+    },
+    {
+        "API": "G Maps Crawl",
+        "Description": "Search public Google Maps business listings by keyword and location.",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://gmapscrawl.com/",
         "Category": "Geocoding"
     },
     {
