@@ -1,5 +1,5 @@
 {
-"count": 2252,
+"count": 2253,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14887,6 +14887,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://posteverywhere.ai",
+        "Category": "Social"
+    },
+    {
+        "API": "PostFast",
+        "Description": "Schedule and publish posts, including video, to 11 social networks, and read comments and post analytics",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://postfa.st",
         "Category": "Social"
     },
     {
