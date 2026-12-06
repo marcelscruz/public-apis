@@ -1,5 +1,5 @@
 {
-"count": 2247,
+"count": 2248,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7,6 +7,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://rapidapi.com/vintarok-vintarok-default/api/advanced-multilanguage-ai-translator-api-with-fast-responses",
+        "Category": "AI"
+    },
+    {
+        "API": "AetherComputee",
+        "Description": "Free OpenAI-compatible LLM API gateway with 50M tokens/month across DeepSeek V4.1, GLM 5.3, MiMo 2.6, GPT-6 Luna",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://aethercomputee.com",
         "Category": "AI"
     },
     {
