@@ -1,5 +1,5 @@
 {
-"count": 2244,
+"count": 2245,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -12991,6 +12991,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://sparetext.dev",
+        "Category": "Phone"
+    },
+    {
+        "API": "textbee",
+        "Description": "Send and receive SMS through your own Android phone and number: REST API, webhooks, bulk and scheduled sends. Free plan: 300 SMS a month",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://textbee.dev",
         "Category": "Phone"
     },
     {
