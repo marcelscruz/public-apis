@@ -1233,6 +1233,7 @@
 | [SmarterDividends](https://smarterdividends.com) | Free dividend data for U.S. stocks and ETFs: yield, payment history, ex-dividend calendar, raises and cuts, safety grades. JSON or CSV | No | Yes |
 | [Statistics of the World](https://statisticsoftheworld.com/api-docs) | GDP, population, inflation & 440+ indicators for 218 countries | No | Yes |
 | [Stavice Private Credit](https://stavice.com/research/bdc-private-credit/) | US BDC private credit cross-lender fair-value mark dispersion (560 same-date pairs), SEC debt maturity walls, and active SOX 404 material weaknesses; permanent free RapidAPI tier (50 req/mo) | `apiKey` | Unknown |
+| [Stock Hiring Trends](https://apify.com/glitchbound/stock-hiring-trends) | Open job postings by stock ticker for 1,100+ US-listed companies (84% of the S&P 500), against 7, 30 and 90 days ago, read nightly from their career sites | `apiKey` | Yes |
 | [StockData](https://www.StockData.org) | Real-Time, Intraday & Historical Market Data, News and Sentiment API | `apiKey` | Yes |
 | [Stripe](https://stripe.com/docs/api) | Payment processing, subscriptions, and financial management | `apiKey` | Unknown |
 | [Sugra API](https://sugra.ai) | One API across markets, economics, commodities, climate, government, and global news. 1,400+ endpoints, 146 primary sources, LLM-ready JSON | `apiKey` | Yes |
