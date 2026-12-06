@@ -1,5 +1,5 @@
 {
-"count": 2251,
+"count": 2252,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -3423,6 +3423,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://docs.solana.com/developing/clients/jsonrpc-api",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "SwapScout",
+        "Description": "Compare instant crypto swap rates across non-custodial exchanges: quotes, currencies, pairs, networks and address checks",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://swapscout.io",
         "Category": "Cryptocurrency"
     },
     {
