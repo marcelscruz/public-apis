@@ -1,5 +1,5 @@
 {
-"count": 2242,
+"count": 2243,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14327,6 +14327,14 @@
         "Auth": "OAuth",
         "Cors": "yes",
         "Link": "https://seller.flipkart.com/api-docs/FMSAPI.html",
+        "Category": "Shopping"
+    },
+    {
+        "API": "Fordeal",
+        "Description": "Where a product is cheapest today in Czech and Slovak shops: product price, shipping, total, capture time and shop rating",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://fordeal.ai",
         "Category": "Shopping"
     },
     {
