@@ -15518,7 +15518,7 @@
         "Description": "Results, standings, fixtures, goal timing and model probabilities for 93 football leagues",
         "Auth": "",
         "Cors": "yes",
-        "Link": "https://www.football-charts.com/developers",
+        "Link": "https://football-charts.com",
         "Category": "Sports & Fitness"
     },
     {
