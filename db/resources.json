@@ -1,5 +1,5 @@
 {
-"count": 2263,
+"count": 2264,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -12487,6 +12487,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://petrolcast.com",
+        "Category": "Open Data"
+    },
+    {
+        "API": "PolandRent",
+        "Description": "Dated Polish asking-rent medians, fitted quartiles and sample sizes by city, district and room count; keyless CC BY 4.0",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://polandrent.com",
         "Category": "Open Data"
     },
     {
