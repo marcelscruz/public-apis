@@ -1,5 +1,5 @@
 {
-"count": 2265,
+"count": 2266,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7727,6 +7727,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://iinapi.com",
+        "Category": "Finance"
+    },
+    {
+        "API": "IMBA Wallet",
+        "Description": "Prepaid virtual Visa/MasterCard issuance, Travel eSIM (150+ countries), 20,000+ gift cards, and USDT (TON & TRC-20) REST & MCP API",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://api-docs.imbawallet.com",
         "Category": "Finance"
     },
     {
