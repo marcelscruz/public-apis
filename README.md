@@ -420,6 +420,7 @@
 | [Google Trends Explore](https://rapidapi.com/librevlad/api/google-trends-explore) | Unofficial Google Trends data as JSON: interest over time, interest by region and related queries for up to 5 compared terms, any country | `apiKey` | Yes |
 | [Instatus](https://instatus.com/help/api) | Post to and update maintenance and incidents on your status page through an HTTP REST API | `apiKey` | Unknown |
 | [Kausate](https://kausate.com) | Real-time company data from official registers worldwide: search, register reports, officers, shareholders and UBOs, filed financials and original documents | `apiKey` | No |
+| [Leadsets](https://www.leadsets.ai) | Unlimited B2B Contact Data for AI Agents, Starting from $29/mo. Search, enrich and verify work emails over MCP or REST. Free plan, no card. | `apiKey` | No |
 | [Linkedcamp](https://www.linkedcamp.com) | LinkedIn and email outreach automation: campaigns, leads, conversations, webhooks and agency sub-accounts | `apiKey` | Yes |
 | [Listingrail](https://listingrail.com) | Live sale and rental property listings from 22 portals in 13 countries (Zillow, Rightmove, Idealista, ImmoScout24, Bayut and more) in one schema | `apiKey` | Yes |
 | [Listings API](https://listingsapi.com) | Manage business locations, sync listings across publishers, respond to reviews, publish posts, and pull local search analytics | `apiKey` | Unknown |
