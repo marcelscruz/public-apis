@@ -1849,6 +1849,7 @@
 | [Propheus Digital Atlas](https://propheus.com/digital-atlas/api) | Live 2026 U.S. location intelligence: 269 metrics across 10 divisions, age-sex pyramids, H3 hex grids, catchments, rankings and area lookalikes | No | Yes |
 | [RateDeed City Home Facts](https://www.ratedeed.com/developers/city-data) | Housing age, heating fuel, climate normals, trade wages, licensing boards and permit offices for 724 US cities from Census, NOAA and BLS under CC BY 4.0 | No | Yes |
 | [Recreation Information Database](https://ridb.recreation.gov/) | Recreational areas, federal lands, historic sites, museums, and other attractions/resources(US) | `apiKey` | Unknown |
+| [Reference Source](https://referencesource.org/api/) | Regulatory thresholds, statutory deadlines, end-of-support and AI model retirement dates, each value with its source URL and the sentence that states it | No | Yes |
 | [Salary Explorer](https://salarywiki.com) | Wages and employment for every US occupation by state and metro area, from Bureau of Labor Statistics survey data, with cost-of-living adjustment | No | Yes |
 | [Scento Perfume API](https://www.scento.com/developers/perfume-api) | Perfume notes, families, houses and raw materials, each tied to a page on scento.com | No | Yes |
 | [Scoop.it](https://www.scoop.it/dev) | Content Curation Service | `apiKey` | Unknown |
