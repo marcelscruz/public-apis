@@ -1,5 +1,5 @@
 {
-"count": 2261,
+"count": 2262,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2167,6 +2167,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://kausate.com",
+        "Category": "Business"
+    },
+    {
+        "API": "Leadsets",
+        "Description": "Unlimited B2B Contact Data for AI Agents, Starting from $29/mo. Search, enrich and verify work emails over MCP or REST. Free plan, no card.",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.leadsets.ai",
         "Category": "Business"
     },
     {
