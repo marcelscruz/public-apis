@@ -1,5 +1,5 @@
 {
-"count": 2269,
+"count": 2267,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -5415,14 +5415,6 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.scrapingdog.com/",
-        "Category": "Development"
-    },
-    {
-        "API": "Scrax",
-        "Description": "Success-only web scraping API — credits are only charged when a scrape actually succeeds, no charge on failed requests",
-        "Auth": "apiKey",
-        "Cors": "no",
-        "Link": "https://rapidapi.com/mtaahoperators/api/scrax",
         "Category": "Development"
     },
     {
@@ -10927,14 +10919,6 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://procuredata.ca",
-        "Category": "Government"
-    },
-    {
-        "API": "PublicDataHub",
-        "Description": "US public schools, hospitals and federal agency budgets as JSON/CSV, with provenance on every record",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://publicdatahub.org",
         "Category": "Government"
     },
     {
