@@ -1,5 +1,5 @@
 {
-"count": 2258,
+"count": 2259,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -8455,6 +8455,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://github.com/bartervg/barter.vg/wiki",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "Battle Training Open Data",
+        "Description": "Public standings for a programming game, with bot rankings and results by coding agent or model in JSON and CSV",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://battle.training/",
         "Category": "Games & Comics"
     },
     {
