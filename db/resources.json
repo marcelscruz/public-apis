@@ -1,5 +1,5 @@
 {
-"count": 2255,
+"count": 2256,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2175,6 +2175,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.linkedcamp.com",
+        "Category": "Business"
+    },
+    {
+        "API": "Listingrail",
+        "Description": "Live sale and rental property listings from 22 portals in 13 countries (Zillow, Rightmove, Idealista, ImmoScout24, Bayut and more) in one schema",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://listingrail.com",
         "Category": "Business"
     },
     {
