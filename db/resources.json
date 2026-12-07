@@ -1,5 +1,5 @@
 {
-"count": 2266,
+"count": 2267,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7439,6 +7439,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://biquote.io",
+        "Category": "Finance"
+    },
+    {
+        "API": "Black Flag Alert",
+        "Description": "UK company credit risk (R-Score 0-100), financials, CCJs and High Court petitions across 5.1M E&W firms. Free 14-day trial API key",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://blackflagalert.com/developers",
         "Category": "Finance"
     },
     {
