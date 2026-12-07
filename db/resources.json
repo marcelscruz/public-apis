@@ -1,5 +1,5 @@
 {
-"count": 2268,
+"count": 2269,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14263,6 +14263,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://pulsedive.com/api/",
+        "Category": "Security"
+    },
+    {
+        "API": "Scanify",
+        "Description": "Link safety checks: redirect chain, domain age, look-alike brand names and an allow, review or block answer with reasons",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://scanify.to",
         "Category": "Security"
     },
     {
