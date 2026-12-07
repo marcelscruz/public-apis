@@ -1109,6 +1109,7 @@
 | [El mapa del agua](https://elmapadelagua.com/api-dureza-agua) | Water hardness (°fH) of Spanish municipalities by INE code or postal code, with the source and date of each analysis | No | Yes |
 | [Elpriser i dag](https://elprisernaidag.se/api/) | Swedish electricity spot prices including VAT and energy tax, in 15-minute intervals | No | Yes |
 | [GrünstromIndex](https://gruenstromindex.de/) | Green Power Index for Germany (Grünstromindex/GSI) | No | Yes |
+| [InfoPlatform](https://grid.infoplatform.ai) | Live electricity demand and generation from grid operators in about 60 countries, plus wholesale prices, with source, licence and timestamp on every reading | No | Yes |
 | [IQAir](https://www.iqair.com/air-pollution-data-api) | Air quality and weather data | `apiKey` | Unknown |
 | [Luchtmeetnet](https://api-docs.luchtmeetnet.nl/) | Predicted and actual air quality components for The Netherlands (RIVM) | No | Unknown |
 | [National Grid ESO](https://data.nationalgrideso.com/) | Open data from Great Britain’s Electricity System Operator | No | Unknown |
