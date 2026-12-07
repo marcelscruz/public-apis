@@ -434,6 +434,7 @@
 | [markerapi](https://markerapi.com) | Trademark Search | No | Unknown |
 | [Mydentify](https://mydentify.com) | Startup-directory research and weekly product leaderboard data | No | Yes |
 | [NioLeads](https://nioleads.com/apidoc) | LinkedIn Email Finder and Email Verifier | `apiKey` | Yes |
+| [OhSpotted](https://www.ohspotted.com) | Company and hiring signals from public LinkedIn company pages and job posts, read daily, for prospecting and account monitoring | `apiKey` | No |
 | [Prisma Reviews](https://prismareviews.com) | Read and reply to reviews from Google, the App Store, Google Play, Trustpilot and 60+ platforms in one JSON format | `apiKey` | No |
 | [Privatus Analytics](https://privatusanalytics.com) | Cookieless website analytics. Read visitors, pages, sources, goals and funnels for your sites | `apiKey` | Yes |
 | [Project Cost Estimator](https://projectcostestimator.com/api-docs) | Cost, timeline and complexity estimates for website, ecommerce and app projects | `apiKey` | Yes |
