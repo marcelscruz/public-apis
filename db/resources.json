@@ -1,5 +1,5 @@
 {
-"count": 2267,
+"count": 2268,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14543,6 +14543,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://fakeapi.platzi.com/",
+        "Category": "Shopping"
+    },
+    {
+        "API": "PriceBell",
+        "Description": "Google Shopping price tracking in 33 countries: product search, price history, sellers, cross-country comparison and price-drop alerts",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.pricebell.dev",
         "Category": "Shopping"
     },
     {
