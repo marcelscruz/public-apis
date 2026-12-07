@@ -1,5 +1,5 @@
 {
-"count": 2268,
+"count": 2269,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2279,6 +2279,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://nioleads.com/apidoc",
+        "Category": "Business"
+    },
+    {
+        "API": "OhSpotted",
+        "Description": "Company and hiring signals from public LinkedIn company pages and job posts, read daily, for prospecting and account monitoring",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.ohspotted.com",
         "Category": "Business"
     },
     {
