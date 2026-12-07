@@ -1,5 +1,5 @@
 {
-"count": 2260,
+"count": 2261,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14871,6 +14871,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://docs.microsoft.com/en-us/linkedin/",
+        "Category": "Social"
+    },
+    {
+        "API": "LurkAPI",
+        "Description": "LurkAPI turns public pages on 16 social platforms into clean JSON. One GET request, about a second on average, most calls 1 credit. 100 free credits, no card",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://lurkapi.com",
         "Category": "Social"
     },
     {
