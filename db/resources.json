@@ -1,5 +1,5 @@
 {
-"count": 2268,
+"count": 2269,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14271,6 +14271,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://securitytrails.com/corp/api",
+        "Category": "Security"
+    },
+    {
+        "API": "secuveri",
+        "Description": "Swiss identity and age verification: ID document and NFC chip checks, liveness, face match and AML screening via one API",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://secuveri.com",
         "Category": "Security"
     },
     {
