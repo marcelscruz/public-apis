@@ -930,6 +930,7 @@
 | [Wordnik](https://developer.wordnik.com) | Dictionary Data | `apiKey` | Unknown |
 | [Words](https://www.wordsapi.com/docs/) | Definitions and synonyms for more than 150,000 words | `apiKey` | Unknown |
 | [WordsAPI](https://www.wordsapi.com/docs/) | An API for the English Language. Find definitions, related words, and more | `apiKey` | Unknown |
+| [WordSoHard](https://wordsohard.com) | Word-game dictionary: definitions with Scrabble validity and tile score, bulk word checks, and letter unscrambling | No | Yes |
 
 **[⬆ Back to Index](#index)**
 
