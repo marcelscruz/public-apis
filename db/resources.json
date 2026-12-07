@@ -1,5 +1,5 @@
 {
-"count": 2259,
+"count": 2260,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -12495,6 +12495,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://ridb.recreation.gov/",
+        "Category": "Open Data"
+    },
+    {
+        "API": "Reference Source",
+        "Description": "Regulatory thresholds, statutory deadlines, end-of-support and AI model retirement dates, each value with its source URL and the sentence that states it",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://referencesource.org/api/",
         "Category": "Open Data"
     },
     {
