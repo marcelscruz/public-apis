@@ -1,5 +1,5 @@
 {
-"count": 2267,
+"count": 2268,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6527,6 +6527,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://bouncenot.com/",
+        "Category": "Email"
+    },
+    {
+        "API": "Bulko",
+        "Description": "Cold email campaigns and SMTP relay: launch campaigns, import subscribers, read stats and replies, check balance. 500 free campaign credits on signup",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://bulko.io",
         "Category": "Email"
     },
     {
