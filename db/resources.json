@@ -1,5 +1,5 @@
 {
-"count": 2264,
+"count": 2265,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2087,6 +2087,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://esavendors.fyi",
+        "Category": "Business"
+    },
+    {
+        "API": "FacturFlow",
+        "Description": "European EN 16931 e-invoice validator, PDF/A-3 generator, and DATEV EXTF converter for ZUGFeRD 2.3, Factur-X, and XRechnung 3.0",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://einvoice.ii-x.com/docs",
         "Category": "Business"
     },
     {
