@@ -1,5 +1,5 @@
 {
-"count": 2254,
+"count": 2255,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14439,6 +14439,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://openaxia.com",
+        "Category": "Shopping"
+    },
+    {
+        "API": "ParseShelf",
+        "Description": "Amazon US Best Sellers history, price/BSR tracking, and structured product data via REST API and MCP; not affiliated with Amazon",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://parseshelf.com",
         "Category": "Shopping"
     },
     {
