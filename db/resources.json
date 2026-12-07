@@ -1,5 +1,5 @@
 {
-"count": 2256,
+"count": 2257,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7103,6 +7103,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://gruenstromindex.de/",
+        "Category": "Environment"
+    },
+    {
+        "API": "InfoPlatform",
+        "Description": "Live electricity demand and generation from grid operators in about 60 countries, plus wholesale prices, with source, licence and timestamp on every reading",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://grid.infoplatform.ai",
         "Category": "Environment"
     },
     {
