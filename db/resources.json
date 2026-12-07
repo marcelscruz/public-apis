@@ -1,5 +1,5 @@
 {
-"count": 2269,
+"count": 2268,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -9671,14 +9671,6 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://ip.app",
-        "Category": "Geocoding"
-    },
-    {
-        "API": "IP2Location",
-        "Description": "IP geolocation web service to get more than 55 parameters",
-        "Auth": "apiKey",
-        "Cors": "unknown",
-        "Link": "https://www.ip2location.com/web-service/ip2location",
         "Category": "Geocoding"
     },
     {
