@@ -1,5 +1,5 @@
 {
-"count": 2262,
+"count": 2263,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -359,6 +359,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://keenable.ai",
+        "Category": "AI"
+    },
+    {
+        "API": "Kling AI",
+        "Description": "Text-to-video, image-to-video, motion control, and 4K image generation over REST and remote OAuth 2.1 MCP",
+        "Auth": "OAuth",
+        "Cors": "no",
+        "Link": "https://kling.ai",
         "Category": "AI"
     },
     {
