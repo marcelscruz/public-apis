@@ -1,5 +1,5 @@
 {
-"count": 2257,
+"count": 2258,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -5863,6 +5863,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.wordsapi.com/docs/",
+        "Category": "Dictionaries"
+    },
+    {
+        "API": "WordSoHard",
+        "Description": "Word-game dictionary: definitions with Scrabble validity and tile score, bulk word checks, and letter unscrambling",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://wordsohard.com",
         "Category": "Dictionaries"
     },
     {
