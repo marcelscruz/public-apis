@@ -1,5 +1,5 @@
 {
-"count": 2286,
+"count": 2287,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -9263,6 +9263,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://tetr.io/about/api/",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "The Board Game Database",
+        "Description": "Board games in 7 languages: players, play time, designers, publishers, awards and rules",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://docs.theboardgamedb.com/",
         "Category": "Games & Comics"
     },
     {
