@@ -1,5 +1,5 @@
 {
-"count": 2287,
+"count": 2288,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -10175,6 +10175,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://vpndetection.io",
+        "Category": "Geocoding"
+    },
+    {
+        "API": "What Is My IP by RahaKit",
+        "Description": "Free IP geolocation API: public IPv4/IPv6, country, city, coordinates, timezone, ASN and ISP for the caller",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://rahakit.com/what-is-my-ip/",
         "Category": "Geocoding"
     },
     {
