@@ -1,5 +1,5 @@
 {
-"count": 2278,
+"count": 2279,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2199,6 +2199,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://rapidapi.com/librevlad/api/google-trends-explore",
+        "Category": "Business"
+    },
+    {
+        "API": "Highseat",
+        "Description": "Cookieless web analytics. Read visitors, pages, sources, goals, funnels and revenue for your sites",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://highseat.com",
         "Category": "Business"
     },
     {
