@@ -1,5 +1,5 @@
 {
-"count": 2279,
+"count": 2278,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -11151,14 +11151,6 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://covid-19.dataflowkit.com",
-        "Category": "Health"
-    },
-    {
-        "API": "EDmedPrices",
-        "Description": "Live US cash prices for erectile dysfunction medication (sildenafil, tadalafil, Viagra, Cialis) at online clinics and cash pharmacies, dated and compared per dose",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://edmedprices.com/assistants",
         "Category": "Health"
     },
     {
