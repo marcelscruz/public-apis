@@ -1,5 +1,5 @@
 {
-"count": 2274,
+"count": 2275,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -15455,6 +15455,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://ocblacktop.com/api",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "Bzzoiro Sports Data",
+        "Description": "Football, tennis, basketball, hockey, darts and esports: live scores, lineups, shot-level xG, player stats, bookmaker odds and predictions. Free football tier",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://sports.bzzoiro.com",
         "Category": "Sports & Fitness"
     },
     {
