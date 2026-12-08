@@ -1,5 +1,5 @@
 {
-"count": 2283,
+"count": 2284,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -15231,6 +15231,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://socialdata.tools",
+        "Category": "Social"
+    },
+    {
+        "API": "SocialFaktory",
+        "Description": "Write posts in a brand's voice, make short videos, then schedule and publish them on 8 social channels and read the results",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://www.socialfaktory.com",
         "Category": "Social"
     },
     {
