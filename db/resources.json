@@ -1,5 +1,5 @@
 {
-"count": 2284,
+"count": 2285,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -12463,6 +12463,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://www.destatis.de/EN/Service/OpenData/api-webservice.html",
+        "Category": "Open Data"
+    },
+    {
+        "API": "GlobalVisions Agent Data",
+        "Description": "Structured JSON feeds for SEC EDGAR, EU TED tenders, DeFiLlama, Polymarket, ECB FX, US Treasury, Federal Register, ClinicalTrials, openFDA & CISA KEV",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://globalvisions.it/agent-data/",
         "Category": "Open Data"
     },
     {
