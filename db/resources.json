@@ -1,5 +1,5 @@
 {
-"count": 2288,
+"count": 2289,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -1439,6 +1439,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://metmuseum.github.io/",
+        "Category": "Art & Design"
+    },
+    {
+        "API": "Mint",
+        "Description": "Generate, revise, and download GLB 3D models from text or images, plus a free CC0 3D catalog",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://docs.mint.gg/developers/quickstart",
         "Category": "Art & Design"
     },
     {
