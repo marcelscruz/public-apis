@@ -1,5 +1,5 @@
 {
-"count": 2269,
+"count": 2270,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -17359,6 +17359,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apyhub.com/utility/job-extract-video-audio",
+        "Category": "Video"
+    },
+    {
+        "API": "FilmeeAi",
+        "Description": "Auto-edit talking-head videos (subtitles, BGM, beautify, explainer animation) or make narrated anime from a story idea. Free monthly credits",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://filmee.app/developers",
         "Category": "Video"
     },
     {
