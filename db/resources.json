@@ -1,5 +1,5 @@
 {
-"count": 2276,
+"count": 2277,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -3999,6 +3999,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://wisepim.com/developers/open-data",
+        "Category": "Data Validation"
+    },
+    {
+        "API": "XRechnung Pro",
+        "Description": "Create and validate German e-invoices (XRechnung, ZUGFeRD) with the official KoSIT validator, free tier without key",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://xrechnung-pro.de",
         "Category": "Data Validation"
     },
     {
