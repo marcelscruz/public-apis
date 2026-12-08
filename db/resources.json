@@ -1,5 +1,5 @@
 {
-"count": 2275,
+"count": 2276,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -4079,6 +4079,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.agentseo.dev/",
+        "Category": "Development"
+    },
+    {
+        "API": "agentsvc.io",
+        "Description": "133 pay-per-call APIs for AI agents: web scraping and search, PDF/OCR, email verification, company checks, crypto data, LLM chat",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://agentsvc.io",
         "Category": "Development"
     },
     {
