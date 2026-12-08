@@ -1,5 +1,5 @@
 {
-"count": 2281,
+"count": 2282,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -16791,6 +16791,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://developer.schiphol.nl/",
+        "Category": "Transportation"
+    },
+    {
+        "API": "SkyLink",
+        "Description": "ADS-B aircraft positions, flight status, METAR and TAF weather, NOTAMs and airport data in one versioned REST API",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://skylinkapi.com",
         "Category": "Transportation"
     },
     {
