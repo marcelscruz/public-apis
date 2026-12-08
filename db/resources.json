@@ -1,5 +1,5 @@
 {
-"count": 2282,
+"count": 2283,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -12615,6 +12615,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://referencesource.org/api/",
+        "Category": "Open Data"
+    },
+    {
+        "API": "rytify",
+        "Description": "Verified facts with source, date and trust level on companies (LEI, headquarters), universities, species, genes, airports and official codes",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://rytify.com",
         "Category": "Open Data"
     },
     {
