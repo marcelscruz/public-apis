@@ -2290,6 +2290,7 @@
 | [Bet Better](https://betbetter.world) | Free open JSON API for sports model win probabilities and fair odds across 13 leagues. No key required, CC BY 4.0 | No | Yes |
 | [BirdieAPI](https://birdieapi.com) | PGA Tour golf since 2001: leaderboards, hole-by-hole scores, courses, ratings and major winner odds | `apiKey` | Yes |
 | [Blacktop Motorsport API](https://ocblacktop.com/api) | Motorsport results, standings and schedules, with live timing for F1, NASCAR, IndyCar and WRC | `apiKey` | Yes |
+| [Bzzoiro Sports Data](https://sports.bzzoiro.com) | Football, tennis, basketball, hockey, darts and esports: live scores, lineups, shot-level xG, player stats, bookmaker odds and predictions. Free football tier | `apiKey` | Yes |
 | [City Bikes](https://api.citybik.es/v2/) | City Bikes around the world | No | Unknown |
 | [Cloudbet](https://www.cloudbet.com/api/) | Official Cloudbet API provides real-time sports odds and betting API to place bets programmatically | `apiKey` | Yes |
 | [CollegeFootballData.com](https://collegefootballdata.com) | Unofficial detailed American college football statistics, records, and results API | `apiKey` | Unknown |
