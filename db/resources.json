@@ -15803,7 +15803,7 @@
     },
     {
         "API": "Odds-API.io",
-        "Description": "Pre-match and live betting odds from 450+ bookmakers across 34 sports over REST and WebSocket",
+        "Description": "Pre-match and live betting odds from 500+ bookmakers across 37 sports over REST and WebSocket",
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://odds-api.io",
