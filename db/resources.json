@@ -1,5 +1,5 @@
 {
-"count": 2280,
+"count": 2281,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2559,6 +2559,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://digidates.de/en/",
+        "Category": "Calendar"
+    },
+    {
+        "API": "European Public Holidays & Business Days",
+        "Description": "Public and bank holidays, substitute days and business-day math for 30 European countries and the 16 German states, 2020-2035. Free plan: 100 requests a month",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/agebreak/api/european-public-holidays-business-days",
         "Category": "Calendar"
     },
     {
