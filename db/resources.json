@@ -1,5 +1,5 @@
 {
-"count": 2279,
+"count": 2280,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -15215,6 +15215,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://socialdata.tools",
+        "Category": "Social"
+    },
+    {
+        "API": "SocialTap",
+        "Description": "Public profiles, posts, comments, transcripts and ad libraries from TikTok, Instagram, YouTube, X, Reddit, LinkedIn and more, in one schema, plus an MCP server",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://socialtap.dev",
         "Category": "Social"
     },
     {
