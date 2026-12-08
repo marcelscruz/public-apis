@@ -1,5 +1,5 @@
 {
-"count": 2285,
+"count": 2286,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6567,6 +6567,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apyhub.com/utility/validator-academic-email",
+        "Category": "Email"
+    },
+    {
+        "API": "Ackuna",
+        "Description": "Email infrastructure with an inbox API for AI agents: create inboxes, get replies by webhook and answer in thread. Also newsletters and an SMTP relay",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://ackuna.com",
         "Category": "Email"
     },
     {
