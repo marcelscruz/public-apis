@@ -1,5 +1,5 @@
 {
-"count": 2272,
+"count": 2273,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -519,6 +519,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://prismix.dev",
+        "Category": "AI"
+    },
+    {
+        "API": "RepoForAI",
+        "Description": "Free public REST API, Streamable HTTP MCP (/mcp), and dynamic SVG badges for live open-source AI GitHub trends, health scores, and SPDX license checks",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://repoforai.com/developers",
         "Category": "AI"
     },
     {
