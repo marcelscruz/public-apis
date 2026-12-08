@@ -3043,10 +3043,10 @@
     },
     {
         "API": "CabalSpy",
-        "Description": "Real-time KOL, smart money and whale wallet tracking across Solana, Ethereum, BNB Chain, Base and Robinhood Chain. 2,000+ labeled wallets, REST and WebSocket",
+        "Description": "Real-time trades, holdings and PnL of 6,000+ labeled KOL, Smart Money and whale wallets on Solana, BNB, Base, Ethereum, Robinhood Chain and Elysium",
         "Auth": "apiKey",
-        "Cors": "unknown",
-        "Link": "https://www.cabalspy.xyz/",
+        "Cors": "yes",
+        "Link": "https://docs.cabalspy.xyz/",
         "Category": "Cryptocurrency"
     },
     {
