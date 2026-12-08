@@ -1,5 +1,5 @@
 {
-"count": 2277,
+"count": 2278,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -1823,6 +1823,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://greenlitbooks.com/developers",
+        "Category": "Books"
+    },
+    {
+        "API": "Gurbani Soul",
+        "Description": "Daily Hukamnama from Sri Harmandir Sahib, Amritsar: verbatim Gurmukhi from Sri Guru Granth Sahib Ji, cited by Ang, with a SHA-256 check",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://gurbanisoul.com",
         "Category": "Books"
     },
     {
