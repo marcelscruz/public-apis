@@ -1,5 +1,5 @@
 {
-"count": 2278,
+"count": 2279,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -583,6 +583,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://sfwapi.dev",
+        "Category": "AI"
+    },
+    {
+        "API": "ShopAIPro",
+        "Description": "Hosted API for Codex CLI with paid five-hour access and prepaid API credits",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://shopaipro.tech/en/codex-ai",
         "Category": "AI"
     },
     {
