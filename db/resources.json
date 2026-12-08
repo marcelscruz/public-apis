@@ -1,5 +1,5 @@
 {
-"count": 2273,
+"count": 2274,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -23,6 +23,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.agentik.cc",
+        "Category": "AI"
+    },
+    {
+        "API": "AI Apps That Work",
+        "Description": "Free JSON tools for model prices, shutdown dates, cost per usable AI result, and A/B test sample sizing",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://aiappsthatwork.com/connect#json-api",
         "Category": "AI"
     },
     {
