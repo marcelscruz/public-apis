@@ -701,6 +701,7 @@
 | [AgentDeals](https://agentdeals.dev/api) | Search and compare developer free tiers, startup credits, and pricing changes | No | Yes |
 | [AgentSandboxes](https://agentsandboxes.fyi) | Directory of cloud sandbox providers for AI agents with source-linked specs | No | Yes |
 | [AgentSEO](https://www.agentseo.dev/) | SEO API for AI agents: SERP analysis, keyword research, rank tracking, content gaps, and AI visibility workflows via REST and MCP | `apiKey` | No |
+| [agentsvc.io](https://agentsvc.io) | 133 pay-per-call APIs for AI agents: web scraping and search, PDF/OCR, email verification, company checks, crypto data, LLM chat | `apiKey` | Yes |
 | [Agify.io](https://agify.io) | Estimates the age from a first name | No | Yes |
 | [AI SENSE](https://aisense.no) | Utility endpoints: time, hashing, encoding, QR codes, HTML to PDF, JSON, images, webhooks and temporary storage | No | Yes |
 | [Allscreenshots](https://allscreenshots.com) | Website screenshots and PDFs with full-page capture, dark mode, ad blocking and bulk requests | `apiKey` | No |
