@@ -1,5 +1,5 @@
 {
-"count": 2271,
+"count": 2272,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -4575,6 +4575,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://formforge-api.vercel.app",
+        "Category": "Development"
+    },
+    {
+        "API": "GP Digital Web Data",
+        "Description": "Company enrichment from a domain, jobs from Greenhouse, Lever and Ashby, and Shopify products",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/gpdigitaltools/api/gp-digital-web-data-api-2",
         "Category": "Development"
     },
     {
