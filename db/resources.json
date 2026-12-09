@@ -1,5 +1,5 @@
 {
-"count": 2300,
+"count": 2301,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6831,6 +6831,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.mailchannels.com/email-api/",
+        "Category": "Email"
+    },
+    {
+        "API": "MailCheck",
+        "Description": "Disposable email, alias and MX domain verification API covering 95,000+ domains (OpenAPI, free tier without key)",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://mailcheck.moersbergerit.de",
         "Category": "Email"
     },
     {
