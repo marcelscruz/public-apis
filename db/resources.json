@@ -1,5 +1,5 @@
 {
-"count": 2298,
+"count": 2299,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6719,6 +6719,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://fake-email.pro/api",
+        "Category": "Email"
+    },
+    {
+        "API": "FormGuard",
+        "Description": "Check email domains (MX, disposable, typos), phone numbers and URLs in web forms. Free, no key",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://formguard.org",
         "Category": "Email"
     },
     {
