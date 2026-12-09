@@ -1,5 +1,5 @@
 {
-"count": 2297,
+"count": 2298,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14831,6 +14831,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://developer.tokopedia.com/openapi/guide/#/",
+        "Category": "Shopping"
+    },
+    {
+        "API": "URL to Price",
+        "Description": "Price, old price, currency, stock status and product details from any online store by a product page URL",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://urltoprice.com",
         "Category": "Shopping"
     },
     {
