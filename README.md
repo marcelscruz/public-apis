@@ -2572,6 +2572,7 @@
 | [NHTSA](https://vpic.nhtsa.dot.gov/api/) | NHTSA Product Information Catalog and Vehicle Listing | No | Unknown |
 | [Smartcar](https://smartcar.com/docs/) | Lock and unlock vehicles and get data like odometer reading and location. Works on most new cars | `OAuth` | Yes |
 | [TrafficEye.AI](https://www.trafficeye.ai/) | ANPR/ALPR and vehicle recognition API for license plate OCR, country, make, model, generation, color and vehicle attributes from images | `apiKey` | Unknown |
+| [Vehicle Recall Monitor](https://wryborg.com/pricing/vehicle-recall/) | Normalized NHTSA vehicle recalls and a VIN lookup that matches campaigns by make, model and year. Not a per-VIN repair-status check | `apiKey` | No |
 | [Window Sticker](https://windowsticker.org/api-docs) | Original factory Monroney label PDF and full spec decode by VIN | No | Yes |
 
 **[⬆ Back to Index](#index)**
