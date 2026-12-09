@@ -2149,6 +2149,7 @@
 | [Pulsedive](https://pulsedive.com/api/) | Scan, search and collect threat intelligence data in real-time | `apiKey` | Unknown |
 | [Scanify](https://scanify.to) | Link safety checks: redirect chain, domain age, look-alike brand names and an allow, review or block answer with reasons | `apiKey` | Yes |
 | [Scavenger Security Labs](https://api.leanupjs.org) | Pay-per-call Base USDC x402 API & Remote MCP for Solana rug, EVM token/hook, wallet, URL, and npm/PyPI supply-chain audits | No | Yes |
+| [Secably](https://secably.com/docs/api/) | External attack surface monitoring: add domains, trigger scans, list subdomains, open ports, findings with CVEs and A to F risk grades, alerts and webhooks | `apiKey` | No |
 | [SecurityTrails](https://securitytrails.com/corp/api) | Domain and IP related information such as current and historical WHOIS and DNS records | `apiKey` | Unknown |
 | [secuveri](https://secuveri.com) | Swiss identity and age verification: ID document and NFC chip checks, liveness, face match and AML screening via one API | `apiKey` | Unknown |
 | [Shodan](https://developer.shodan.io/) | Search engine for Internet connected devices | `apiKey` | Unknown |
