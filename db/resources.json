@@ -1,5 +1,5 @@
 {
-"count": 2290,
+"count": 2291,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -15471,6 +15471,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://xquik.com",
+        "Category": "Social"
+    },
+    {
+        "API": "Zernio",
+        "Description": "One API to post on 11 social networks, answer DMs and comments, run ads on 12 networks, send WhatsApp and SMS, and read analytics",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://zernio.com",
         "Category": "Social"
     },
     {
