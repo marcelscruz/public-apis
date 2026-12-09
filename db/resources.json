@@ -1,5 +1,5 @@
 {
-"count": 2301,
+"count": 2302,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7647,6 +7647,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://sandbox.developerhub.citi.com/api-catalog-list",
+        "Category": "Finance"
+    },
+    {
+        "API": "Contas da Lia",
+        "Description": "Brazilian payroll and tax calculations with 2026 tables: net salary, INSS, IRRF, vacation, severance, CBS",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://contasdalia.com.br",
         "Category": "Finance"
     },
     {
