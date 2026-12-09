@@ -1,5 +1,5 @@
 {
-"count": 2294,
+"count": 2295,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -11055,6 +11055,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://represent.opennorth.ca/",
+        "Category": "Government"
+    },
+    {
+        "API": "SovSales Radar",
+        "Description": "German public procurement MCP server: 3 open tender matches without sign-in (/mcp/public) and full OAuth connector (/mcp)",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://sovereignsalesswarm.de",
         "Category": "Government"
     },
     {
