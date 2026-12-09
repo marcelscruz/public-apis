@@ -1,5 +1,5 @@
 {
-"count": 2295,
+"count": 2296,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -9047,6 +9047,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://opentdb.com/api_config.php",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "PalBreeder",
+        "Description": "Palworld breeding data as JSON: 299 Pals, parent combos and passive skills",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://palbreeder.org",
         "Category": "Games & Comics"
     },
     {
