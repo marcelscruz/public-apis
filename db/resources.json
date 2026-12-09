@@ -1,5 +1,5 @@
 {
-"count": 2301,
+"count": 2299,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6522,14 +6522,6 @@
         "Category": "Documents & Productivity"
     },
     {
-        "API": "Stellary",
-        "Description": "Project management for teams and AI agents via hosted MCP (boards, cards, missions, approvals)",
-        "Auth": "apiKey",
-        "Cors": "unknown",
-        "Link": "https://stellary.co",
-        "Category": "Documents & Productivity"
-    },
-    {
         "API": "Tanod",
         "Description": "Pay-per-call PDF, Office, image and audio APIs; x402 or prepaid keys",
         "Auth": "apiKey",
@@ -12999,14 +12991,6 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://akshaykumar-rest.vercel.app/",
-        "Category": "Personality"
-    },
-    {
-        "API": "CosmyDay",
-        "Description": "Natal charts, horoscopes, retrogrades, moon phases and eclipses computed from the Swiss Ephemeris",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://cosmyday.com",
         "Category": "Personality"
     },
     {
