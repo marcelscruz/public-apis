@@ -1048,6 +1048,7 @@
 | [Emailverifier](https://emailverifier.dev) | Email verification API for deliverability, disposable and temp-mail detection, role addresses and typo suggestions | `apiKey` | No |
 | [FairValid](https://fairvalid.com) | Verify email addresses or CSV lists, retrieve job results and check workspace credits through a self-serve server API | `apiKey` | No |
 | [Fake Email](https://fake-email.pro/api) | Disposable inboxes for automated email tests: long-poll for the email and get its OTP code and confirmation link, free key, npm and PyPI SDKs | `apiKey` | No |
+| [FormGuard](https://formguard.org) | Check email domains (MX, disposable, typos), phone numbers and URLs in web forms. Free, no key | No | Yes |
 | [FreeCustom.Email](https://freecustom.email) | Disposable email inboxes with OTP extraction and real-time WebSocket events | `apiKey` | Yes |
 | [Guerrilla Mail](https://www.guerrillamail.com/GuerrillaMailAPI.html) | Disposable temporary Email addresses | No | Unknown |
 | [Hail](https://hail.so) | Add AI calls, SMS, and email to apps and AI agents through one API | `apiKey` | No |
