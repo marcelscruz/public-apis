@@ -306,6 +306,7 @@
 | [Luw Studio](https://studio.luw.ai) | OpenAI-compatible API to an AI agent that builds and changes 3D building projects: rooms, doors, windows, stairs and furniture | `apiKey` | No |
 | [Magnific Icons API](https://docs.magnific.com/api-reference/icons/icons-api) | Icon search and download API by Freepik (formerly Iconfinder) | `apiKey` | Unknown |
 | [Metropolitan Museum of Art](https://metmuseum.github.io/) | Met Museum of Art | No | No |
+| [Mint](https://docs.mint.gg/developers/quickstart) | Generate, revise, and download GLB 3D models from text or images, plus a free CC0 3D catalog | `apiKey` | Yes |
 | [Mockupanda](https://www.mockupanda.com/mockup-api) | Put artwork into realistic mockups: framed wall art and posters in rooms, tees, hoodies, mugs and tote bags. Your own templates work too | `apiKey` | No |
 | [Noun Project](https://api.thenounproject.com/index.html) | Icons | `OAuth` | Unknown |
 | [OG Stamp](https://ogstamp.com) | Open Graph and social card PNGs from a title or a page URL. One-time credits, no subscription | `apiKey` | Yes |
@@ -553,7 +554,7 @@
 | [BtcTurk](https://docs.btcturk.com/) | Real-time cryptocurrency data, graphs and API that allows buy&sell | `apiKey` | Yes |
 | [Bybit](https://bybit-exchange.github.io/docs) | Cryptocurrency data feed and algorithmic trading | `apiKey` | Unknown |
 | [ByKaranteli](https://bykaranteli.com) | Cross-exchange crypto derivatives data: funding rates, open interest, liquidation maps, options flow, ETF flows and Fear & Greed. JSON and CSV, free key with a verified account | `apiKey` | Yes |
-| [CabalSpy](https://www.cabalspy.xyz/) | Real-time KOL, smart money and whale wallet tracking across Solana, Ethereum, BNB Chain, Base and Robinhood Chain. 2,000+ labeled wallets, REST and WebSocket | `apiKey` | Unknown |
+| [CabalSpy](https://docs.cabalspy.xyz/) | Real-time trades, holdings and PnL of 6,000+ labeled KOL, Smart Money and whale wallets on Solana, BNB, Base, Ethereum, Robinhood Chain and Elysium | `apiKey` | Yes |
 | [Chord](https://getchord.xyz) | DEX aggregator API with best-route quotes split across DEXs and unsigned swap transactions on Base, Arbitrum, BNB Chain, Avalanche, Monad and more | No | Yes |
 | [Codex Data](https://www.codex.io) | Real-time and historical token prices, charts and wallet data across 80+ blockchain networks | `apiKey` | Yes |
 | [CoinAPI](https://docs.coinapi.io/) | All Currency Exchanges integrate under a single api | `apiKey` | No |
@@ -1031,6 +1032,7 @@
 |---|---|---|---|
 | [Abstract Email Validation](https://www.abstractapi.com/email-verification-validation-api) | Validate email deliverability. 100 free requests on signup | `apiKey` | Yes |
 | [Academic Email API](https://apyhub.com/utility/validator-academic-email) | This API allows you to verify whether an email belongs to a recognized educational institution | `apiKey` | Yes |
+| [Ackuna](https://ackuna.com) | Email infrastructure with an inbox API for AI agents: create inboxes, get replies by webhook and answer in thread. Also newsletters and an SMTP relay | `apiKey` | No |
 | [anon.li](https://anon.li) | Create and manage anonymous email aliases, forwarding recipients, custom domains and end-to-end encrypted file drops | `apiKey` | No |
 | [Atomic Mail](https://atomicmail.ai) | Email for AI agents with programmatic inbox creation and send/receive over the open JMAP standard | `apiKey` | Unknown |
 | [Autentify Verify](https://www.autentify.com.br/verify/) | Brazilian email verification: deliverable, undeliverable, risky or unknown, with the reason | `apiKey` | No |
@@ -1403,6 +1405,7 @@
 | [TCGApi](https://tcgapi.dev) | Trading card game prices and historical data across 89+ games | `apiKey` | No |
 | [Tebex](https://docs.tebex.io/plugin/) | Tebex API for information about game purchases | `X-Mashape-Key` | No |
 | [TETR.IO](https://tetr.io/about/api/) | TETR.IO Tetra Channel API | No | Unknown |
+| [The Board Game Database](https://docs.theboardgamedb.com/) | Board games in 7 languages: players, play time, designers, publishers, awards and rules | No | Yes |
 | [The Trivia](https://the-trivia-api.com) | Random multiple choice trivia questions in 10 categories, filterable by difficulty, tag and region | No | Yes |
 | [TickerMint](https://tickermint.cards) | Daily market prices and price history for Pokemon, One Piece, Lorcana, Riftbound, Yu-Gi-Oh and Gundam cards and sealed products | No | No |
 | [Universalis](https://universalis.app/docs/index.html) | Final Fantasy XIV market board data | No | Yes |
@@ -1522,6 +1525,7 @@
 | [Utah AGRC](https://api.mapserv.utah.gov) | Utah Web API for geocoding Utah addresses | `apiKey` | Unknown |
 | [ViaCep](https://viacep.com.br) | Brazil RESTful zip codes API | No | Unknown |
 | [VPNDetection](https://vpndetection.io) | VPN, Tor and relay detection for any IP address, with country and ASN; proxy and hosting flags on paid plans | No | Yes |
+| [What Is My IP by RahaKit](https://rahakit.com/what-is-my-ip/) | Free IP geolocation API: public IPv4/IPv6, country, city, coordinates, timezone, ASN and ISP for the caller | No | Yes |
 | [What3Words](https://what3words.com) | Three words as rememberable and unique coordinates worldwide | `apiKey` | Unknown |
 | [Yandex.Maps Geocoder](https://yandex.com/dev/maps/geocoder) | Use geocoding to get an object's coordinates from its address | `apiKey` | Unknown |
 | [ZipCodeAPI](https://www.zipcodeapi.com) | US zip code distance, radius and location API | `apiKey` | Unknown |
