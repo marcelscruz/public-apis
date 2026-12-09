@@ -1,5 +1,5 @@
 {
-"count": 2300,
+"count": 2301,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -3375,6 +3375,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://messari.io/api",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "MintMe",
+        "Description": "Crypto exchange and free token creator: open market summary, ticker, assets, order book and trades without an API key",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://www.mintme.com/",
         "Category": "Cryptocurrency"
     },
     {
