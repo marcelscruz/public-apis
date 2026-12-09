@@ -1,5 +1,5 @@
 {
-"count": 2289,
+"count": 2290,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6311,6 +6311,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.nutrient.io/api/data-extraction-api/",
+        "Category": "Documents & Productivity"
+    },
+    {
+        "API": "Onyxcine PDF",
+        "Description": "Generate PDF invoices, AI reports, and OG cards from HTML, Markdown, URLs, or JSON templates with 50 free monthly renders",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://onyxcine.com/pdf",
         "Category": "Documents & Productivity"
     },
     {
