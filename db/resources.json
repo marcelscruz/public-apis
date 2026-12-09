@@ -1,5 +1,5 @@
 {
-"count": 2299,
+"count": 2300,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -13455,6 +13455,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://objectcut.com/",
+        "Category": "Photography"
+    },
+    {
+        "API": "Orshot",
+        "Description": "Automate Videos, PDFs and Images from templates for marketing, post to social platforms, and track and grow engagement",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://orshot.com",
         "Category": "Photography"
     },
     {
