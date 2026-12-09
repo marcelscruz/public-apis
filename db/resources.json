@@ -1,5 +1,5 @@
 {
-"count": 2299,
+"count": 2300,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2679,6 +2679,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://github.com/egno/work-calendar",
+        "Category": "Calendar"
+    },
+    {
+        "API": "TodayTally",
+        "Description": "Public holidays for 50+ countries, prayer times, city time zones and gold, currency and fuel rates. Free plan: 1,000 requests a day",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://todaytally.com/api",
         "Category": "Calendar"
     },
     {
