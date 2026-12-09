@@ -1,5 +1,5 @@
 {
-"count": 2291,
+"count": 2292,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14391,6 +14391,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://scanify.to",
+        "Category": "Security"
+    },
+    {
+        "API": "Scavenger Security Labs",
+        "Description": "Pay-per-call Base USDC x402 API & Remote MCP for Solana rug, EVM token/hook, wallet, URL, and npm/PyPI supply-chain audits",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://api.leanupjs.org",
         "Category": "Security"
     },
     {
