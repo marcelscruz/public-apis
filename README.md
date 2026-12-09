@@ -2140,6 +2140,7 @@
 | [Privacy.com](https://privacy.com/developer/docs) | Generate merchant-specific and one-time use credit card numbers that link back to your bank | `apiKey` | Unknown |
 | [Pulsedive](https://pulsedive.com/api/) | Scan, search and collect threat intelligence data in real-time | `apiKey` | Unknown |
 | [Scanify](https://scanify.to) | Link safety checks: redirect chain, domain age, look-alike brand names and an allow, review or block answer with reasons | `apiKey` | Yes |
+| [Scavenger Security Labs](https://api.leanupjs.org) | Pay-per-call Base USDC x402 API & Remote MCP for Solana rug, EVM token/hook, wallet, URL, and npm/PyPI supply-chain audits | No | Yes |
 | [SecurityTrails](https://securitytrails.com/corp/api) | Domain and IP related information such as current and historical WHOIS and DNS records | `apiKey` | Unknown |
 | [secuveri](https://secuveri.com) | Swiss identity and age verification: ID document and NFC chip checks, liveness, face match and AML screening via one API | `apiKey` | Unknown |
 | [Shodan](https://developer.shodan.io/) | Search engine for Internet connected devices | `apiKey` | Unknown |
