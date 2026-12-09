@@ -1,5 +1,5 @@
 {
-"count": 2292,
+"count": 2293,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -3439,6 +3439,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://ophis.fi",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "OursMeme",
+        "Description": "Perpetual futures data, OpenAPI, and remote MCP endpoints for BTC, ETH, and 24/7 Gold on BNB Chain Testnet with 0-Fee or Low-Fee market modes",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://ours.meme",
         "Category": "Cryptocurrency"
     },
     {
