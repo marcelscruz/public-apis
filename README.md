@@ -491,6 +491,7 @@
 | [Non-Working Days](https://isdayoff.ru) | Simple REST API for checking working, non-working or short days for Russia, CIS, USA and other | No | Yes |
 | [OpenHolidays API](https://www.openholidaysapi.org/) | Public and school holidays for many countries via an open REST API | No | Yes |
 | [Russian Calendar](https://github.com/egno/work-calendar) | Check if a date is a Russian holiday or not | No | No |
+| [TodayTally](https://todaytally.com/api) | Public holidays for 50+ countries, prayer times, city time zones and gold, currency and fuel rates. Free plan: 1,000 requests a day | `apiKey` | Yes |
 | [UK Bank Holidays](https://www.gov.uk/bank-holidays.json) | Bank holidays in England and Wales, Scotland and Northern Ireland | No | Unknown |
 
 **[⬆ Back to Index](#index)**
@@ -596,6 +597,7 @@
 | [Mempool](https://mempool.space/api) | Bitcoin API Service focusing on the transaction fee | No | No |
 | [MercadoBitcoin](https://api.mercadobitcoin.net/api/v4/docs) | Brazilian Cryptocurrency Information | No | Unknown |
 | [Messari](https://messari.io/api) | Provides API endpoints for thousands of crypto assets | No | Unknown |
+| [MintMe](https://www.mintme.com/) | Crypto exchange and free token creator: open market summary, ticker, assets, order book and trades without an API key | No | No |
 | [Mobula](https://mobula.io) | Real-time onchain market data, wallet portfolios, and trading streams across multiple chains | `apiKey` | Yes |
 | [Nexchange](https://nexchange2.docs.apiary.io/) | Automated cryptocurrency exchange service | No | Yes |
 | [NoncePay](https://noncepay.app) | Non-custodial crypto payment API: a deposit address per payment, forwarded to your wallet, with signed callbacks and payment links | No | Yes |
@@ -604,6 +606,7 @@
 | [OnchainCheck](https://onchaincheck.dev) | Pay-per-call onchain data for agents: token rug-risk scores, wallet profiles, whale trades and new pools on six chains, Polymarket and Hyperliquid trader data; paid in USDC via x402 | No | Yes |
 | [OpenSea](https://docs.opensea.io/reference/api-overview) | The Largest NFT Marketplace | `apiKey` | No |
 | [Ophis](https://ophis.fi) | Natural-language intent parser for DEX swaps across 11 EVM chains | No | Unknown |
+| [OursMeme](https://ours.meme) | Perpetual futures data, OpenAPI, and remote MCP endpoints for BTC, ETH, and 24/7 Gold on BNB Chain Testnet with 0-Fee or Low-Fee market modes | No | Yes |
 | [Paymos](https://paymos.io) | Stablecoin (USDT, USDC, USD1, DAI) and gold-backed XAUT payment gateway API across 13 networks with hosted checkout and signed webhooks | `apiKey` | No |
 | [Plaxswap](https://plaxswap.com) | Crypto swap quotes and orders across many networks, plus a payment gateway API with hosted checkout, payment links and signed webhooks | `apiKey` | No |
 | [Poloniex](https://docs.poloniex.com) | US based digital asset exchange | `apiKey` | Unknown |
@@ -764,6 +767,7 @@
 | [Discord Timestamp Generator](https://discordtimestampgen.com) | Turns an ISO 8601 datetime or a Unix time into Discord timestamp codes in all 7 styles, with a format list endpoint and an OpenAPI 3.1 spec | No | Yes |
 | [Docker Hub](https://docs.docker.com/docker-hub/api/latest/) | Interact with Docker Hub | `apiKey` | Yes |
 | [DomainDb Info](https://api.domainsdb.info/) | Domain name search to find all domains containing particular words/phrases/etc | No | Unknown |
+| [Dotslug](https://dotslug.com) | Domain availability across 30+ TLDs, 30 developer/social handles with 3-state verdicts, and neutral 7-registrar renewal pricing; REST API and MCP | `apiKey` | Yes |
 | [DownStatus](https://isitdownstatus.com) | Real-time status for GitHub, AWS, Discord and 90+ services | No | Yes |
 | [EnrichedNow](https://enrichednow.com) | Web scraping API: 450+ ready-made scrapers across 200+ sites returning structured JSON records. 1,000 free units a month. | `apiKey` | No |
 | [EveryInfra](https://everyinfra.com) | Structured data from 90 platforms (RedNote, Douyin, TikTok, Amazon and more), web search and CAPTCHA solving via REST or MCP | `apiKey` | No |
@@ -993,6 +997,7 @@
 | [Monday](https://developer.monday.com/) | Programmatically access and update data inside a monday.com account | `apiKey` | Unknown |
 | [Notion](https://developers.notion.com/docs/getting-started) | Integrate with Notion | `OAuth` | Unknown |
 | [Nutrient Data Extraction API](https://www.nutrient.io/api/data-extraction-api/) | Extract AI-ready JSON or Markdown from PDFs, scans, images, and Office files with OCR, schemas, source citations, confidence scores, and layout data | `apiKey` | Unknown |
+| [Onyxcine PDF](https://onyxcine.com/pdf) | Generate PDF invoices, AI reports, and OG cards from HTML, Markdown, URLs, or JSON templates with 50 free monthly renders | `apiKey` | Yes |
 | [Optiic](https://optiic.dev) | OCR API that extracts text from images and PDFs, sent as a file or a URL, with optional translation of the result | `apiKey` | Yes |
 | [pagespool](https://pagespool.com) | Hosted Docling, MarkItDown, WeasyPrint, Gotenberg, OCRmyPDF, veraPDF and EPUBCheck; free tier | `apiKey` | Unknown |
 | [PandaDoc](https://developers.pandadoc.com) | DocGen and eSignatures API | `apiKey` | No |
@@ -1015,7 +1020,6 @@
 | [RenderPDF.io](https://renderpdf.io) | HTML to PDF crazy fast, 500 pdfs/month + CDN-ready | `apiKey` | Yes |
 | [ReportForge](https://reportforge-api.vercel.app) | Generate styled HTML reports from CSV or JSON data with built-in templates | No | Yes |
 | [Restpack](https://restpack.io/) | Provides screenshot, HTML to PDF and content extraction APIs | `apiKey` | Unknown |
-| [Stellary](https://stellary.co) | Project management for teams and AI agents via hosted MCP (boards, cards, missions, approvals) | `apiKey` | Unknown |
 | [Tanod](https://tanod.dev/) | Pay-per-call PDF, Office, image and audio APIs; x402 or prepaid keys | `apiKey` | Yes |
 | [Todoist](https://developer.todoist.com) | Todo Lists | `OAuth` | Unknown |
 | [URL to Markdown](https://github.com/macsplit/urltomarkdown) | Convert web page to MarkDown | No | Yes |
@@ -1047,6 +1051,7 @@
 | [Emailverifier](https://emailverifier.dev) | Email verification API for deliverability, disposable and temp-mail detection, role addresses and typo suggestions | `apiKey` | No |
 | [FairValid](https://fairvalid.com) | Verify email addresses or CSV lists, retrieve job results and check workspace credits through a self-serve server API | `apiKey` | No |
 | [Fake Email](https://fake-email.pro/api) | Disposable inboxes for automated email tests: long-poll for the email and get its OTP code and confirmation link, free key, npm and PyPI SDKs | `apiKey` | No |
+| [FormGuard](https://formguard.org) | Check email domains (MX, disposable, typos), phone numbers and URLs in web forms. Free, no key | No | Yes |
 | [FreeCustom.Email](https://freecustom.email) | Disposable email inboxes with OTP extraction and real-time WebSocket events | `apiKey` | Yes |
 | [Guerrilla Mail](https://www.guerrillamail.com/GuerrillaMailAPI.html) | Disposable temporary Email addresses | No | Unknown |
 | [Hail](https://hail.so) | Add AI calls, SMS, and email to apps and AI agents through one API | `apiKey` | No |
@@ -1059,6 +1064,7 @@
 | [mail.tm](https://docs.mail.tm) | Temporary Email Service | No | Yes |
 | [MailboxValidator](https://www.mailboxvalidator.com/api-email-free) | Validate email address to improve deliverability | `apiKey` | Unknown |
 | [MailChannels](https://www.mailchannels.com/email-api/) | Send transactional email over HTTPS with official JavaScript, Python and PHP SDKs | `apiKey` | No |
+| [MailCheck](https://mailcheck.moersbergerit.de) | Disposable email, alias and MX domain verification API covering 95,000+ domains (OpenAPI, free tier without key) | No | Yes |
 | [MailCheck.ai](https://www.mailcheck.ai/#documentation) | Prevent users to sign up with temporary email addresses | No | Unknown |
 | [mailfloss](https://mailfloss.com) | Email verification for signup forms and lists. Stops spam signups by blocking disposable and invalid emails and suggests typo fixes, with 500 free a month | `apiKey` | Yes |
 | [MailTester Ninja](https://mailtester.ninja) | Real-time email verification checked live against the mail server: valid, invalid or catch-all, disposable detection, free tier without signup | `apiKey` | Yes |
@@ -1184,6 +1190,7 @@
 | [CardAPI](https://cardapi.dev) | Credit card fees, reward rates, welcome offers and benefits for US and Canadian cards | `apiKey` | No |
 | [Casheva](https://casheva.com) | Financial data for Argentina, Spain and Mexico: USD rates, inflation, Euribor, ICL | No | Yes |
 | [Citi](https://sandbox.developerhub.citi.com/api-catalog-list) | All Citigroup account and statement data APIs | `apiKey` | Unknown |
+| [Contas da Lia](https://contasdalia.com.br) | Brazilian payroll and tax calculations with 2026 tables: net salary, INSS, IRRF, vacation, severance, CBS | No | Yes |
 | [CreditUnions](https://creditunions.fyi) | US credit union eligibility and NCUA call-report data | No | Yes |
 | [CrowdWisdom Trading](https://www.crowdwisdomtrading.com) | Crowd sentiment score from -100 to +100 and the count of pro traders per ticker, daily and weekly. Free endpoints need no key; paid calls via x402 on Base | No | No |
 | [DataQuant](https://app.dataquant.trade) | Historical market data API for A-shares, HK, US stocks, crypto, indices and ETFs, plus macro data, in one schema | `apiKey` | Unknown |
@@ -1375,6 +1382,7 @@
 | [Multilingual Truth or Dare Game ](https://rapidapi.com/vintarok-vintarok-default/api/multilingual-truth-or-dare-party-date-game-api) | Truth or Dare party/date game with multilingual support and random challenges | `apiKey` | Yes |
 | [Nookipedia](https://api.nookipedia.com/) | Animal Crossing game data including villagers, items, and events | `apiKey` | Unknown |
 | [Open Trivia](https://opentdb.com/api_config.php) | Trivia Questions | No | Unknown |
+| [PalBreeder](https://palbreeder.org) | Palworld breeding data as JSON: 299 Pals, parent combos and passive skills | No | Yes |
 | [PandaScore](https://developers.pandascore.co/) | E-sports games and results | `apiKey` | Unknown |
 | [Path of Exile](https://www.pathofexile.com/developer/docs) | Path of Exile Game Information | `OAuth` | Unknown |
 | [PlayerDB](https://playerdb.co/) | Query Minecraft, Steam and XBox Accounts | No | Unknown |
@@ -1638,6 +1646,7 @@
 | [PRC Exam Schedule](https://api.whenisthenextboardexam.com/docs/) | Unofficial Philippine Professional Regulation Commission's examination schedule | No | Yes |
 | [ProcureData](https://procuredata.ca) | Canadian federal procurement contracts, tenders and awards | `apiKey` | Unknown |
 | [Represent by Open North](https://represent.opennorth.ca/) | Find Canadian Government Representatives | No | Unknown |
+| [SovSales Radar](https://sovereignsalesswarm.de) | German public procurement MCP server: 3 open tender matches without sign-in (/mcp/public) and full OAuth connector (/mcp) | No | Yes |
 | [Travel Risk](https://travelriskapi.com) | Government travel advisories, disaster and conflict alerts and country risk scores, plus flights, airports and in-flight Wi-Fi | `apiKey` | Yes |
 | [UK Companies House](https://developer.company-information.service.gov.uk/) | UK Companies House Data from the UK government | `OAuth` | Unknown |
 | [USAspending.gov](https://api.usaspending.gov/) | US federal spending data | No | Unknown |
@@ -1924,7 +1933,6 @@
 |---|---|---|---|
 | [Advice Slip](https://api.adviceslip.com/) | Generate random advice slips | No | Unknown |
 | [akshaykumar-rest](https://akshaykumar-rest.vercel.app/) | Akshay Kumar for every HTTP status code | No | Yes |
-| [CosmyDay](https://cosmyday.com) | Natal charts, horoscopes, retrogrades, moon phases and eclipses computed from the Swiss Ephemeris | No | Yes |
 | [Dev.to](https://developers.forem.com/api) | Access Forem articles, users and other resources via API | `apiKey` | Unknown |
 | [FavQs.com](https://favqs.com/api) | FavQs allows you to collect, discover and share your favorite quotes | `apiKey` | Unknown |
 | [Human Design Hub](https://humandesignhub.app/en/docs) | Human Design bodygraph, transit, compatibility, and penta calculations | `apiKey` | No |
@@ -1994,6 +2002,7 @@
 | [localscreenshot](https://localscreenshot.com) | Screenshot or PDF rendering of any public page, from 227 countries | `apiKey` | Yes |
 | [Lorem Picsum](https://picsum.photos/) | Images from Unsplash | No | Unknown |
 | [ObjectCut](https://objectcut.com/) | Image Background removal | `apiKey` | Yes |
+| [Orshot](https://orshot.com) | Automate Videos, PDFs and Images from templates for marketing, post to social platforms, and track and grow engagement | `apiKey` | Yes |
 | [Pexafy Stock Photos](https://docs.pexafy.com) | Semantic image search across free stock photo sources (Unsplash, Pexels, Pixabay & more), one unified JSON schema, plain-language and reverse image search | `apiKey` | Yes |
 | [Pexels](https://www.pexels.com/api) | Free Stock Photos and Videos | `apiKey` | Yes |
 | [PhotoRoom](https://www.photoroom.com/api/) | Remove background from images | `apiKey` | Unknown |
@@ -2140,9 +2149,11 @@
 | [Privacy.com](https://privacy.com/developer/docs) | Generate merchant-specific and one-time use credit card numbers that link back to your bank | `apiKey` | Unknown |
 | [Pulsedive](https://pulsedive.com/api/) | Scan, search and collect threat intelligence data in real-time | `apiKey` | Unknown |
 | [Scanify](https://scanify.to) | Link safety checks: redirect chain, domain age, look-alike brand names and an allow, review or block answer with reasons | `apiKey` | Yes |
+| [Scavenger Security Labs](https://api.leanupjs.org) | Pay-per-call Base USDC x402 API & Remote MCP for Solana rug, EVM token/hook, wallet, URL, and npm/PyPI supply-chain audits | No | Yes |
 | [SecurityTrails](https://securitytrails.com/corp/api) | Domain and IP related information such as current and historical WHOIS and DNS records | `apiKey` | Unknown |
 | [secuveri](https://secuveri.com) | Swiss identity and age verification: ID document and NFC chip checks, liveness, face match and AML screening via one API | `apiKey` | Unknown |
 | [Shodan](https://developer.shodan.io/) | Search engine for Internet connected devices | `apiKey` | Unknown |
+| [SolveGate](https://solvegate.io) | Clears Cloudflare Turnstile and Turnstile WAF challenges via one REST call and returns the token | `apiKey` | No |
 | [Spyse](https://spyse-dev.readme.io/reference/quick-start) | Access data on all Internet assets and build powerful attack surface management applications | `apiKey` | Unknown |
 | [The Network Tools](https://thenetworktools.com) | Domain and network diagnostics API for DNS records, SSL certs, SPF/DKIM/DMARC, WHOIS/RDAP and IP blacklists | `apiKey` | No |
 | [ThreatCluster](https://threatcluster.io/api/public/v1/docs) | Threat intelligence API: incident clusters from 20,000 sources, validated IOCs, CVEs with KEV/EPSS status, ransomware leak-site victims | `apiKey` | No |
@@ -2195,6 +2206,7 @@
 | [SoldFetch](https://soldfetch.com) | eBay sold and active listings via REST and MCP; not affiliated with eBay | `apiKey` | Yes |
 | [Soldgraph](https://soldgraph.com) | Sold prices and live resale listings from eBay, Poshmark, Mercari and more via REST and MCP; not affiliated with the marketplaces | `apiKey` | No |
 | [Tokopedia](https://developer.tokopedia.com/openapi/guide/#/) | Tokopedia's Official API for integration of various services from Tokopedia | `OAuth` | Unknown |
+| [URL to Price](https://urltoprice.com) | Price, old price, currency, stock status and product details from any online store by a product page URL | `apiKey` | No |
 | [Waltrack](https://www.waltrack.dev) | Walmart product search and price history by item ID, with seller, stock, coupons and price-drop alerts | `apiKey` | No |
 | [Watchlog](https://www.watchlog.dev) | Luxury watch search with the lowest asking price per reference, price history and price-drop alerts | `apiKey` | No |
 | [WooCommerce](https://woocommerce.github.io/woocommerce-rest-api-docs/) | WooCommerce REST APIS to create, read, update, and delete data on wordpress website in JSON format | `apiKey` | Yes |
@@ -2287,6 +2299,7 @@
 | [XCROP](https://xcrop.io) | X/Twitter data API: profiles, tweets, search, followers, plus one-call follow, retweet, reply and quote checks | `apiKey` | No |
 | [xdataapi.io](https://xdataapi.io) | Read-only public X (Twitter) data: profiles, tweets, threads, followers and search with x.com operators, plus a hosted MCP server. Not affiliated with X Corp | `apiKey` | No |
 | [Xquik API](https://xquik.com) | Search X posts, profiles, followers, trends, and communities through 128 REST operations, MCP, webhooks, SDKs, and exports. Not affiliated with X Corp | `apiKey` | Unknown |
+| [Zernio](https://zernio.com) | One API to post on 11 social networks, answer DMs and comments, run ads on 12 networks, send WhatsApp and SMS, and read analytics | `apiKey` | Yes |
 | [Zoom](https://developers.zoom.us/docs/api) | Video communication, web conferencing, chat, and webinars | `OAuth` | Unknown |
 
 **[⬆ Back to Index](#index)**
