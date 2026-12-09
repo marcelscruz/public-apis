@@ -1,5 +1,5 @@
 {
-"count": 2296,
+"count": 2297,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -4583,6 +4583,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://api.domainsdb.info/",
+        "Category": "Development"
+    },
+    {
+        "API": "Dotslug",
+        "Description": "Domain availability across 30+ TLDs, 30 developer/social handles with 3-state verdicts, and neutral 7-registrar renewal pricing; REST API and MCP",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://dotslug.com",
         "Category": "Development"
     },
     {
