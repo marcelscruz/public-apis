@@ -1,5 +1,5 @@
 {
-"count": 2302,
+"count": 2303,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -9495,6 +9495,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apiip.net/",
+        "Category": "Geocoding"
+    },
+    {
+        "API": "Backmaps",
+        "Description": "Free zero-API-key interactive world travel maps, multi-stop routing, and embed widgets on OpenStreetMap",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://backmaps.app/api/",
         "Category": "Geocoding"
     },
     {
