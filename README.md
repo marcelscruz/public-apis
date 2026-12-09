@@ -2286,6 +2286,7 @@
 | [XCROP](https://xcrop.io) | X/Twitter data API: profiles, tweets, search, followers, plus one-call follow, retweet, reply and quote checks | `apiKey` | No |
 | [xdataapi.io](https://xdataapi.io) | Read-only public X (Twitter) data: profiles, tweets, threads, followers and search with x.com operators, plus a hosted MCP server. Not affiliated with X Corp | `apiKey` | No |
 | [Xquik API](https://xquik.com) | Search X posts, profiles, followers, trends, and communities through 128 REST operations, MCP, webhooks, SDKs, and exports. Not affiliated with X Corp | `apiKey` | Unknown |
+| [Zernio](https://zernio.com) | One API to post on 11 social networks, answer DMs and comments, run ads on 12 networks, send WhatsApp and SMS, and read analytics | `apiKey` | Yes |
 | [Zoom](https://developers.zoom.us/docs/api) | Video communication, web conferencing, chat, and webinars | `OAuth` | Unknown |
 
 **[⬆ Back to Index](#index)**
