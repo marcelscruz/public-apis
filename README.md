@@ -1288,6 +1288,7 @@
 | [Edamam recipes](https://developer.edamam.com/edamam-docs-recipe-api) | Recipe Search | `apiKey` | Unknown |
 | [Fast Food Index](https://fastfoodindex.com/api/) | US fast food menu prices: chain medians, Big Mac Index by state and verified price changes | No | Yes |
 | [FiberUp Fiber Database](https://fiberup.app/data/) | Dietary fiber per serving and per 100 g, split into soluble and insoluble, for ~200 common foods | No | Yes |
+| [Food Recall Monitor](https://wryborg.com/pricing/food-recall/) | Normalized U.S. FDA and USDA FSIS food recalls with allergen tags and distribution-state filters. Free plan covers the last 12 months | `apiKey` | No |
 | [Foodish](https://github.com/surhud004/Foodish#readme) | Random pictures of food dishes | No | Yes |
 | [Jelly Belly Wiki](https://jelly-belly-wiki.netlify.app/) | Data about Jelly Belly beans- flavores, facts, history and more endpoints | No | Yes |
 | [Kroger](https://developer.kroger.com/reference) | Supermarket Data | `apiKey` | Unknown |
