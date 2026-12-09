@@ -1,5 +1,5 @@
 {
-"count": 2293,
+"count": 2294,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14431,6 +14431,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://developer.shodan.io/",
+        "Category": "Security"
+    },
+    {
+        "API": "SolveGate",
+        "Description": "Clears Cloudflare Turnstile and Turnstile WAF challenges via one REST call and returns the token",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://solvegate.io",
         "Category": "Security"
     },
     {
