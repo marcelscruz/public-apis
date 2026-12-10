@@ -6923,10 +6923,10 @@
     },
     {
         "API": "Mailtrap",
-        "Description": "A service for the safe testing of emails sent from the development and staging environments",
+        "Description": "Email API and SMTP for transactional and bulk email, with webhooks, email logs and inbound email",
         "Auth": "apiKey",
         "Cors": "unknown",
-        "Link": "https://mailtrap.docs.apiary.io/#",
+        "Link": "https://mailtrap.io",
         "Category": "Email"
     },
     {
