@@ -1,5 +1,5 @@
 {
-"count": 2318,
+"count": 2319,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -575,6 +575,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://rubk.ai",
+        "Category": "AI"
+    },
+    {
+        "API": "Runro AI",
+        "Description": "One API key for 209 AI models — Claude, GPT, Gemini, DeepSeek, Suno, Veo — via OpenAI-compatible API; pay as you go, 200 credits = $1, no monthly fee, credits never expire, 5 free credits on signup",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://ai.runro.io/",
         "Category": "AI"
     },
     {
