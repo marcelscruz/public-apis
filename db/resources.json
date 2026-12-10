@@ -1,5 +1,5 @@
 {
-"count": 2310,
+"count": 2311,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14775,6 +14775,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://fordeal.ai",
+        "Category": "Shopping"
+    },
+    {
+        "API": "InStockFetch",
+        "Description": "Target US store stock by ZIP, product search, prices, reviews and store data through REST and MCP",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://instockfetch.com/",
         "Category": "Shopping"
     },
     {
