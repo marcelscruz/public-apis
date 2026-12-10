@@ -1,5 +1,5 @@
 {
-"count": 2304,
+"count": 2305,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -8767,6 +8767,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://deckofcardsapi.com/",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "Deckodex",
+        "Description": "Free trading card game database, sets and tournament meta for Gundam Card Game, Cyberpunk TCG and Naruto Card Game (OpenAPI 3.1)",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://deckodex.com/developers",
         "Category": "Games & Comics"
     },
     {
