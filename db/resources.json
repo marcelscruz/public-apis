@@ -1,5 +1,5 @@
 {
-"count": 2307,
+"count": 2308,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -4751,6 +4751,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.thordata.com/",
+        "Category": "Development"
+    },
+    {
+        "API": "X-APIKEY",
+        "Description": "Unified OpenAI-compatible AI gateway (19 live LLMs, XVoice TTS/STT, ComfyUI /v1/xcomfy) on pay-as-you-go billing",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://x-apikey.com",
         "Category": "Development"
     },
     {
