@@ -1,5 +1,5 @@
 {
-"count": 2303,
+"count": 2304,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14471,6 +14471,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://api.leanupjs.org",
+        "Category": "Security"
+    },
+    {
+        "API": "Secably",
+        "Description": "External attack surface monitoring: add domains, trigger scans, list subdomains, open ports, findings with CVEs and A to F risk grades, alerts and webhooks",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://secably.com/docs/api/",
         "Category": "Security"
     },
     {
