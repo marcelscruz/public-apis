@@ -1731,6 +1731,7 @@
 | [Himalayas](https://himalayas.app/api) | Remote job listings with salary, timezone, and location data | No | No |
 | [HireLayer](https://hirelayer.co) | Parse resumes and job descriptions into structured JSON, normalize skills, and match and rank candidates against a job | `apiKey` | Yes |
 | [Hiring Index](https://hiringindex.org) | Live job postings read from ten employer applicant tracking systems, with market aggregates | `apiKey` | Yes |
+| [Human Input](https://humaninput.work) | Remote AI training jobs from micro1, Mercor, Turing, Meridial and Prolific with pay, weekly hours and eligible countries, as keyless JSON updated daily | No | Yes |
 | [Job Application API](https://boringproject.ai) | API to apply on jobs posted on carrer platform like workday, lever, icims and many more. Handles captcha, fill forms, submit applications, integrate in < 10min | `apiKey` | Unknown |
 | [Job Opportunities API (JOA)](https://jobopportunitiesapi.org) | Employer-direct job postings from company career sites and ATSs, with per-field provenance and closure dates. Free key, no card. | `apiKey` | Yes |
 | [jobdata API](https://jobdataapi.com/) | Simple Job Data API | `apiKey` | Unknown |
