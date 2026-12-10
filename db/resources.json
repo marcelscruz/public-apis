@@ -1,5 +1,5 @@
 {
-"count": 2321,
+"count": 2322,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -4119,6 +4119,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.500toolbox.com/",
+        "Category": "Development"
+    },
+    {
+        "API": "A7s",
+        "Description": "Web & AI traffic analytics REST API and 41-tool remote MCP server (100 free queries/mo)",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://a7s.ai",
         "Category": "Development"
     },
     {
