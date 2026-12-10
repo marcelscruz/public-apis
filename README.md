@@ -2191,6 +2191,7 @@
 | [EZ Catalog](https://huggian.com/ez-catalog/) | Barcode lookup API (EAN-13, UPC-12, ISBN) across 87 product sources with normalized retail metadata | `apiKey` | Unknown |
 | [Flipkart Marketplace](https://seller.flipkart.com/api-docs/FMSAPI.html) | Product listing management, Order Fulfilment in the Flipkart Marketplace | `OAuth` | Yes |
 | [Fordeal](https://fordeal.ai) | Where a product is cheapest today in Czech and Slovak shops: product price, shipping, total, capture time and shop rating | No | No |
+| [InStockFetch](https://instockfetch.com/) | Target US store stock by ZIP, product search, prices, reviews and store data through REST and MCP | `apiKey` | No |
 | [Lazada](https://open.lazada.com/doc/doc.htm) | Retrieve product ratings and seller performance metrics | `apiKey` | Unknown |
 | [Mercadolibre](https://developers.mercadolibre.cl/es_ar/api-docs-es) | Manage sales, ads, products, services and Shops | `apiKey` | Unknown |
 | [OLX Poland](https://developer.olx.pl/api/doc#section/) | Integrate with local sites by posting, managing adverts and communicating with OLX users | `apiKey` | Unknown |
