@@ -1,5 +1,5 @@
 {
-"count": 2320,
+"count": 2321,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -12583,6 +12583,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://collegescorecard.ed.gov/data/",
+        "Category": "Open Data"
+    },
+    {
+        "API": "CompBond",
+        "Description": "US 50-state workers' comp rates, surety bond limits, live eCFR/FMCSA/WA/TX .gov proxies and read-only MCP server under CC BY 4.0",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://compbond.com/developers",
         "Category": "Open Data"
     },
     {
