@@ -1,5 +1,5 @@
 {
-"count": 2308,
+"count": 2309,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -10167,6 +10167,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://postali.app/api",
+        "Category": "Geocoding"
+    },
+    {
+        "API": "PostcodeDog",
+        "Description": "Global postal code lookup, city search and address parsing across 82 countries (OpenAPI 3.1)",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://postcode.dog/developers",
         "Category": "Geocoding"
     },
     {
