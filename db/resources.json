@@ -1,5 +1,5 @@
 {
-"count": 2316,
+"count": 2317,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -5455,6 +5455,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://qrdx.dev",
+        "Category": "Development"
+    },
+    {
+        "API": "QuantumRand",
+        "Description": "Random bytes, integers and floats from a quantum random number generator, by API key or paid per request with x402",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://quantumrand.org",
         "Category": "Development"
     },
     {
