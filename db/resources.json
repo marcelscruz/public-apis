@@ -1,5 +1,5 @@
 {
-"count": 2313,
+"count": 2314,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -4439,6 +4439,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://browshot.com/api/documentation",
+        "Category": "Development"
+    },
+    {
+        "API": "BulkPublish API",
+        "Description": "Public API for BulkPublish, enabling developers to publish and schedule content across social platforms from one integration",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://github.com/azeemkafridi/bulkpublish-api/",
         "Category": "Development"
     },
     {
