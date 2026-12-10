@@ -747,6 +747,7 @@
 | [BrowserCat](https://www.browsercat.com/) | Headless browser API for automation, scraping, and more | `apiKey` | Yes |
 | [BrowserSolver](https://www.browsersolver.com) | Web unlocker API that fetches pages behind Cloudflare and DataDome, with JS rendering, crawling and screenshots | `apiKey` | No |
 | [Browshot](https://browshot.com/api/documentation) | Easily make screenshots of web pages in any screen size, as any device | `apiKey` | Yes |
+| [BulkPublish API](https://github.com/azeemkafridi/bulkpublish-api/) | Public API for BulkPublish, enabling developers to publish and schedule content across social platforms from one integration | `apiKey` | Unknown |
 | [CaptureKit](https://www.capturekit.dev) | Screenshot API (PNG, JPEG, WebP, PDF) plus page content as Markdown and AI page analysis | `apiKey` | No |
 | [CDNJS](https://api.cdnjs.com/libraries/jquery) | Library info on CDNJS | No | Unknown |
 | [ChartQuery](https://www.chartquery.com) | Generate charts, diagrams, QR codes, barcodes and shipping labels as PNG, SVG or PDF | `apiKey` | No |
@@ -1372,6 +1373,7 @@
 | [Humor](https://humorapi.com) | Humor, Jokes, and Memes | `apiKey` | Unknown |
 | [Hypixel](https://api.hypixel.net/) | Hypixel player stats | `apiKey` | Unknown |
 | [Hyrule Compendium](https://github.com/gadhagod/Hyrule-Compendium-API) | Data on all interactive items from The Legend of Zelda: BOTW | No | Unknown |
+| [iGaming Tools API](https://i-gaming.tools) | Structured iGaming data: slot specs and RTP variants, providers, regulators, industry news and jobs. Free tier, plus a free MCP server needing no key | `apiKey` | Unknown |
 | [IGDB.com](https://api-docs.igdb.com) | Video Game Database | `apiKey` | Unknown |
 | [Italian Jokes](https://italian-jokes.vercel.app/) | JSON API for getting jokes about Italians | No | Unknown |
 | [JokeAPI](https://sv443.net/jokeapi/v2/) | Programming, Miscellaneous and Dark Jokes | No | Yes |
