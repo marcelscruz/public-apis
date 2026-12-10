@@ -1109,6 +1109,7 @@
 | [Meme Maker](https://mememaker.github.io/API/) | REST API for create your own meme | No | Unknown |
 | [Memesio](https://memesio.com) | Meme creation API with templates, editable captions and hosted share links | No | No |
 | [Multilingual AI Zodiac](https://rapidapi.com/vintarok-vintarok-default/api/multilingual-ai-zodiac-customized-horoscopes-for-all-signs) | Personalized daily horoscopes and zodiac insights in 100+ languages | `apiKey` | Yes |
+| [myjoyu](https://myjoyu.com/api/docs) | Japanese adult video database: performers, works, price history | No | Yes |
 | [Official Joke](https://official-joke-api.appspot.com/) | API for random and programming jokes | No | Unknown |
 | [Random Dad Joke](https://icanhazdadjoke.com/) | API for largest selection of dad jokes on the internet | No | Unknown |
 | [Random Useless Facts](https://uselessfacts.jsph.pl/) | Get useless, but true facts | No | Unknown |
