@@ -1,5 +1,5 @@
 {
-"count": 2306,
+"count": 2307,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -10015,6 +10015,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://docs.mapbox.com/",
+        "Category": "Geocoding"
+    },
+    {
+        "API": "Mapmira",
+        "Description": "Geocoding, reverse geocoding, autocomplete, car routing, distance matrix, isochrones and GPS map matching with speed limits, with a free monthly allowance",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://mapmira.com",
         "Category": "Geocoding"
     },
     {
