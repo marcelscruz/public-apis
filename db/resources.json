@@ -1,5 +1,5 @@
 {
-"count": 2315,
+"count": 2316,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -15343,6 +15343,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://postfa.st",
+        "Category": "Social"
+    },
+    {
+        "API": "PostPeer",
+        "Description": "Publish, schedule and analyze posts across 10 social networks with one REST API and a hosted MCP server",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://www.postpeer.dev",
         "Category": "Social"
     },
     {
