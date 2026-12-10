@@ -1,5 +1,5 @@
 {
-"count": 2322,
+"count": 2323,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -16007,6 +16007,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.kashrock.com",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "Leo",
+        "Description": "Free NFL, NBA and MLB model win probabilities, projected margins and team ratings as CSV and JSON, frozen at the start and graded in public. CC BY 4.0",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://ndhorizon.com/data-feed/",
         "Category": "Sports & Fitness"
     },
     {
