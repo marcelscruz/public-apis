@@ -1,5 +1,5 @@
 {
-"count": 2305,
+"count": 2306,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -271,6 +271,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://harnessrouter.ai",
+        "Category": "AI"
+    },
+    {
+        "API": "Hemmingway Cloud",
+        "Description": "OpenAI-compatible LLM API serving qwen4-35b (1,500 tok/s, 1M context) and hemmingway-1.5 / hemmingway-1",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://cloud.hemmingway.io",
         "Category": "AI"
     },
     {
