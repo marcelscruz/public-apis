@@ -1,5 +1,5 @@
 {
-"count": 2309,
+"count": 2310,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7151,6 +7151,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://rapidapi.com/vintarok-vintarok-default/api/multilingual-ai-zodiac-customized-horoscopes-for-all-signs",
+        "Category": "Entertainment"
+    },
+    {
+        "API": "myjoyu",
+        "Description": "Japanese adult video database: performers, works, price history",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://myjoyu.com/api/docs",
         "Category": "Entertainment"
     },
     {
