@@ -1341,6 +1341,7 @@
 | [Cross Universe](https://crossuniverse.psychpsyo.com/apiDocs.html) | Cross Universe Card Data | No | Yes |
 | [CSGO](https://bymykel.github.io/CSGO-API/) | An unofficial JSON API for Counter-Strike: Global Offensive | No | No |
 | [Deck of Cards](https://deckofcardsapi.com/) | Deck of Cards | No | Unknown |
+| [Deckodex](https://deckodex.com/developers) | Free trading card game database, sets and tournament meta for Gundam Card Game, Cyberpunk TCG and Naruto Card Game (OpenAPI 3.1) | No | Yes |
 | [Destiny The Game](https://bungie-net.github.io/multi/index.html) | Bungie Platform API | `apiKey` | Unknown |
 | [Digimon Information](https://digimon-api.vercel.app/) | Provides information about digimon creatures | No | Unknown |
 | [Digimon TCG](https://documenter.getpostman.com/view/14059948/TzecB4fH) | Search for Digimon cards in digimoncard.io | No | Unknown |
