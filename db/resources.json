@@ -1,5 +1,5 @@
 {
-"count": 2314,
+"count": 2315,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -9015,6 +9015,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://github.com/gadhagod/Hyrule-Compendium-API",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "iGaming Tools API",
+        "Description": "Structured iGaming data: slot specs and RTP variants, providers, regulators, industry news and jobs. Free tier, plus a free MCP server needing no key",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://i-gaming.tools",
         "Category": "Games & Comics"
     },
     {
