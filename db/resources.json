@@ -1,5 +1,5 @@
 {
-"count": 2319,
+"count": 2320,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -11703,6 +11703,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://hiringindex.org",
+        "Category": "Jobs"
+    },
+    {
+        "API": "Human Input",
+        "Description": "Remote AI training jobs from micro1, Mercor, Turing, Meridial and Prolific with pay, weekly hours and eligible countries, as keyless JSON updated daily",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://humaninput.work",
         "Category": "Jobs"
     },
     {
