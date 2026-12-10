@@ -1,5 +1,5 @@
 {
-"count": 2323,
+"count": 2324,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -10511,6 +10511,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://builddata.ca",
+        "Category": "Government"
+    },
+    {
+        "API": "Canada PR Plan",
+        "Description": "Canada Express Entry draw rounds and CRS pool distribution, from IRCC's published data",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://canadaprplan.ca",
         "Category": "Government"
     },
     {
