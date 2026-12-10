@@ -1,5 +1,5 @@
 {
-"count": 2317,
+"count": 2318,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7471,6 +7471,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://platform.seatgeek.com/",
+        "Category": "Events"
+    },
+    {
+        "API": "SF Tech Events",
+        "Description": "Upcoming San Francisco tech events from Luma as a free JSON feed, also available as an MCP server",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://rynelabs.com/luma",
         "Category": "Events"
     },
     {
