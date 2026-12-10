@@ -1,5 +1,5 @@
 {
-"count": 2311,
+"count": 2312,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2239,6 +2239,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://kausate.com",
+        "Category": "Business"
+    },
+    {
+        "API": "KontragentPro",
+        "Description": "Russian company data by INN from official registers: tax records, financial statements since 2011, bailiff cases, bankruptcies, contracts, sanctions",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://kontragentpro.ru",
         "Category": "Business"
     },
     {
