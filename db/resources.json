@@ -1,5 +1,5 @@
 {
-"count": 2319,
+"count": 2318,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -1743,14 +1743,6 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://nownodes.io/",
-        "Category": "Blockchain"
-    },
-    {
-        "API": "OLEG x402 Tools",
-        "Description": "338 pay-per-call verification, security, and developer utility routes with 671 MCP tools settled via Base USDC x402",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://x402.fored.id",
         "Category": "Blockchain"
     },
     {
