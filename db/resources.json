@@ -1,5 +1,5 @@
 {
-"count": 2336,
+"count": 2337,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2223,6 +2223,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.genaya.com",
+        "Category": "Business"
+    },
+    {
+        "API": "getByte",
+        "Description": "Brazilian company (CNPJ), person (CPF), vehicle plate and credit-bureau lookups via REST, pay per query",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://getbyte.co",
         "Category": "Business"
     },
     {
