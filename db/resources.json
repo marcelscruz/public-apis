@@ -1,5 +1,5 @@
 {
-"count": 2326,
+"count": 2327,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14687,6 +14687,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://trustedmcp.io",
+        "Category": "Security"
+    },
+    {
+        "API": "Trustgate",
+        "Description": "Fraud scores for IP/proxy/VPN, email, phone, domain and device checks, each with the weighted signals behind the score",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://trustgate.live",
         "Category": "Security"
     },
     {
