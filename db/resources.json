@@ -1370,11 +1370,11 @@
         "Category": "Art & Design"
     },
     {
-        "API": "Favicondl",
-        "Description": "Get any website's favicon by URL (SVG/PNG/ICO), with JSON metadata and fallbacks",
+        "API": "FaviconDL",
+        "Description": "Extract website favicons, Brand Kit metadata (colors, OG, manifest), batch API and hosted MCP",
         "Auth": "",
         "Cors": "yes",
-        "Link": "https://favicondl.com",
+        "Link": "https://favicondl.com/brand-kit-api",
         "Category": "Art & Design"
     },
     {
