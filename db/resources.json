@@ -1,5 +1,5 @@
 {
-"count": 2330,
+"count": 2331,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6295,6 +6295,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://docs.flowdash.com/docs/api-introduction",
+        "Category": "Documents & Productivity"
+    },
+    {
+        "API": "FormatJet",
+        "Description": "Convert images, PDFs, Office files, audio and video, and turn documents into Markdown. Free plan with 300 credits a month",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://formatjet.com",
         "Category": "Documents & Productivity"
     },
     {
