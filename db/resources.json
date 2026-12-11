@@ -1,5 +1,5 @@
 {
-"count": 2339,
+"count": 2340,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -3983,6 +3983,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://curpcheck.com",
+        "Category": "Data Validation"
+    },
+    {
+        "API": "EU B2B Compliance",
+        "Description": "Validate French SIREN/SIRET, 31-country EU VAT, live VIES Art. 138, INSEE SIRENE, SEPA IBAN, and Factur-X PDF/A-3 & EN 16931 XML via REST, MCP and A2A",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://compliance.bltech.tech",
         "Category": "Data Validation"
     },
     {
