@@ -1,5 +1,5 @@
 {
-"count": 2327,
+"count": 2328,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -9111,6 +9111,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://lichess.org/api",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "Lotería Online",
+        "Description": "Mexican Lotería card data: 54 cards with bilingual names, categories and traditional verses in JSON and CSV (CC BY 4.0)",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://loteriacards.com/api/",
         "Category": "Games & Comics"
     },
     {
