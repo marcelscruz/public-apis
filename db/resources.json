@@ -8187,7 +8187,7 @@
     },
     {
         "API": "outcometick",
-        "Description": "Historical tick data for Polymarket and Predict.fun crypto Up/Down markets: Chainlink settlement feeds, order books, strikes and outcomes",
+        "Description": "Historical tick data for Polymarket, Predict.fun and Kalshi crypto Up/Down markets: settlement feeds, order books, strikes and outcomes",
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://outcometick.com",
