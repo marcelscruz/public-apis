@@ -1,5 +1,5 @@
 {
-"count": 2341,
+"count": 2342,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6327,6 +6327,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apyhub.com/catalog/file-conversion",
+        "Category": "Documents & Productivity"
+    },
+    {
+        "API": "FilesOkay",
+        "Description": "FilesOkay's file tools work in your browser, from your own code through a REST API, and from AI assistants such as Claude and ChatGPT through an MCP server.",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://filesokay.com/en",
         "Category": "Documents & Productivity"
     },
     {
