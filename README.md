@@ -296,7 +296,7 @@
 | [eeemoji](https://eeemoji.com/api) | Emoji metadata: names, keywords, categories, shortcodes and skin-tone variants | No | Yes |
 | [EmojiHub](https://github.com/cheatsnake/emojihub) | Get emojis by categories and groups | No | Yes |
 | [Europeana](https://pro.europeana.eu/resources/apis/search) | European Museum and Galleries content | `apiKey` | Unknown |
-| [Favicondl](https://favicondl.com) | Get any website's favicon by URL (SVG/PNG/ICO), with JSON metadata and fallbacks | No | Yes |
+| [FaviconDL](https://favicondl.com/brand-kit-api) | Extract website favicons, Brand Kit metadata (colors, OG, manifest), batch API and hosted MCP | No | Yes |
 | [favicons](https://favicons.page) | Any website's icon as a sanitized 128x128 SVG, with light/dark theme colors in response headers, plus 17 icon packs. Open source and self-hostable | No | Yes |
 | [Folkroom](https://folkroom.org/data) | Open-access cultural heritage REST API for living folk traditions, instruments and UNESCO records | No | Yes |
 | [GetGenAI (Packaging Compliance Review)](https://www.getgen.ai/build) | Compliance review API for product labels and marketing assets — automated checks against regulations, retailer specs, and brand guidelines, always up to date | `apiKey` | No |
