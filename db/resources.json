@@ -1,5 +1,5 @@
 {
-"count": 2329,
+"count": 2330,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6591,6 +6591,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://restpack.io/",
+        "Category": "Documents & Productivity"
+    },
+    {
+        "API": "SlashForms",
+        "Description": "Create forms and landing pages, publish them, and read responses and analytics",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://slashforms.ai",
         "Category": "Documents & Productivity"
     },
     {
