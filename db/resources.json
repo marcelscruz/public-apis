@@ -1,5 +1,5 @@
 {
-"count": 2338,
+"count": 2339,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -1863,6 +1863,14 @@
         "Auth": "OAuth",
         "Cors": "yes",
         "Link": "https://api.ganjoor.net",
+        "Category": "Books"
+    },
+    {
+        "API": "Global Quran",
+        "Description": "Quran text in Arabic with translations in many languages, tafsir, transliteration and audio recitations, by surah, ayah, page or juz",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://globalquran.com",
         "Category": "Books"
     },
     {
