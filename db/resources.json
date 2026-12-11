@@ -1,5 +1,5 @@
 {
-"count": 2335,
+"count": 2336,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -71,6 +71,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://aigrow.gg/ai-api",
+        "Category": "AI"
+    },
+    {
+        "API": "airub",
+        "Description": "OpenAI-, Anthropic- and Gemini-compatible API gateway available from Russia: one key for GPT, Claude, Gemini and Grok models, paid in roubles",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://airub.ru",
         "Category": "AI"
     },
     {
