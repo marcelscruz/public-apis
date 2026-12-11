@@ -491,6 +491,7 @@
 | [Holidays](https://holidayapi.com/) | Historical data regarding holidays | `apiKey` | Unknown |
 | [LectServe](https://www.lectserve.com) | Protestant liturgical calendar | No | Unknown |
 | [Moed](https://moedcal.com/en/widget/) | Shabbat candle lighting and Havdalah times, zmanim and Jewish holidays by city, as JSON and iCal | No | Yes |
+| [MuslimSalat](https://muslimsalat.com) | Islamic prayer times by city, daily to yearly, from each place's local mosque timetable or 67 calculation methods, with Ramadan times, iCal feeds and Qibla | `apiKey` | Yes |
 | [Nager.Date](https://date.nager.at) | Public holidays for more than 90 countries | No | No |
 | [Namedays Calendar](https://nameday.abalin.net) | Provides namedays for multiple countries | No | Yes |
 | [Non-Working Days](https://github.com/gadael/icsdb) | Database of ICS files for non working days | No | Unknown |
