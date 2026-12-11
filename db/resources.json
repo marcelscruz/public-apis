@@ -1,5 +1,5 @@
 {
-"count": 2328,
+"count": 2329,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -17775,6 +17775,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apyhub.com/utility/job-compress-video",
+        "Category": "Video"
+    },
+    {
+        "API": "Cutline Drops",
+        "Description": "Live TikTok, Instagram Reels, and YouTube Shorts view verification and open clipping drops JSON API",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://cutlinedrops.com/openapi.json",
         "Category": "Video"
     },
     {
