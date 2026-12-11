@@ -994,6 +994,7 @@
 | [Dynamic Document](https://dynamicdocumentapi.com) | Turn HTML, URLs, Markdown or templates plus JSON into PDFs and images; free tier, ZUGFeRD/XRechnung e-invoices on paid plans | `apiKey` | No |
 | [FastApi Simple Calculator](https://fastapi-calculadora.onrender.com/) | Math, Stadistics, Conversions, Currency and more | No | Unknown |
 | [File Conversions API](https://apyhub.com/catalog/file-conversion) | APIs to handle all your file transformations. Word to PDF, Markdown to HTML, CSV to JSON, audio and many more | `apiKey` | Yes |
+| [FilesOkay](https://filesokay.com/en) | FilesOkay's file tools work in your browser, from your own code through a REST API, and from AI assistants such as Claude and ChatGPT through an MCP server. | `apiKey` | No |
 | [flatmark](https://flatmark.dev) | Convert PDF, Word, PowerPoint, Excel and HTML documents to Markdown for RAG and agents | `apiKey` | Unknown |
 | [Flowdash](https://docs.flowdash.com/docs/api-introduction) | Automate business workflows | `apiKey` | Unknown |
 | [FormatJet](https://formatjet.com) | Convert images, PDFs, Office files, audio and video, and turn documents into Markdown. Free plan with 300 credits a month | `apiKey` | Yes |
