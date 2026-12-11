@@ -2088,6 +2088,7 @@
 ### Science & Math
 | API | Description | Auth | CORS |
 |---|---|---|---|
+| [AI Science Tracker](https://aisciencetracker.org/) | AI-enabled scientific findings by field, year, or DOI, with links to original sources | No | Yes |
 | [arcsecond.io](https://api.arcsecond.io/) | Multiple astronomy data sources | `apiKey` | Unknown |
 | [arXiv](https://arxiv.org/help/api) | Curated research-sharing platform: physics, mathematics, quantitative finance, and economics | No | Unknown |
 | [Astroletra](https://astroletra.com/datos/api/) | Moon phase and sign, aspects, retrogrades and next lunation by time zone | No | Yes |
