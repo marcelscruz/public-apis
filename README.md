@@ -376,6 +376,7 @@
 | [BookRank](https://openbookrank.com/en/open-data) | Book scores from reader ratings, category rankings, series reading orders and ISBN/Wikidata lookups | No | Yes |
 | [Crossref Metadata Search](https://github.com/CrossRef/rest-api-doc) | Books & Articles Metadata | No | Unknown |
 | [Ganjoor](https://api.ganjoor.net) | Classic Persian poetry works including access to related manuscripts, recitations and music tracks | `OAuth` | Yes |
+| [Global Quran](https://globalquran.com) | Quran text in Arabic with translations in many languages, tafsir, transliteration and audio recitations, by surah, ayah, page or juz | `apiKey` | Yes |
 | [Google Books](https://developers.google.com/books/) | Books | `OAuth` | Unknown |
 | [Greenlit Books](https://greenlitbooks.com/developers) | Read-only JSON API and remote MCP server over a catalog of practical AI books, with a claim ledger behind every page | No | Yes |
 | [Gurbani Soul](https://gurbanisoul.com) | Daily Hukamnama from Sri Harmandir Sahib, Amritsar: verbatim Gurmukhi from Sri Guru Granth Sahib Ji, cited by Ang, with a SHA-256 check | No | Yes |
