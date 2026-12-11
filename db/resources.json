@@ -1,5 +1,5 @@
 {
-"count": 2334,
+"count": 2335,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -15471,6 +15471,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.postpeer.dev",
+        "Category": "Social"
+    },
+    {
+        "API": "PostWharf",
+        "Description": "Publish one post to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram, with a delivery receipt for each network",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://postwharf.com",
         "Category": "Social"
     },
     {
