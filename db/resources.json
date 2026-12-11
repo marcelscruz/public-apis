@@ -1,5 +1,5 @@
 {
-"count": 2331,
+"count": 2332,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -127,6 +127,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://azurade.com",
+        "Category": "AI"
+    },
+    {
+        "API": "BF16",
+        "Description": "OpenAI- and Anthropic-compatible LLM API for long-context open-weight models, with auto-routing aliases, prepaid per-token billing and zero data retention",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://bf16.ai",
         "Category": "AI"
     },
     {
