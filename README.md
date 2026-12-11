@@ -1029,6 +1029,7 @@
 | [RenderPDF.io](https://renderpdf.io) | HTML to PDF crazy fast, 500 pdfs/month + CDN-ready | `apiKey` | Yes |
 | [ReportForge](https://reportforge-api.vercel.app) | Generate styled HTML reports from CSV or JSON data with built-in templates | No | Yes |
 | [Restpack](https://restpack.io/) | Provides screenshot, HTML to PDF and content extraction APIs | `apiKey` | Unknown |
+| [Revecto](https://revecto.dev) | HTML or saved Mustache templates plus JSON to tagged PDFs, EU/US/APAC regions, free plan of 500 PDFs/month | `apiKey` | No |
 | [SlashForms](https://slashforms.ai) | Create forms and landing pages, publish them, and read responses and analytics | `apiKey` | Yes |
 | [Tanod](https://tanod.dev/) | Pay-per-call PDF, Office, image and audio APIs; x402 or prepaid keys | `apiKey` | Yes |
 | [Todoist](https://developer.todoist.com) | Todo Lists | `OAuth` | Unknown |
