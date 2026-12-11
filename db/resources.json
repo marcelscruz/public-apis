@@ -1,5 +1,5 @@
 {
-"count": 2333,
+"count": 2334,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6607,6 +6607,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://restpack.io/",
+        "Category": "Documents & Productivity"
+    },
+    {
+        "API": "Revecto",
+        "Description": "HTML or saved Mustache templates plus JSON to tagged PDFs, EU/US/APAC regions, free plan of 500 PDFs/month",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://revecto.dev",
         "Category": "Documents & Productivity"
     },
     {
