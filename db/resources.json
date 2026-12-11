@@ -1,5 +1,5 @@
 {
-"count": 2325,
+"count": 2326,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -735,6 +735,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://upres.ai",
+        "Category": "AI"
+    },
+    {
+        "API": "Voicefinder",
+        "Description": "Text to speech API with 800+ realistic voices in 55+ languages, emotion tags and streaming; watermarked 48 kHz audio",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://voicefinder.io",
         "Category": "AI"
     },
     {
