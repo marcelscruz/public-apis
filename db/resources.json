@@ -1,5 +1,5 @@
 {
-"count": 2337,
+"count": 2338,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2687,6 +2687,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://moedcal.com/en/widget/",
+        "Category": "Calendar"
+    },
+    {
+        "API": "MuslimSalat",
+        "Description": "Islamic prayer times by city, daily to yearly, from each place's local mosque timetable or 67 calculation methods, with Ramadan times, iCal feeds and Qibla",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://muslimsalat.com",
         "Category": "Calendar"
     },
     {
