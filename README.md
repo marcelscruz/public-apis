@@ -1193,6 +1193,7 @@
 | [Black Flag Alert](https://blackflagalert.com/developers) | UK company credit risk (R-Score 0-100), financials, CCJs and High Court petitions across 5.1M E&W firms. Free 14-day trial API key | `apiKey` | No |
 | [Boleto.Cloud](https://boleto.cloud/) | A api to generate boletos in Brazil | `apiKey` | Unknown |
 | [Borbur](https://borbur.net/developers/) | Free salary and tax calculators: Spain net salary and IRPF 2026 by region, Beckham Law, pensions, UAE gratuity, 20-country tax comparison | No | Yes |
+| [Boxline](https://useboxline.com) | Live NY Fed SOFR, ECB ESTR, US Treasury 3M-5Y curve, and IBKR SPX/ESTX50 box-spread quotes | No | Yes |
 | [brapi](https://brapi.dev) | REST API for Brazilian financial market data: quotes, price history, dividends, fundamentals, funds and macro indicators | `apiKey` | Yes |
 | [Bullbear Advisors](https://rapidapi.com/otha1920/api/bullbear-advisor) | See strong buy and sell signals the day they occur. Get today's stocks that closed with a strong Bullish or Bearish candlestick. | No | No |
 | [CardAPI](https://cardapi.dev) | Credit card fees, reward rates, welcome offers and benefits for US and Canadian cards | `apiKey` | No |
