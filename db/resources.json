@@ -1,5 +1,5 @@
 {
-"count": 2332,
+"count": 2333,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -11447,6 +11447,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://fdc.nal.usda.gov/",
+        "Category": "Health"
+    },
+    {
+        "API": "Health Vietnam",
+        "Description": "Evidence-based medical article search, knowledge graph, and 16 clinical calculators across 8 languages",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://healthvietnam.com/en/ai-agent",
         "Category": "Health"
     },
     {
