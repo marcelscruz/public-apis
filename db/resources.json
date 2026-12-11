@@ -1,5 +1,5 @@
 {
-"count": 2324,
+"count": 2325,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -8335,6 +8335,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://skatteapi.gracestack.se",
+        "Category": "Finance"
+    },
+    {
+        "API": "tickstream",
+        "Description": "CME futures ticks, order book, OPRA options with Greeks and dealer gamma (GEX); free delayed tier",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://tick-stream.xyz",
         "Category": "Finance"
     },
     {
