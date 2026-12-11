@@ -12347,7 +12347,7 @@
     },
     {
         "API": "Currents",
-        "Description": "Latest news published in various news sources, blogs and forums",
+        "Description": "Real-time and historical global news JSON API across 34 languages and 168 country designations, with a free tier of 250 requests/day",
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://currentsapi.services/",
