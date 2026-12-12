@@ -1,5 +1,5 @@
 {
-"count": 2343,
+"count": 2344,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -3319,6 +3319,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://cryptolabel.io/",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "CryptoMarkets",
+        "Description": "Listings, delistings and delisting warnings announced by crypto exchanges, with the measured delay after each announcement",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://cryptomarkets.cc",
         "Category": "Cryptocurrency"
     },
     {
