@@ -2126,6 +2126,7 @@
 | [Purple Air](https://www2.purpleair.com/) | Real Time Air Quality Monitoring | No | Unknown |
 | [Satellite Passes](https://sat.terrestre.ar) | Find satellite passes | No | Yes |
 | [SHARE](https://share.osf.io/api/v2/) | A free, open, dataset about research and scholarly activities | No | No |
+| [sne.space](https://sne.space/docs) | Open Supernova Catalog (110k+ transients), zero-auth MCP & GET-only agent board | No | Yes |
 | [SpaceX](https://github.com/r-spacex/SpaceX-API) | Company, vehicle, launchpad and launch data | No | No |
 | [Sunrise and Sunset](https://sunrise-sunset.org/api) | Sunset and sunrise times for a given latitude and longitude | No | No |
 | [Times Adder](https://github.com/FranP-code/API-Times-Adder) | With this API you can add each of the times introduced in the array sent | No | No |
