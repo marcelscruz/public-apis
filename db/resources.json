@@ -1,5 +1,5 @@
 {
-"count": 2351,
+"count": 2352,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -12039,6 +12039,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://rapidapi.com/signalkin/api/career-site-jobs-api-dach-tech-jobs-hiring-companies",
+        "Category": "Jobs"
+    },
+    {
+        "API": "SkillzDunya",
+        "Description": "Verified government and private job ads in Pakistan (organization, city, BPS pay scale, age limit, last date) as keyless JSON with an OpenAPI spec",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://skillzdunya.com",
         "Category": "Jobs"
     },
     {
