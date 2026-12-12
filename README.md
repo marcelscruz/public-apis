@@ -1042,6 +1042,7 @@
 | [Revecto](https://revecto.dev) | HTML or saved Mustache templates plus JSON to tagged PDFs, EU/US/APAC regions, free plan of 500 PDFs/month | `apiKey` | No |
 | [SlashForms](https://slashforms.ai) | Create forms and landing pages, publish them, and read responses and analytics | `apiKey` | Yes |
 | [Tanod](https://tanod.dev/) | Pay-per-call PDF, Office, image and audio APIs; x402 or prepaid keys | `apiKey` | Yes |
+| [Taskade](https://www.taskade.com) | Workspace for projects, AI agents and automations. REST API for workspaces, projects, tasks and agents, with an OpenAPI spec | `OAuth` | No |
 | [Todoist](https://developer.todoist.com) | Todo Lists | `OAuth` | Unknown |
 | [URL to Markdown](https://github.com/macsplit/urltomarkdown) | Convert web page to MarkDown | No | Yes |
 | [Vector Express v2.0](https://vector.express) | Free vector file converting API | No | No |
