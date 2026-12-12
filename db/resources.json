@@ -1,5 +1,5 @@
 {
-"count": 2360,
+"count": 2361,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7783,6 +7783,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.billplz.com/api",
+        "Category": "Finance"
+    },
+    {
+        "API": "BinAPI24",
+        "Description": "BIN lookup API. Send the first 6 to 8 digits of a payment card and get the issuing bank, country, card brand, credit or debit type and prepaid flag as JSON.",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://binapi24.com/",
         "Category": "Finance"
     },
     {
