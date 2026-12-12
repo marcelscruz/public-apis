@@ -1206,6 +1206,7 @@
 | [Banco do Brasil](https://developers.bb.com.br) | All Banco do Brasil financial transaction APIs | `OAuth` | Yes |
 | [Bargo Congress Trades](https://www.bargo.ai/free-apis/congress) | U.S. Congress STOCK Act stock trades with per-trade performance | No | Yes |
 | [Billplz](https://www.billplz.com/api) | Payment platform | `apiKey` | Unknown |
+| [BinAPI24](https://binapi24.com/) | BIN lookup API. Send the first 6 to 8 digits of a payment card and get the issuing bank, country, card brand, credit or debit type and prepaid flag as JSON. | `apiKey` | Yes |
 | [Binlist](https://binlist.net/) | Public access to a database of IIN/BIN information | No | Unknown |
 | [biquote](https://biquote.io) | Real-time and historical forex, metals, crypto and stock prices, with a WebSocket stream and an economic calendar | No | Yes |
 | [Black Flag Alert](https://blackflagalert.com/developers) | UK company credit risk (R-Score 0-100), financials, CCJs and High Court petitions across 5.1M E&W firms. Free 14-day trial API key | `apiKey` | No |
