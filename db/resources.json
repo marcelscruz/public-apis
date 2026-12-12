@@ -1,5 +1,5 @@
 {
-"count": 2345,
+"count": 2346,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -13839,6 +13839,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://remove.ac",
+        "Category": "Photography"
+    },
+    {
+        "API": "RemoveZero",
+        "Description": "Server-side AI background removal API with e-commerce/ID presets, defringe, and sticker outlines",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://removezero.com",
         "Category": "Photography"
     },
     {
