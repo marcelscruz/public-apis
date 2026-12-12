@@ -199,7 +199,7 @@
 | [Voxell Forge](https://voxell.ai/forge) | OpenAI-compatible text embeddings API. The turbo model is free forever with no credit card; pro and ultra are paid | `apiKey` | No |
 | [WaveSpeedAI](https://wavespeed.ai) | Generate images, video and audio from 900+ open and commercial models (FLUX, Seedream, Kling, Wan) through one async REST API | `apiKey` | Yes |
 | [WolframAlpha](https://products.wolframalpha.com/api/) | Provides specific answers to questions using data and algorithms | `apiKey` | Unknown |
-| [XiuRouter](https://router.xiu.ai/) | Route requests to leading AI models through one API with native OpenAI, Anthropic, and Gemini protocols | `apiKey` | Yes |
+| [XiuAI](https://xiu.ai) | Managed native multi-protocol LLM API gateway (OpenAI, Anthropic, Gemini, uncensored models) with public discounts | `apiKey` | Yes |
 
 **[⬆ Back to Index](#index)**
 | [_done](https://underscoredone.com/) | Actions for AI. Real-world tasks your agent can't do alone. | No | Unknown |
