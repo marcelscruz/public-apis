@@ -588,6 +588,7 @@
 | [CryptoCompare](https://www.cryptocompare.com/api#) | Cryptocurrencies Comparison | No | Unknown |
 | [CryptoKeyhole](https://cryptokeyhole.com) | On-chain and market metrics for Bitcoin, Ethereum and more, calculated from its own nodes; Free charts need no key | No | No |
 | [CryptoLabel](https://cryptolabel.io/) | Free crypto address labels. Identify known addresses on major networks with a free API | No | Yes |
+| [CryptoMarkets](https://cryptomarkets.cc) | Listings, delistings and delisting warnings announced by crypto exchanges, with the measured delay after each announcement | No | Yes |
 | [Deep Blue Alpha](https://deepbluealpha.io/whale-api) | Ethereum whale-flow data: moves by 20,000+ tracked wallets, exchange deposits/withdrawals labeled apart from DEX swaps | `apiKey` | Yes |
 | [DexPaprika](https://docs.dexpaprika.com) | DEX pools, tokens, prices and OHLCV across 36 blockchain networks | No | No |
 | [dYdX](https://docs.dydx.exchange/) | Decentralized cryptocurrency exchange | `apiKey` | Unknown |
