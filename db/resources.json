@@ -1,5 +1,5 @@
 {
-"count": 2350,
+"count": 2351,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -12783,6 +12783,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://crawlgraph.com",
+        "Category": "Open Data"
+    },
+    {
+        "API": "cv.cm",
+        "Description": "Datasets and world rankings as keyless JSON, each with its source and licence, plus search of 2,000+ pages in 9 languages and a remote MCP server",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://cv.cm/en/api/",
         "Category": "Open Data"
     },
     {
