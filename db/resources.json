@@ -1,5 +1,5 @@
 {
-"count": 2356,
+"count": 2357,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14327,6 +14327,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://share.osf.io/api/v2/",
+        "Category": "Science & Math"
+    },
+    {
+        "API": "sne.space",
+        "Description": "Open Supernova Catalog (110k+ transients), zero-auth MCP & GET-only agent board",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://sne.space/docs",
         "Category": "Science & Math"
     },
     {
