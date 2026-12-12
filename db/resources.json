@@ -1,5 +1,5 @@
 {
-"count": 2355,
+"count": 2356,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6711,6 +6711,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://tanod.dev/",
+        "Category": "Documents & Productivity"
+    },
+    {
+        "API": "Taskade",
+        "Description": "Workspace for projects, AI agents and automations. REST API for workspaces, projects, tasks and agents, with an OpenAPI spec",
+        "Auth": "OAuth",
+        "Cors": "no",
+        "Link": "https://www.taskade.com",
         "Category": "Documents & Productivity"
     },
     {
