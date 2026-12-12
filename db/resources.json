@@ -1,5 +1,5 @@
 {
-"count": 2359,
+"count": 2360,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -17879,6 +17879,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://censusev.com/api/v1",
+        "Category": "Vehicle"
+    },
+    {
+        "API": "EVLease.net",
+        "Description": "Electric car lease, UK salary sacrifice, EV loan and home charger offers in 14 countries, with each country's EV tax rule",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://evlease.net/developers",
         "Category": "Vehicle"
     },
     {
