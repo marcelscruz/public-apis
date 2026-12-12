@@ -2528,6 +2528,7 @@
 | [Carrier Ledger](https://carrierledger.steellantern.com) | FMCSA carrier records with authority, insurance and suspension notices, and daily change alerts for brokers | `apiKey` | Unknown |
 | [Community Transit](https://github.com/transitland/transitland-datastore/blob/master/README.md#api-endpoints) | Transitland API | No | Unknown |
 | [CTS](https://api.cts-strasbourg.eu/) | CTS Realtime API | `apiKey` | Yes |
+| [DOT Verdict](https://dotverdict.com) | US FMCSA USDOT and MC carrier authority, active BMC-91X insurance filings, OSHA citations and USCG vessel lookups | No | Yes |
 | [facha](https://docs.api.facha.dev/) | Aircraft Tracking, AIS Ship Tracking, Temporary Email Detection, IP GeoLocation, Package Tracking | No | Unknown |
 | [Flight Fare Search](https://rapidapi.com/farish978/api/flight-fare-search) | Search for realtime flight fares across destinations | `apiKey` | Yes |
 | [FlightPortrait](https://docs.flightportrait.com/build/api) | Live and historical aircraft positions, flights, airlines and airframes from a community ADS-B receiver network, open data under ODbL | No | Yes |
