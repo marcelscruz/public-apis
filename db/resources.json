@@ -1,5 +1,5 @@
 {
-"count": 2354,
+"count": 2355,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14127,6 +14127,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://astroletra.com/datos/api/",
+        "Category": "Science & Math"
+    },
+    {
+        "API": "AuroraOval",
+        "Description": "Real-time Northern Lights viewing scores pairing NOAA solar-wind Bz and Kp forecasts with hourly local cloud cover",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://auroraoval.com",
         "Category": "Science & Math"
     },
     {
