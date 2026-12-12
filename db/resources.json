@@ -1,5 +1,5 @@
 {
-"count": 2344,
+"count": 2345,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -3287,6 +3287,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://cookin.fun/api",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "Cripay",
+        "Description": "Non-custodial crypto payment API: accept USDT, USDC and BTC on 9 networks with payment links, checkout and signed webhooks, paid to your own wallet",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://cripay.app",
         "Category": "Cryptocurrency"
     },
     {
