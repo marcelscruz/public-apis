@@ -1,5 +1,5 @@
 {
-"count": 2353,
+"count": 2354,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -18575,6 +18575,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://www.aviationweather.gov/dataserver",
+        "Category": "Weather"
+    },
+    {
+        "API": "BaroWatch",
+        "Description": "Live 96-hour barometric pressure-drop velocity for migraine weather risk windows, air quality and fishing bite alerts",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://barowatch.com",
         "Category": "Weather"
     },
     {
