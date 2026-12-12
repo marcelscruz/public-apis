@@ -1,5 +1,5 @@
 {
-"count": 2346,
+"count": 2347,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14872,6 +14872,14 @@
         "Cors": "no",
         "Link": "https://whoisfreaks.com/",
         "Category": "Security"
+    },
+    {
+        "API": "AMZ Downloader",
+        "Description": "Retrieve available Amazon product images, grouped variant images, and listing videos through structured extraction jobs and cached media lookup.",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://amzdownloader.com/",
+        "Category": "Shopping"
     },
     {
         "API": "Apiwren Amazon Data",
