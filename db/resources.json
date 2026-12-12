@@ -1,5 +1,5 @@
 {
-"count": 2342,
+"count": 2343,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -351,6 +351,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://rapidapi.com/user/inferdo",
+        "Category": "AI"
+    },
+    {
+        "API": "Inola",
+        "Description": "Specialized AI models through one API, each trained for a task and returning structured outputs instead of free text. Low-cost inference, free plan.",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://inola.ai",
         "Category": "AI"
     },
     {
