@@ -1,5 +1,5 @@
 {
-"count": 2353,
+"count": 2352,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -17159,14 +17159,6 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://api.cts-strasbourg.eu/",
-        "Category": "Transportation"
-    },
-    {
-        "API": "EXSPEEDITE Freight & TMS API",
-        "Description": "North America freight telemetry, FMCSA carrier lookup, ANSI X12 EDI, IFTA, and open datasets",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://exspeedite.com/api-playground",
         "Category": "Transportation"
     },
     {
