@@ -1,5 +1,5 @@
 {
-"count": 2358,
+"count": 2359,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -15399,6 +15399,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://feedframer.com",
+        "Category": "Social"
+    },
+    {
+        "API": "Feedkeeping",
+        "Description": "Publish and schedule video, images and text to TikTok, Instagram, YouTube, LinkedIn, X and 13 more social networks with one REST API and an MCP server",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://feedkeeping.com",
         "Category": "Social"
     },
     {
