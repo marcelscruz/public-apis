@@ -1,5 +1,5 @@
 {
-"count": 2347,
+"count": 2348,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -407,6 +407,14 @@
         "Auth": "OAuth",
         "Cors": "no",
         "Link": "https://kling.ai",
+        "Category": "AI"
+    },
+    {
+        "API": "KPMR",
+        "Description": "Prices, context and output limits, capabilities and shutdown dates of AI models from 50+ providers, as free JSON and a signed catalogue",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://kpmr.kaeso.app",
         "Category": "AI"
     },
     {
