@@ -1,5 +1,5 @@
 {
-"count": 2357,
+"count": 2358,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -4207,6 +4207,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.500toolbox.com/",
+        "Category": "Development"
+    },
+    {
+        "API": "A2Z Tools",
+        "Description": "Free API for website checks: SSL, DNS, SPF/DKIM/DMARC, WHOIS, HTTP headers and site health",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://a2z.tools",
         "Category": "Development"
     },
     {
