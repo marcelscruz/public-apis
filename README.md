@@ -1445,6 +1445,7 @@
 | [Universalis](https://universalis.app/docs/index.html) | Final Fantasy XIV market board data | No | Yes |
 | [Valo.Data](https://valotcg.com/developers/api/pokemon) | Pokémon TCG cards in EN, FR, JA and ZH with Cardmarket, US market and eBay prices, graded sales and PSA populations; 14 TCGs, free Sandbox | `apiKey` | Yes |
 | [Valorant (non-official)](https://valorant-api.com) | An extensive API containing data of most Valorant in-game items, assets and more | No | Unknown |
+| [Vice City](https://vice-city.app) | Sourced GTA 6 data: characters, places, vehicles, missions and the Leonida map in 14 languages | `apiKey` | Yes |
 | [Warface (non-official)](https://api.wfstats.cf) | Official API proxy with better data structure and more features | No | No |
 | [Wargaming.net](https://developers.wargaming.net/) | Wargaming.net info and stats | `apiKey` | No |
 | [When is next MCU film](https://github.com/DiljotSG/MCU-Countdown/blob/develop/docs/API.md) | Upcoming MCU film information | No | Unknown |
