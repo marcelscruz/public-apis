@@ -1,5 +1,5 @@
 {
-"count": 2349,
+"count": 2350,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -9615,6 +9615,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://valorant-api.com",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "Vice City",
+        "Description": "Sourced GTA 6 data: characters, places, vehicles, missions and the Leonida map in 14 languages",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://vice-city.app",
         "Category": "Games & Comics"
     },
     {
