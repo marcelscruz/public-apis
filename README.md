@@ -2063,6 +2063,7 @@
 | [Unsplash](https://unsplash.com/developers) | Photography | `OAuth` | Unknown |
 | [Wallhaven](https://wallhaven.cc/help/api) | Wallpapers | `apiKey` | Unknown |
 | [Webdam](https://www.damsuccess.com/hc/en-us/articles/202134055-REST-API) | Images | `OAuth` | Unknown |
+| [VisaPhotos](https://visaphotos.fly.dev/api-docs/) | Free visa photo compliance API. Check dimensions, DPI, file size, and face detection for 190+ countries. | No | Yes |
 
 **[⬆ Back to Index](#index)**
 
