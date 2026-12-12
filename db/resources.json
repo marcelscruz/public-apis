@@ -1,5 +1,5 @@
 {
-"count": 2348,
+"count": 2349,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6903,6 +6903,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://fake-email.pro/api",
+        "Category": "Email"
+    },
+    {
+        "API": "Fig",
+        "Description": "Email verification for one address or a CSV list: valid, invalid, risky or unknown with a reason, plus catch all, disposable and role flags. 100 free checks",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://fig.email",
         "Category": "Email"
     },
     {
