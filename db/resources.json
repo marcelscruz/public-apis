@@ -1,5 +1,5 @@
 {
-"count": 2352,
+"count": 2353,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -12999,6 +12999,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://petrolcast.com",
+        "Category": "Open Data"
+    },
+    {
+        "API": "Pluraterra",
+        "Description": "Compare income, life expectancy and living conditions across 197 economies with dated observations in JSON or CSV",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://www.pluraterra.com/",
         "Category": "Open Data"
     },
     {
