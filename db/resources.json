@@ -7690,10 +7690,10 @@
         "Category": "Finance"
     },
     {
-        "API": "AlphaAI",
+        "API": "AlphAI",
         "Description": "AI-enriched financial & insider-trading news, scored for relevance",
         "Auth": "apiKey",
-        "Cors": "unknown",
+        "Cors": "no",
         "Link": "https://alphai.io/developers",
         "Category": "Finance"
     },
