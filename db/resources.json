@@ -1,5 +1,5 @@
 {
-"count": 2371,
+"count": 2372,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -3415,6 +3415,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://femtos.xyz",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "FTL (Powered by Holosol)",
+        "Description": "Real-time 37-DEX Solana LP firehose, wallet leaderboard, program researcher, and unsigned atomic lp-zap v4 composer API",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://ftl.holosol.xyz",
         "Category": "Cryptocurrency"
     },
     {
