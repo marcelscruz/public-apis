@@ -1,5 +1,5 @@
 {
-"count": 2376,
+"count": 2377,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -16359,6 +16359,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://getoddsapi.com",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "GoalPrior",
+        "Description": "Pure historical football match probabilities, expected goals, Clean Sheet %, 31-year IPF team ratings and SHA-256 pre-match seals across 853 competitions",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://goalprior.com",
         "Category": "Sports & Fitness"
     },
     {
