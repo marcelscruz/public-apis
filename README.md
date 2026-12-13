@@ -1551,6 +1551,7 @@
 | [Mexico](https://github.com/IcaliaLabs/sepomex) | Mexico RESTful zip codes API | No | Unknown |
 | [Network Data Labs](https://www.networkdatalabs.com/) | IP geolocation with ASN, timezone and risk flags | `apiKey` | No |
 | [Nominatim](https://nominatim.org/release-docs/latest/api/Overview/) | Provides worldwide forward / reverse geocoding | No | Yes |
+| [Onde](https://onde.earth) | City and country autocomplete, search, and reverse geocoding with time zones and flags, 10k free/mo, permanent storage, EU-hosted, no search logs | `apiKey` | Yes |
 | [One Map, Singapore](https://www.onemap.gov.sg/docs/) | Singapore Land Authority REST API services for Singapore addresses | `apiKey` | Unknown |
 | [OnWater](https://onwater.io/) | Determine if a lat/lon is on water or land | No | Unknown |
 | [Open Topo Data](https://www.opentopodata.org) | Elevation and ocean depth for a latitude and longitude | No | No |
