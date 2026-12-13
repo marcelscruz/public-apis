@@ -1,5 +1,5 @@
 {
-"count": 2363,
+"count": 2364,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14023,6 +14023,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.podcastapi.com/",
+        "Category": "Podcasts"
+    },
+    {
+        "API": "Listenbox",
+        "Description": "Audio and video podcast hosting API for creating shows, uploading media, and publishing RSS feeds",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://listenbox.app",
         "Category": "Podcasts"
     },
     {
