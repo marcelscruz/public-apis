@@ -1,5 +1,5 @@
 {
-"count": 2373,
+"count": 2374,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7807,6 +7807,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://fastapiproject-1-eziw.onrender.com/docs",
+        "Category": "Finance"
+    },
+    {
+        "API": "AwardClaw",
+        "Description": "US credit card welcome offers and their history since 2013, live transfer bonuses, every transfer bonus since 2016, and transfer partners",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://www.awardclaw.com/mcp",
         "Category": "Finance"
     },
     {
