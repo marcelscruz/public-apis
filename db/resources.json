@@ -1,5 +1,5 @@
 {
-"count": 2361,
+"count": 2362,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2223,6 +2223,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://foxapis.com",
+        "Category": "Business"
+    },
+    {
+        "API": "France & EU Business Data",
+        "Description": "French SIREN/SIRET, EU VAT (VIES), IBAN, NAF, IDCC, EU public holidays and working days",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://data.kipdev.io",
         "Category": "Business"
     },
     {
