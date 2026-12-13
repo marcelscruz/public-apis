@@ -1,5 +1,5 @@
 {
-"count": 2375,
+"count": 2376,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -8287,6 +8287,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://docs.data.nasdaq.com/",
+        "Category": "Finance"
+    },
+    {
+        "API": "Numbers.sg",
+        "Description": "Singapore interest rates, T-bills, COE, CPF and SGD exchange rates, each with its official source and date",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://numbers.sg",
         "Category": "Finance"
     },
     {
