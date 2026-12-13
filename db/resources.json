@@ -1,5 +1,5 @@
 {
-"count": 2367,
+"count": 2368,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -8823,6 +8823,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://github.com/andyklimczak/TheReportOfTheWeek-API",
+        "Category": "Food & Drink"
+    },
+    {
+        "API": "The Scramble",
+        "Description": "US egg market as free JSON: USDA shell egg and egg product prices, cage-free, inventory, cold storage and confirmed bird flu (HPAI) flocks",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://the-scramble.com",
         "Category": "Food & Drink"
     },
     {
