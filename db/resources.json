@@ -1,5 +1,5 @@
 {
-"count": 2368,
+"count": 2369,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -11023,6 +11023,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.nps.gov/subjects/developer/",
+        "Category": "Government"
+    },
+    {
+        "API": "Omona Datos MX",
+        "Description": "Official Mexican public records on companies and institutions: SAT tax lists, procurement, DOF, INEGI. REST and MCP",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://omona.tech/datos",
         "Category": "Government"
     },
     {
