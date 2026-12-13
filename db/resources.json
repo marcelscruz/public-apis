@@ -1,5 +1,5 @@
 {
-"count": 2364,
+"count": 2365,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -5807,6 +5807,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://serpkite.com",
+        "Category": "Development"
+    },
+    {
+        "API": "SerpWiz",
+        "Description": "Google Search and Google Maps results as JSON, up to 200 places per Maps query. 1,000 free queries a month",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://serpwiz.com",
         "Category": "Development"
     },
     {
