@@ -1,5 +1,5 @@
 {
-"count": 2365,
+"count": 2366,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -17455,6 +17455,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://creativecommons.tankerkoenig.de/swagger/",
+        "Category": "Transportation"
+    },
+    {
+        "API": "The Dwell",
+        "Description": "US port congestion as free JSON: vessels waiting, container and rail dwell at LA/Long Beach, port volumes and imports, from BTS, MARAD and port reports",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://the-dwell.com",
         "Category": "Transportation"
     },
     {
