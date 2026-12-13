@@ -16323,10 +16323,10 @@
     },
     {
         "API": "Football Charts",
-        "Description": "Results, standings, fixtures, goal timing and model probabilities for 93 football leagues",
+        "Description": "Results, standings, fixtures, team xG, goal timing and probabilities for 98 football leagues",
         "Auth": "",
         "Cors": "yes",
-        "Link": "https://football-charts.com",
+        "Link": "https://www.football-charts.com",
         "Category": "Sports & Fitness"
     },
     {
