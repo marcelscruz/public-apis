@@ -1,5 +1,5 @@
 {
-"count": 2366,
+"count": 2367,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7607,6 +7607,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://data.thameswater.co.uk",
+        "Category": "Environment"
+    },
+    {
+        "API": "The Waterline",
+        "Description": "Western US water as free JSON: reservoirs, streamflow, snowpack, drought and allocations from USBR, USGS, NRCS and the Drought Monitor, some back to 1915",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://the-waterline.com",
         "Category": "Environment"
     },
     {
