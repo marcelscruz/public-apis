@@ -1338,6 +1338,7 @@
 | [TacoFancy](https://github.com/evz/tacofancy-api) | Community-driven taco database | No | Unknown |
 | [Tasty](https://rapidapi.com/apidojo/api/tasty/) | API to query data about recipe, plan, ingredients | `apiKey` | Unknown |
 | [The Report of the Week](https://github.com/andyklimczak/TheReportOfTheWeek-API) | Food & Drink Reviews | No | Unknown |
+| [The Scramble](https://the-scramble.com) | US egg market as free JSON: USDA shell egg and egg product prices, cage-free, inventory, cold storage and confirmed bird flu (HPAI) flocks | No | Yes |
 | [TheCocktailDB](https://www.thecocktaildb.com/api.php) | Cocktail Recipes | `apiKey` | Yes |
 | [TheMealDB](https://www.themealdb.com/api.php) | Meal Recipes | `apiKey` | Yes |
 | [Tiny Plates](https://www.tinyplates.dev/) | Structured recipes, semantic search, ingredient substitutions, serving adjustments and shopping lists | `apiKey` | Yes |
