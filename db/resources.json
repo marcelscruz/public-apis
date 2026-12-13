@@ -1,5 +1,5 @@
 {
-"count": 2375,
+"count": 2376,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -6815,6 +6815,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apyhub.com/utility/audio-converter-wav-mp3",
+        "Category": "Documents & Productivity"
+    },
+    {
+        "API": "Yople",
+        "Description": "Look up workflow templates, stage dependencies and practice cases for people and AI agents",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://yople.org/",
         "Category": "Documents & Productivity"
     },
     {
