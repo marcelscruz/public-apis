@@ -1174,6 +1174,7 @@
 | [Srp Energy](https://srpenergy-api-client-python.readthedocs.io/en/latest/api.html) | Hourly usage energy report for Srp customers | `apiKey` | No |
 | [strompreis-morgen.de](https://strompreis-morgen.de/) | German (DE-LU) day-ahead electricity spot prices for today and tomorrow in 15-minute intervals, with the cheapest 1–4 hour windows | No | Yes |
 | [Strømpriser i dag](https://strompriseridag.no/api/) | Norwegian electricity prices including VAT and the state subsidy, plus grid tariffs for all 73 grid companies | No | Yes |
+| [SustainMetrics](https://www.sustainmetrics.net) | Official GHG emission factors from UK DEFRA, US EPA, ADEME and Ember (193 countries) for Scope 1, 2 and 3 carbon calculations | `apiKey` | Yes |
 | [Thames Water Open Data](https://data.thameswater.co.uk) | Open Data from the UK's largest water and wastewater services company | `apiKey` | Unknown |
 | [The Waterline](https://the-waterline.com) | Western US water as free JSON: reservoirs, streamflow, snowpack, drought and allocations from USBR, USGS, NRCS and the Drought Monitor, some back to 1915 | No | Yes |
 | [UK Carbon Intensity](https://carbon-intensity.github.io/api-definitions/#carbon-intensity-api-v1-0-0) | The Official Carbon Intensity API for Great Britain developed by National Grid | No | Unknown |
