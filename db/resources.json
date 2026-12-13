@@ -1,5 +1,5 @@
 {
-"count": 2370,
+"count": 2371,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2327,6 +2327,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://kontragentpro.ru",
+        "Category": "Business"
+    },
+    {
+        "API": "Lead Scorer",
+        "Description": "Remote MCP for monitoring posts and comments, scheduling approved LinkedIn content, scoring prospects, and tracking sales opportunities",
+        "Auth": "OAuth",
+        "Cors": "yes",
+        "Link": "https://lead-scorer.com/mcp-server",
         "Category": "Business"
     },
     {
