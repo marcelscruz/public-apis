@@ -440,6 +440,7 @@
 | [Instatus](https://instatus.com/help/api) | Post to and update maintenance and incidents on your status page through an HTTP REST API | `apiKey` | Unknown |
 | [Kausate](https://kausate.com) | Real-time company data from official registers worldwide: search, register reports, officers, shareholders and UBOs, filed financials and original documents | `apiKey` | No |
 | [KontragentPro](https://kontragentpro.ru) | Russian company data by INN from official registers: tax records, financial statements since 2011, bailiff cases, bankruptcies, contracts, sanctions | `apiKey` | Yes |
+| [Lead Scorer](https://lead-scorer.com/mcp-server) | Remote MCP for monitoring posts and comments, scheduling approved LinkedIn content, scoring prospects, and tracking sales opportunities | `OAuth` | Yes |
 | [Leadsets](https://www.leadsets.ai) | Unlimited B2B Contact Data for AI Agents, Starting from $29/mo. Search, enrich and verify work emails over MCP or REST. Free plan, no card. | `apiKey` | No |
 | [Linkedcamp](https://www.linkedcamp.com) | LinkedIn and email outreach automation: campaigns, leads, conversations, webhooks and agency sub-accounts | `apiKey` | Yes |
 | [Listingrail](https://listingrail.com) | Live sale and rental property listings from 22 portals in 13 countries (Zillow, Rightmove, Idealista, ImmoScout24, Bayut and more) in one schema | `apiKey` | Yes |
