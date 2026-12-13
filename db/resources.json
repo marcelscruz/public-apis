@@ -1,5 +1,5 @@
 {
-"count": 2369,
+"count": 2370,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -12791,6 +12791,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://argentinadatos.com/",
+        "Category": "Open Data"
+    },
+    {
+        "API": "AustinsDomain",
+        "Description": "Read-only JSON feeds for AI agents: live TV listings, AI service status, site changes",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://austinsdomain.com/api/v1/",
         "Category": "Open Data"
     },
     {
