@@ -1,5 +1,5 @@
 {
-"count": 2378,
+"count": 2379,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -10911,6 +10911,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://courtmesh.ai/indian-court-cases-api",
+        "Category": "Government"
+    },
+    {
+        "API": "Custolog",
+        "Description": "Child custody laws for US states and Canadian provinces, with statutes, official sources and dates",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://custolog.com/developers/",
         "Category": "Government"
     },
     {
