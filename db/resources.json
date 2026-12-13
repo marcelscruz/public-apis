@@ -1,5 +1,5 @@
 {
-"count": 2374,
+"count": 2375,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -14935,6 +14935,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://secably.com/docs/api/",
+        "Category": "Security"
+    },
+    {
+        "API": "SecureXcel",
+        "Description": "DMARC, SPF, MX, MTA-STS, TLS-RPT, BIMI, security.txt and TLS certificate checks for a domain",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://securexcel.com/api",
         "Category": "Security"
     },
     {
