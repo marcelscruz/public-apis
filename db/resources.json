@@ -1,5 +1,5 @@
 {
-"count": 2372,
+"count": 2373,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -10335,6 +10335,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://developer.mapquest.com/",
+        "Category": "Geocoding"
+    },
+    {
+        "API": "Mapricot",
+        "Description": "Geocoding, places, routing, and IP geolocation, with 250,000 free requests every 30 days",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://mapricot.com/",
         "Category": "Geocoding"
     },
     {
