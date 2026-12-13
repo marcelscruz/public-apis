@@ -1543,6 +1543,7 @@
 | [Mapbox](https://docs.mapbox.com/) | Create/customize beautiful digital maps | `apiKey` | Unknown |
 | [Mapmira](https://mapmira.com) | Geocoding, reverse geocoding, autocomplete, car routing, distance matrix, isochrones and GPS map matching with speed limits, with a free monthly allowance | `apiKey` | Yes |
 | [MapQuest](https://developer.mapquest.com/) | To access tools and resources to map the world | `apiKey` | No |
+| [Mapricot](https://mapricot.com/) | Geocoding, places, routing, and IP geolocation, with 250,000 free requests every 30 days | `apiKey` | Yes |
 | [Metadapi Zip Code](https://www.metadapi.com/API-Products/Zip-Code-API) | Enhanced United States zip code information. Census, IRS, demographics, radius, distances and more | `apiKey` | Yes |
 | [Mexico](https://github.com/IcaliaLabs/sepomex) | Mexico RESTful zip codes API | No | Unknown |
 | [Network Data Labs](https://www.networkdatalabs.com/) | IP geolocation with ASN, timezone and risk flags | `apiKey` | No |
