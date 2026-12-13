@@ -1,5 +1,5 @@
 {
-"count": 2377,
+"count": 2378,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -16095,6 +16095,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://xdataapi.io",
+        "Category": "Social"
+    },
+    {
+        "API": "XFeed",
+        "Description": "Search public X (Twitter) posts and read list timelines via REST or hosted MCP. Fetch thread context and Spaces metadata via REST",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://xfeedapi.com/",
         "Category": "Social"
     },
     {
