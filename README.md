@@ -1467,6 +1467,7 @@
 | [xkcd](https://xkcd.com/json.html) | Retrieve xkcd comics as JSON | No | No |
 | [Yu-Gi-Oh!](https://db.ygoprodeck.com/api-guide/) | Yu-Gi-Oh! TCG Information | No | Unknown |
 | [Zelda](https://docs.zelda.fanapis.com/docs) | The Legend of Zelda franchise data | No | Unknown |
+| [Zenless Zone Zero Codes](https://zenlesscodes.com) | Zenless Zone Zero redemption codes with rewards, dates and server limits | No | Yes |
 
 **[⬆ Back to Index](#index)**
 
