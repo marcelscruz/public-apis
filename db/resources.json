@@ -1,5 +1,5 @@
 {
-"count": 2362,
+"count": 2363,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -111,6 +111,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://assetfeed.com",
+        "Category": "AI"
+    },
+    {
+        "API": "Atlara",
+        "Description": "Local-first, OpenAI-compatible AI API: open models (DeepSeek, GLM, Qwen) plus Claude, GPT and Gemini with one key, prepaid credits",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://atlara.ai",
         "Category": "AI"
     },
     {
