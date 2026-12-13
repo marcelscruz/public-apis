@@ -1,5 +1,5 @@
 {
-"count": 2379,
+"count": 2380,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -1327,6 +1327,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://artsearch.io",
+        "Category": "Art & Design"
+    },
+    {
+        "API": "ColorID",
+        "Description": "Look up paint colors by name or code and match a HEX color to the closest paint in 39 brands and RAL Classic, ranked by CIEDE2000. REST and remote MCP, no key",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://colorid.org/",
         "Category": "Art & Design"
     },
     {
