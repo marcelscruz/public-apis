@@ -1,5 +1,5 @@
 {
-"count": 2396,
+"count": 2398,
 "entries": [
     {
         "API": "11book",
@@ -14410,6 +14410,14 @@
         "Category": "Science & Math"
     },
     {
+        "API": "CalculatorLib",
+        "Description": "Search and run 8,000+ calculators (finance, health, math, statistics, dates) and convert units; JSON results include the formula and inputs used",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://calculatorlib.com",
+        "Category": "Science & Math"
+    },
+    {
         "API": "CelesTrak",
         "Description": "Satellite orbital TLE catalog, collision forecasts and space environment datasets",
         "Auth": "",
@@ -16639,6 +16647,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://documenter.getpostman.com/view/25652688/2sB34Zs4xZ",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "NFLMeta",
+        "Description": "Live NFL scores, play-by-play, historical player statistics, rosters and injury reports",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://nflmeta.org",
         "Category": "Sports & Fitness"
     },
     {
