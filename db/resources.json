@@ -1,5 +1,5 @@
 {
-"count": 2388,
+"count": 2389,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -287,6 +287,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://docs.gladia.io",
+        "Category": "AI"
+    },
+    {
+        "API": "GrexLabs",
+        "Description": "OpenAI-compatible LLM API gateway routing 304 models from 25 labs through one endpoint, with 21 keyless free models and pay-as-you-go pricing",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://grexlabs.in",
         "Category": "AI"
     },
     {
