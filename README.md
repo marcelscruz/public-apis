@@ -707,6 +707,7 @@
 | [PurgoMalum](https://www.purgomalum.com) | Content validator against profanity & obscenity | No | Unknown |
 | [Qelka](https://qelka.com) | Validate phone numbers, verify emails, analyze IPs, and check IBAN, EU VAT, VIN, LEI and sanctions lists with one key | `apiKey` | No |
 | [RFCCheck](https://rfccheck.com) | Validates a Mexican RFC against SAT and returns the registered name and postal code | `apiKey` | No |
+| [SepaCheck](https://checksepa.com) | Validate SEPA pain.001 and pain.008 payment files and camt.053/054 bank statements against the ISO 20022 schemas and EPC rules, no key needed | No | No |
 | [TrustComponent VAT Checker](https://www.trustcomponent.com/en/products/vat-checker) | Look up EU VAT numbers in bulk, up to 1,000 per request | `apiKey` | Unknown |
 | [US Autocomplete](https://www.smarty.com/docs/cloud/us-autocomplete-pro-api) | Enter address data quickly with real-time address suggestions | `apiKey` | Yes |
 | [US Extract](https://www.smarty.com/products/apis/us-extract-api) | Extract postal addresses from any text including emails | `apiKey` | Yes |
