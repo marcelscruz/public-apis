@@ -1,5 +1,5 @@
 {
-"count": 2395,
+"count": 2396,
 "entries": [
     {
         "API": "11book",
@@ -12247,6 +12247,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://reqbeat.com",
+        "Category": "Jobs"
+    },
+    {
+        "API": "SignalBeam Hiring",
+        "Description": "Check job openings by company domain and title, with first-seen dates and links to the original listings",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://hiring.signalbeam.dev/",
         "Category": "Jobs"
     },
     {
