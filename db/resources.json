@@ -1,5 +1,5 @@
 {
-"count": 2384,
+"count": 2385,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -4079,6 +4079,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://eurovalidate.com",
+        "Category": "Data Validation"
+    },
+    {
+        "API": "FacturNorm",
+        "Description": "Validate EN 16931, XRechnung, ZUGFeRD, Factur-X, and Peppol XML/PDF invoices (20 free calls/day, zero retention)",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://facturnorm.com/en",
         "Category": "Data Validation"
     },
     {
