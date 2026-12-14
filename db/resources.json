@@ -1,5 +1,5 @@
 {
-"count": 2385,
+"count": 2386,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -13472,6 +13472,14 @@
         "Cors": "unknown",
         "Link": "https://shields.io/",
         "Category": "Open Source Projects"
+    },
+    {
+        "API": "Drug Patent Expiration Tracker",
+        "Description": "US drug and biologic patent and exclusivity expiry dates, Paragraph IV challenges and cliff dates from FDA files",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://cliffs.ghostreports.com",
+        "Category": "Patent"
     },
     {
         "API": "EPO",
