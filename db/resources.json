@@ -1,5 +1,5 @@
 {
-"count": 2393,
+"count": 2394,
 "entries": [
     {
         "API": "11book",
@@ -6455,6 +6455,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://docspring.com",
+        "Category": "Documents & Productivity"
+    },
+    {
+        "API": "Dommy",
+        "Description": "Habit tracking REST API and MCP server to create habits, log daily or partial progress, read metrics, and manage vacations",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://dommy.io",
         "Category": "Documents & Productivity"
     },
     {
