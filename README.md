@@ -2136,6 +2136,7 @@
 | [Astroletra](https://astroletra.com/datos/api/) | Moon phase and sign, aspects, retrogrades and next lunation by time zone | No | Yes |
 | [AuroraOval](https://auroraoval.com) | Real-time Northern Lights viewing scores pairing NOAA solar-wind Bz and Kp forecasts with hourly local cloud cover | No | Yes |
 | [Bootprint](https://bootprint.space/) | Random facts and images of space | No | Yes |
+| [CalculatorLib](https://calculatorlib.com) | Search and run 8,000+ calculators (finance, health, math, statistics, dates) and convert units; JSON results include the formula and inputs used | No | No |
 | [CelesTrak](https://celestrak.org/) | Satellite orbital TLE catalog, collision forecasts and space environment datasets | No | Yes |
 | [CodeCogs](https://editor.codecogs.com/docs/4-LaTeX_rendering.php) | Generate LaTeX equations as PNG, SVG, and GIF images | No | Unknown |
 | [CORE](https://core.ac.uk/services#api) | Access the world's Open Access research papers | `apiKey` | Unknown |
