@@ -731,7 +731,7 @@
     },
     {
         "API": "TranscriptFetch",
-        "Description": "The transcript API for social media video. Get transcripts at scale from YouTube, TikTok or Instagram.",
+        "Description": "One transcript API for YouTube, TikTok and Instagram",
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://transcriptfetch.com",
