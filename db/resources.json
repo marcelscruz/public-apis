@@ -1,5 +1,5 @@
 {
-"count": 2390,
+"count": 2391,
 "entries": [
     {
         "API": "11book",
@@ -8071,6 +8071,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://www.econdb.com/api/",
+        "Category": "Finance"
+    },
+    {
+        "API": "EU Invoice",
+        "Description": "E-invoice generation, validation and parsing API with free signup credits and paid credit packs",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://euinvoiceapi.com",
         "Category": "Finance"
     },
     {
