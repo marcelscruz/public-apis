@@ -1,5 +1,5 @@
 {
-"count": 2383,
+"count": 2384,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -12560,6 +12560,14 @@
         "Cors": "unknown",
         "Link": "https://www.theaudiodb.com/free_music_api",
         "Category": "Music"
+    },
+    {
+        "API": "Actually Relevant",
+        "Description": "AI-curated global news from 90+ sources, rated for relevance to humanity, with summaries and links to the original reporting",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://actuallyrelevant.news",
+        "Category": "News"
     },
     {
         "API": "APITube News API",
