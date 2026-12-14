@@ -1,5 +1,5 @@
 {
-"count": 2382,
+"count": 2383,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -7927,6 +7927,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://rapidapi.com/otha1920/api/bullbear-advisor",
+        "Category": "Finance"
+    },
+    {
+        "API": "CaibaoCT",
+        "Description": "China A-share statutory financial statement forensics, TTM cashflow ratios, audit redlines, and commodity spreads",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://caibaoct.com",
         "Category": "Finance"
     },
     {
