@@ -1,5 +1,5 @@
 {
-"count": 2389,
+"count": 2390,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -3479,6 +3479,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://huobiapi.github.io/docs/spot/v1/en/",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "Hydromancer",
+        "Description": "Real-time Hyperliquid WebSocket, L2/L4 order book, liquidation, and historical S3 market data API",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://hydromancer.xyz/data-streaming",
         "Category": "Cryptocurrency"
     },
     {
