@@ -1,5 +1,5 @@
 {
-"count": 2398,
+"count": 2399,
 "entries": [
     {
         "API": "11book",
@@ -11983,6 +11983,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://aidevboard.com",
+        "Category": "Jobs"
+    },
+    {
+        "API": "AI Layoffs",
+        "Description": "Employer disclosures of AI-linked job cuts with dates, sources, evidence tiers and reported headcounts in JSON and CSV",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://ailayoffs.org",
         "Category": "Jobs"
     },
     {
