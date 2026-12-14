@@ -1,5 +1,5 @@
 {
-"count": 2394,
+"count": 2395,
 "entries": [
     {
         "API": "11book",
@@ -15671,6 +15671,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://feedmcp.com",
+        "Category": "Social"
+    },
+    {
+        "API": "Fetchproof",
+        "Description": "Public data from TikTok, Instagram, YouTube, Reddit, X and the Meta and Google ad libraries as JSON, plus a YouTube video sponsor detection endpoint",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://fetchproof.com",
         "Category": "Social"
     },
     {
