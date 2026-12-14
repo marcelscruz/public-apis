@@ -1,5 +1,5 @@
 {
-"count": 2387,
+"count": 2388,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -16103,6 +16103,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.upload-post.com",
+        "Category": "Social"
+    },
+    {
+        "API": "ViceVox",
+        "Description": "Let an AI agent post, answer comments and DMs, like and follow from your own accounts on 43 social platforms, through a REST API or MCP server",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://vicevox.com",
         "Category": "Social"
     },
     {
