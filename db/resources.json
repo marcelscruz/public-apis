@@ -1,5 +1,5 @@
 {
-"count": 2386,
+"count": 2387,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -495,6 +495,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://nlpcloud.io",
+        "Category": "AI"
+    },
+    {
+        "API": "NNZen",
+        "Description": "Live OpenRouter AI model pricing, TTFT/throughput telemetry, and exact-ID Arena leaderboard rankings across 1,200+ models",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://nnzen.com",
         "Category": "AI"
     },
     {
