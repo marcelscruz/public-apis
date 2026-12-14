@@ -1223,6 +1223,7 @@
 | [Borbur](https://borbur.net/developers/) | Free salary and tax calculators: Spain net salary and IRPF 2026 by region, Beckham Law, pensions, UAE gratuity, 20-country tax comparison | No | Yes |
 | [brapi](https://brapi.dev) | REST API for Brazilian financial market data: quotes, price history, dividends, fundamentals, funds and macro indicators | `apiKey` | Yes |
 | [Bullbear Advisors](https://rapidapi.com/otha1920/api/bullbear-advisor) | See strong buy and sell signals the day they occur. Get today's stocks that closed with a strong Bullish or Bearish candlestick. | No | No |
+| [CaibaoCT](https://caibaoct.com) | China A-share statutory financial statement forensics, TTM cashflow ratios, audit redlines, and commodity spreads | No | Yes |
 | [CardAPI](https://cardapi.dev) | Credit card fees, reward rates, welcome offers and benefits for US and Canadian cards | `apiKey` | No |
 | [Casheva](https://casheva.com) | Financial data for Argentina, Spain and Mexico: USD rates, inflation, Euribor, ICL | No | Yes |
 | [Citi](https://sandbox.developerhub.citi.com/api-catalog-list) | All Citigroup account and statement data APIs | `apiKey` | Unknown |
