@@ -389,6 +389,7 @@
 | [Holy Bible API](https://holy-bible-api.com/docs) | Free Bible API serving 800+ text translations and 40+ audio translations | No | No |
 | [Library Management](https://github.com/adam-dev2/library-management-api) | Manage users, books, authors, loans and reviews | No | Yes |
 | [Open Library](https://openlibrary.org/developers/api) | Books, book covers and related data | No | No |
+| [papergarden](https://papergarden.ai) | Make personalized illustrated books (story, painted pages, print check) and order them as printed hardcovers | `OAuth` | Yes |
 | [Penguin Publishing](https://www.penguinrandomhouse.biz/webservices/rest/) | Books, book covers and related data | No | Yes |
 | [PoetryDB](https://github.com/thundercomb/poetrydb#readme) | Enables you to get instant data from our vast poetry collection | No | Yes |
 | [Quran](https://quran.api-docs.io/) | RESTful Quran API with multiple languages | No | Yes |
