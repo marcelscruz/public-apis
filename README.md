@@ -2262,6 +2262,7 @@
 | [Fordeal](https://fordeal.ai) | Where a product is cheapest today in Czech and Slovak shops: product price, shipping, total, capture time and shop rating | No | No |
 | [InStockFetch](https://instockfetch.com/) | Target US store stock by ZIP, product search, prices, reviews and store data through REST and MCP | `apiKey` | No |
 | [Lazada](https://open.lazada.com/doc/doc.htm) | Retrieve product ratings and seller performance metrics | `apiKey` | Unknown |
+| [localaiprices](https://localaiprices.com) | Daily prices, stock and measured LLM speeds for local AI computers and GPUs, as free JSON with no key | No | Yes |
 | [Mercadolibre](https://developers.mercadolibre.cl/es_ar/api-docs-es) | Manage sales, ads, products, services and Shops | `apiKey` | Unknown |
 | [OLX Poland](https://developer.olx.pl/api/doc#section/) | Integrate with local sites by posting, managing adverts and communicating with OLX users | `apiKey` | Unknown |
 | [OpenAxia](https://openaxia.com) | Blind, shutter, awning and door motor specifications with source-linked certification records | No | Yes |
