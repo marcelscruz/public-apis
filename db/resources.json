@@ -1,5 +1,5 @@
 {
-"count": 2380,
+"count": 2381,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -13191,6 +13191,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://referencesource.org/api/",
+        "Category": "Open Data"
+    },
+    {
+        "API": "Rielx",
+        "Description": "Verified public datasets for Chile and 6 LatAm countries (3.4M companies, fuel prices, wages, healthcare copays, macro) with source provenance",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://rielx.ai/devs",
         "Category": "Open Data"
     },
     {
