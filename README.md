@@ -1849,6 +1849,7 @@
 ### News
 | API | Description | Auth | CORS |
 |---|---|---|---|
+| [Actually Relevant](https://actuallyrelevant.news) | AI-curated global news from 90+ sources, rated for relevance to humanity, with summaries and links to the original reporting | No | Yes |
 | [APITube News API](https://apitube.io/) | Real-time and historical news from 300,000+ sources in 177 countries and 59 languages, enriched with sentiment, entities and topics, with 65+ search filters | `apiKey` | Yes |
 | [Associated Press](https://developer.ap.org/) | Search for news and metadata from Associated Press | `apiKey` | Unknown |
 | [Chronicling America](https://chroniclingamerica.loc.gov/about/api/) | Provides access to millions of pages of historic US newspapers from the Library of Congress | No | Unknown |
