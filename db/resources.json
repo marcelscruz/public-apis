@@ -1,5 +1,5 @@
 {
-"count": 2399,
+"count": 2400,
 "entries": [
     {
         "API": "11book",
@@ -10735,6 +10735,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://what3words.com",
+        "Category": "Geocoding"
+    },
+    {
+        "API": "WtsMyIP",
+        "Description": "Free IPv4/IPv6 geolocation, ASN, and WHOIS REST API",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://wtsmyip.com",
         "Category": "Geocoding"
     },
     {
