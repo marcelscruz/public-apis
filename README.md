@@ -1639,6 +1639,7 @@
 | [FBI Wanted](https://www.fbi.gov/wanted/api) | Access information on the FBI Wanted program | No | Unknown |
 | [FCC ULS Daily Change Archive](https://rapidapi.com/marlinloots3r/api/fcc-uls-daily-change-archive) | Day-resolution archive of FCC ULS license change events, including days the FCC's own seven-day feed has overwritten. Coverage from 2026-08-18 | `apiKey` | Unknown |
 | [FEC](https://api.open.fec.gov/developers/) | Information on campaign donations in federal elections | `apiKey` | Unknown |
+| [Federal Early Warning Feed](https://fedfeed.ghostreports.com) | Federal contract notices, SAM.gov opportunities, contracts about to be rebid and Federal Register public inspection filings, with RSS, webhooks and MCP | No | Yes |
 | [Federal Register](https://www.federalregister.gov/reader-aids/developer-resources/rest-api) | The Daily Journal of the United States Government | No | Unknown |
 | [FIRMSapi](https://firmsapi.com) | Look up, search and validate US CBP FIRMS facility codes for piers, container freight stations, bonded warehouses and FTZs | `apiKey` | Yes |
 | [Gazette Data, UK](https://www.thegazette.co.uk/data) | UK official public record API | `OAuth` | Unknown |
