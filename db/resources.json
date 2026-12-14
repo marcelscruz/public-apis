@@ -1,5 +1,5 @@
 {
-"count": 2392,
+"count": 2393,
 "entries": [
     {
         "API": "11book",
@@ -4199,6 +4199,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://rfccheck.com",
+        "Category": "Data Validation"
+    },
+    {
+        "API": "SepaCheck",
+        "Description": "Validate SEPA pain.001 and pain.008 payment files and camt.053/054 bank statements against the ISO 20022 schemas and EPC rules, no key needed",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://checksepa.com",
         "Category": "Data Validation"
     },
     {
