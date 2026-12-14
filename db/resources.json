@@ -1,6 +1,14 @@
 {
-"count": 2388,
+"count": 2389,
 "entries": [
+    {
+        "API": "11book",
+        "Description": "One-key API gateway for Claude and GPT model families over OpenAI-compatible (Chat Completions / Responses) and Anthropic Messages protocols, with prepaid USD billing and request-level usage details",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://11book.ai",
+        "Category": "AI"
+    },
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
         "Description": "AI-powered translator supporting multiple languages with fast, context-aware responses",
