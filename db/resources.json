@@ -1,5 +1,5 @@
 {
-"count": 2381,
+"count": 2382,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -2080,6 +2080,14 @@
         "Cors": "unknown",
         "Link": "https://wolnelektury.pl/api/",
         "Category": "Books"
+    },
+    {
+        "API": "86HC",
+        "Description": "Hong Kong Companies Registry (3.94M+ entities), 8-digit BRN, 32 regulatory licences & ICRIS filings via REST/OpenAPI and MCP",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://www.86hc.com/en/",
+        "Category": "Business"
     },
     {
         "API": "akta.pro",
