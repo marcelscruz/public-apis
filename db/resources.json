@@ -1,5 +1,5 @@
 {
-"count": 2387,
+"count": 2388,
 "entries": [
     {
         "API": "Advanced Multilanguage AI Translator (RapidAPI)",
@@ -15319,6 +15319,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://open.lazada.com/doc/doc.htm",
+        "Category": "Shopping"
+    },
+    {
+        "API": "localaiprices",
+        "Description": "Daily prices, stock and measured LLM speeds for local AI computers and GPUs, as free JSON with no key",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://localaiprices.com",
         "Category": "Shopping"
     },
     {
