@@ -1983,6 +1983,7 @@
 ### Patent
 | API | Description | Auth | CORS |
 |---|---|---|---|
+| [Drug Patent Expiration Tracker](https://cliffs.ghostreports.com) | US drug and biologic patent and exclusivity expiry dates, Paragraph IV challenges and cliff dates from FDA files | No | Yes |
 | [EPO](https://developers.epo.org/) | European patent search system api | `OAuth` | Unknown |
 | [PatentsView ](https://patentsview.org/apis/purpose) | API is intended to explore and visualize trends/patterns across the US innovation landscape | No | Unknown |
 | [TIPO](https://tiponet.tipo.gov.tw/Gazette/OpenData/OD/OD05.aspx) | Taiwan patent search system api | `apiKey` | Unknown |
