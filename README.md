@@ -613,6 +613,7 @@
 | [Hydromancer](https://hydromancer.xyz/data-streaming) | Real-time Hyperliquid WebSocket, L2/L4 order book, liquidation, and historical S3 market data API | `apiKey` | No |
 | [Indodax](https://github.com/btcid/indodax-official-api-docs) | Trade your Bitcoin and other assets with rupiah | `apiKey` | Unknown |
 | [INFURA Ethereum](https://www.infura.io/product/ethereum) | Interaction with the Ethereum mainnet and several testnets | `apiKey` | Yes |
+| [IsMarketUp](https://ismarketup.com) | Free daily crypto market mood index from -4 to +4, with JSON and CSV history | No | Yes |
 | [Kraken](https://docs.kraken.com/rest/) | Cryptocurrencies Exchange | `apiKey` | Unknown |
 | [KuCoin](https://docs.kucoin.com/) | Cryptocurrency Trading Platform | `apiKey` | Unknown |
 | [MadeOnSol](https://madeonsol.com) | Real-time Solana and Robinhood Chain data - KOL trades, deployer reputation, token risk, DEX streams | `apiKey` | Yes |
