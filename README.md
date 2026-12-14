@@ -1704,6 +1704,7 @@
 | [SovSales Radar](https://sovereignsalesswarm.de) | German public procurement MCP server: 3 open tender matches without sign-in (/mcp/public) and full OAuth connector (/mcp) | No | Yes |
 | [Travel Risk](https://travelriskapi.com) | Government travel advisories, disaster and conflict alerts and country risk scores, plus flights, airports and in-flight Wi-Fi | `apiKey` | Yes |
 | [UK Companies House](https://developer.company-information.service.gov.uk/) | UK Companies House Data from the UK government | `OAuth` | Unknown |
+| [Ukraine Builders](https://ukrainebuilders.com/open-tenders.json) | Ukraine reconstruction open tenders and contracts data, also at contracts-data.json | No | Unknown | 
 | [USAspending.gov](https://api.usaspending.gov/) | US federal spending data | No | Unknown |
 
 **[⬆ Back to Index](#index)**
