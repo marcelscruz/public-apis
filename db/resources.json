@@ -1,5 +1,5 @@
 {
-"count": 2389,
+"count": 2390,
 "entries": [
     {
         "API": "11book",
@@ -727,6 +727,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://teamorouter.com",
+        "Category": "AI"
+    },
+    {
+        "API": "Teapot Router",
+        "Description": "Anthropic- and OpenAI-compatible API gateway for coding agents: prepaid usage-based billing from $3 (refundable), credits never expire, per-request cost records, machine-readable public pricing, and a no-signup model playground",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://teapotrouter.com",
         "Category": "AI"
     },
     {
