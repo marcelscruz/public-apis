@@ -2746,6 +2746,7 @@
 | [TVDB](https://thetvdb.com/api-information) | Television data | `apiKey` | Unknown |
 | [TVMaze](https://www.tvmaze.com/api) | TV Show Data | No | Unknown |
 | [uNoGS](https://rapidapi.com/unogs/api/unogsng) | Unofficial Netflix Online Global Search, Search all netflix regions in one place | `apiKey` | Yes |
+| [Vertov](https://vertov.app/) | Upload screen recordings, create share links, read timestamped transcripts, and receive video and comment webhooks | `apiKey` | Yes |
 | [Video Thumbnail API](https://apyhub.com/utility/job-video-thumbnail) | Create Video Thumbnails from any video or URL | `apiKey` | Yes |
 | [VideoGen](https://videogen.io/) | Generate videos from scripts, voiceovers, or slideshows with visuals, narration, and captions | `apiKey` | Unknown |
 | [Vidmoat](https://www.vidmoat.com) | Video editing API on the same engine as the Vidmoat editor, with free test keys | `apiKey` | No |
