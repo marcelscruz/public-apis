@@ -1,5 +1,5 @@
 {
-"count": 2400,
+"count": 2401,
 "entries": [
     {
         "API": "11book",
@@ -3415,6 +3415,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://cryptomarkets.cc",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "CryptoRill",
+        "Description": "Crypto market data API with REST and WebSocket endpoints, plus 20+ free framework-agnostic UI components",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://cryptorill.com",
         "Category": "Cryptocurrency"
     },
     {
