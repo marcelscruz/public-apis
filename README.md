@@ -100,6 +100,7 @@
 ### AI
 | API | Description | Auth | CORS |
 |---|---|---|---|
+| [11book](https://11book.ai) | One-key API gateway for Claude and GPT model families over OpenAI-compatible (Chat Completions / Responses) and Anthropic Messages protocols, with prepaid USD billing and request-level usage details | `apiKey` | Yes |
 | [Advanced Multilanguage AI Translator (RapidAPI)](https://rapidapi.com/vintarok-vintarok-default/api/advanced-multilanguage-ai-translator-api-with-fast-responses) | AI-powered translator supporting multiple languages with fast, context-aware responses | `apiKey` | Yes |
 | [AetherComputee](https://aethercomputee.com) | Free OpenAI-compatible LLM API gateway with 50M tokens/month across DeepSeek V4.1, GLM 5.3, MiMo 2.6, GPT-6 Luna | `apiKey` | Yes |
 | [Agentik](https://www.agentik.cc) | Pay-per-call tools for AI agents over MCP and REST: one API key and one prepaid balance for 3,500+ tools from 165 providers | `apiKey` | Yes |
