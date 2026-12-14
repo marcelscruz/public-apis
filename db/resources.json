@@ -1,5 +1,5 @@
 {
-"count": 2391,
+"count": 2392,
 "entries": [
     {
         "API": "11book",
@@ -4183,6 +4183,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://qelka.com",
+        "Category": "Data Validation"
+    },
+    {
+        "API": "RechnungCheck",
+        "Description": "Validate German XRechnung (UBL/CII) and ZUGFeRD/Factur-X e-invoices with the official KoSIT validator, 50 free checks a day without a key",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://checkxrechnung.com/en/",
         "Category": "Data Validation"
     },
     {
