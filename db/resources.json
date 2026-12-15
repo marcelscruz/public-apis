@@ -1,5 +1,5 @@
 {
-"count": 2418,
+"count": 2419,
 "entries": [
     {
         "API": "11book",
@@ -8295,6 +8295,14 @@
         "Auth": "OAuth",
         "Cors": "yes",
         "Link": "https://frontaccounting.com/fawiki/index.php",
+        "Category": "Finance"
+    },
+    {
+        "API": "FundedThisWeek",
+        "Description": "Daily U.S. SEC EDGAR Form D operating startup funding raises with 86% fund/SPV noise stripped, verified domains, summaries and live ATS hiring counts",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://fundedthisweek.com/startup-funding-api/",
         "Category": "Finance"
     },
     {
