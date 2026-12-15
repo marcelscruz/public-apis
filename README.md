@@ -120,6 +120,7 @@
 | [Audo](https://audo.ai) | Audio/video toolkit: speech generation, voice cloning, cleanup, transcription and editing | No | No |
 | [Azurade](https://azurade.com) | Image and video generation with 30+ models (Veo, Seedance, Nano Banana) over one REST API, paid per generation from credits that never expire | `apiKey` | Yes |
 | [BF16](https://bf16.ai) | OpenAI- and Anthropic-compatible LLM API for long-context open-weight models, with auto-routing aliases, prepaid per-token billing and zero data retention | `apiKey` | Yes |
+| [BoxTrack](https://box-track.com/developers) | Turn a photo or short video into a counted item list: names, quantities, brands, condition, value | `apiKey` | No |
 | [Chatwith](https://chatwith.tools) | Build custom ChatGPT-style AI chatbots trained on your website and files, integrated with 5000+ apps — no coding, live in minutes. | `apiKey` | Yes |
 | [Cheaper Inference](https://cheaperinference.com) | OpenAI-compatible LLM gateway: one API key for chat models from several labs, plus an Anthropic-compatible Messages endpoint | `apiKey` | No |
 | [CitedSpy](https://www.citedspy.com/) | Track brand visibility, share of voice, and citations across AI engines like ChatGPT, Gemini, and Claude | `apiKey` | Unknown |
