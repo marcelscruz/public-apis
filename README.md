@@ -1662,6 +1662,7 @@
 | [ITINAgents](https://itinagents.fyi) | Directory of IRS ITIN acceptance agents | No | Yes |
 | [MarriageLicense](https://marriagelicense.fyi) | Where to give notice of marriage or get a marriage licence, by country | No | Yes |
 | [National Park Service, US](https://www.nps.gov/subjects/developer/) | Data from the US National Park Service | `apiKey` | Yes |
+| [Nume CNPJ](https://nume.solutions/cnpj/api) | Brazilian companies by CNPJ on Receita Federal data, with partners, Simples/MEI, state registrations, tax debt, sanctions and change webhooks | `apiKey` | No |
 | [Omona Datos MX](https://omona.tech/datos) | Official Mexican public records on companies and institutions: SAT tax lists, procurement, DOF, INEGI. REST and MCP | No | Yes |
 | [Open Government, ACT](https://www.data.act.gov.au/) | Australian Capital Territory Open Data | No | Unknown |
 | [Open Government, Argentina](https://datos.gob.ar/) | Argentina Government Open Data | No | Unknown |
