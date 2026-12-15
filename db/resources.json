@@ -1,5 +1,5 @@
 {
-"count": 2410,
+"count": 2411,
 "entries": [
     {
         "API": "11book",
@@ -13879,6 +13879,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://humancalls.ai",
+        "Category": "Phone"
+    },
+    {
+        "API": "LookupDock",
+        "Description": "Check US phone numbers for covered state Do Not Call matches, known TCPA litigators, line type and carrier. Also validates emails and IPs",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://lookupdock.com",
         "Category": "Phone"
     },
     {
