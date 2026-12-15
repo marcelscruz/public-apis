@@ -1,5 +1,5 @@
 {
-"count": 2404,
+"count": 2405,
 "entries": [
     {
         "API": "11book",
@@ -1295,6 +1295,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://bazaar.abuse.ch/api/",
+        "Category": "Anti-Malware"
+    },
+    {
+        "API": "Proofile",
+        "Description": "Domain age (RDAP), Wayback Machine longevity, shell-site risk scoring, and public username presence checks",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://proofile.ai/scam-checker",
         "Category": "Anti-Malware"
     },
     {
