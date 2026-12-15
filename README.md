@@ -1544,6 +1544,7 @@
 | [ipapi.is](https://ipapi.is) | IP geolocation, ASN and company data with VPN, proxy, Tor and datacenter detection | `apiKey` | Yes |
 | [IPCheckHQ](https://ipcheckhq.com) | Free IP and ASN lookups with approximate location, ISP and network type, plus the caller's own IP, as JSON or plain text | No | Yes |
 | [IPDatum](https://www.ipdatum.com) | Free IPv4/IPv6 geolocation, ASN, and 12-signal VPN/proxy/Tor/cloud/anycast/abuser lookup API with batch support (1,000/day keyless, 50,000/day free key) | No | Yes |
+| [IPFly](https://ipfly.world/) | Look up the city, country, time zone and currency of an IPv4 or IPv6 address, individually or in batches | `apiKey` | Yes |
 | [IPGEO](https://api.techniknews.net/ipgeo/) | Unlimited free IP Address API with useful information | No | Unknown |
 | [IPGeolocation](https://ipgeolocation.io/) | Accurate IP geolocation, basic ASN, time zones and user-agent parsing. Free plan: 1,000 API credits/day. Paid plans add company information and IP security. | `apiKey` | Yes |
 | [IPIDB](https://ipidb.com) | IP geolocation, ASN, blacklist and MAC vendor lookup | `apiKey` | Yes |
