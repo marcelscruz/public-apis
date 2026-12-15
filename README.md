@@ -2587,6 +2587,7 @@
 | [Boston MBTA Transit](https://www.mbta.com/developers/v3-api) | Stations and predicted arrivals for MBTA | `apiKey` | Unknown |
 | [Carrier Ledger](https://carrierledger.steellantern.com) | FMCSA carrier records with authority, insurance and suspension notices, and daily change alerts for brokers | `apiKey` | Unknown |
 | [Community Transit](https://github.com/transitland/transitland-datastore/blob/master/README.md#api-endpoints) | Transitland API | No | Unknown |
+| [Cruisello Routes](https://cruisello.com/business/routes) | Sea routes between ports or coordinates as GeoJSON, with distance in km and nautical miles | `apiKey` | Yes |
 | [CTS](https://api.cts-strasbourg.eu/) | CTS Realtime API | `apiKey` | Yes |
 | [DOT Verdict](https://dotverdict.com) | US FMCSA USDOT and MC carrier authority, active BMC-91X insurance filings, OSHA citations and USCG vessel lookups | No | Yes |
 | [facha](https://docs.api.facha.dev/) | Aircraft Tracking, AIS Ship Tracking, Temporary Email Detection, IP GeoLocation, Package Tracking | No | Unknown |
