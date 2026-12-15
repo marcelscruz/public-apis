@@ -2803,6 +2803,7 @@
 | [OpenUV](https://www.openuv.io) | Real-time UV Index Forecast | `apiKey` | Unknown |
 | [OpenWeatherMap](https://openweathermap.org/api) | Weather | `apiKey` | Unknown |
 | [Ourea](https://oureawx.com/weather-api/) | Probabilistic US weather and snow forecasts from blended ensembles; no key for named places | No | Yes |
+| [Qingchuan Meteo](https://meteo.weishenai.cn/weather-api/) | Free China 3,577-city weather, real-time NMC warnings, 4 NWP models (ECMWF/GFS/GRAPES), 51-member ensemble & ERA5 archive | `apiKey` | No |
 | [QWeather](https://dev.qweather.com/en/) | Location-based weather data | `apiKey` | Yes |
 | [RainViewer](https://www.rainviewer.com/api.html) | Radar data collected from different websites across the Internet | No | Unknown |
 | [Storm Glass](https://stormglass.io/) | Global marine weather from multiple sources | `apiKey` | Yes |
