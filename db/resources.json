@@ -1,5 +1,5 @@
 {
-"count": 2406,
+"count": 2407,
 "entries": [
     {
         "API": "11book",
@@ -19167,6 +19167,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://oureawx.com/weather-api/",
+        "Category": "Weather"
+    },
+    {
+        "API": "Qingchuan Meteo",
+        "Description": "Free China 3,577-city weather, real-time NMC warnings, 4 NWP models (ECMWF/GFS/GRAPES), 51-member ensemble & ERA5 archive",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://meteo.weishenai.cn/weather-api/",
         "Category": "Weather"
     },
     {
