@@ -1,5 +1,5 @@
 {
-"count": 2416,
+"count": 2417,
 "entries": [
     {
         "API": "11book",
@@ -14503,6 +14503,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://astroletra.com/datos/api/",
+        "Category": "Science & Math"
+    },
+    {
+        "API": "Attendance Calculator",
+        "Description": "Attendance percentage, safe-bunk and recovery calculations for students",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://attendancecalculator.org/developers",
         "Category": "Science & Math"
     },
     {
