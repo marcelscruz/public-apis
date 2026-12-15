@@ -1916,6 +1916,7 @@
 | API | Description | Auth | CORS |
 |---|---|---|---|
 | [10ML Fragrance Index](https://mcp.10ml.com) | Perfume knowledge from the 10ML Fragrance Index: notes, accords, fragrance families, similar scents, houses and expert guides | No | Yes |
+| [Alertadata](https://alertadata.com) | Daily public tenders, job postings and economic calendar from official sources, as an API and an MCP server for AI agents; free samples without a key | `apiKey` | Yes |
 | [API Indonesia](https://apiindonesia.id) | Indonesian public data: regions down to 83,000+ villages with postal codes, schools, hospitals, minimum wages, DJKI trademarks. Paid per request | `apiKey` | Yes |
 | [Archive.org](https://archive.readme.io/docs) | The Internet Archive | No | No |
 | [ArgentinaDatos](https://argentinadatos.com/) | Unofficial Argentinian data API | No | Yes |
