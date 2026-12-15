@@ -1,5 +1,5 @@
 {
-"count": 2407,
+"count": 2408,
 "entries": [
     {
         "API": "11book",
@@ -247,6 +247,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.edenai.co/",
+        "Category": "AI"
+    },
+    {
+        "API": "EmpirioLabs AI",
+        "Description": "Specialized AI model hosting and OpenAI-compatible API for text, image, video, audio, 3D, search, and GPU Cloud, with OAuth 2.1, API keys, and MCP",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://empiriolabs.ai",
         "Category": "AI"
     },
     {
