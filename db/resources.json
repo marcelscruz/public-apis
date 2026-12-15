@@ -1,5 +1,5 @@
 {
-"count": 2412,
+"count": 2413,
 "entries": [
     {
         "API": "11book",
@@ -5855,6 +5855,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.scrapingdog.com/",
+        "Category": "Development"
+    },
+    {
+        "API": "Screenshot AR",
+        "Description": "Screenshots, clean Markdown, PDFs and change alerts for public web pages, with an MCP server and 100 free captures a month",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://screenshot.com.ar/en",
         "Category": "Development"
     },
     {
