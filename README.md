@@ -281,6 +281,7 @@
 | [MalShare](https://malshare.com/doc.php) | Malware Archive / file sourcing | `apiKey` | No |
 | [Malwagon](https://malwagon.com/docs/api) | Detonate a file, URL or hash in a sandbox and read the verdict, behaviour and indicators | `apiKey` | Unknown |
 | [MalwareBazaar](https://bazaar.abuse.ch/api/) | Collect and share malware samples | `apiKey` | Unknown |
+| [Proofile](https://proofile.ai/scam-checker) | Domain age (RDAP), Wayback Machine longevity, shell-site risk scoring, and public username presence checks | No | Yes |
 | [Scanii](https://docs.scanii.com/) | Simple REST API that can scan submitted documents/files for the presence of threats | `apiKey` | Yes |
 | [SniffCat](https://sniffcat.com/) | IP abuse lookup, reporting and threat intelligence | `apiKey` | Yes |
 | [URLhaus](https://urlhaus-api.abuse.ch/) | Bulk queries and Download Malware Samples | No | Yes |
