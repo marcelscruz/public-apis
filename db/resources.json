@@ -12354,8 +12354,8 @@
         "Category": "Jobs"
     },
     {
-        "API": "SignalBeam Hiring",
-        "Description": "Check job openings by company domain and title, with first-seen dates and links to the original listings",
+        "API": "SignalBeam Careers Directory",
+        "Description": "Find public employer careers pages by company domain and identify the job board provider",
         "Auth": "",
         "Cors": "yes",
         "Link": "https://hiring.signalbeam.dev/",
