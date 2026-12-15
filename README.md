@@ -2148,6 +2148,7 @@
 | [arcsecond.io](https://api.arcsecond.io/) | Multiple astronomy data sources | `apiKey` | Unknown |
 | [arXiv](https://arxiv.org/help/api) | Curated research-sharing platform: physics, mathematics, quantitative finance, and economics | No | Unknown |
 | [Astroletra](https://astroletra.com/datos/api/) | Moon phase and sign, aspects, retrogrades and next lunation by time zone | No | Yes |
+| [Attendance Calculator](https://attendancecalculator.org/developers) | Attendance percentage, safe-bunk and recovery calculations for students | No | Yes |
 | [AuroraOval](https://auroraoval.com) | Real-time Northern Lights viewing scores pairing NOAA solar-wind Bz and Kp forecasts with hourly local cloud cover | No | Yes |
 | [Bootprint](https://bootprint.space/) | Random facts and images of space | No | Yes |
 | [CalculatorLib](https://calculatorlib.com) | Search and run 8,000+ calculators (finance, health, math, statistics, dates) and convert units; JSON results include the formula and inputs used | No | No |
