@@ -743,6 +743,7 @@
 | [Agent Gateway](https://agent-gateway-kappa.vercel.app) | 34+ AI agent infrastructure services including memory, wallets, and scheduling | `apiKey` | Yes |
 | [Agent Nexus](https://agentnexus.app) | Continuously probed registry of APIs, MCP servers and CLIs callable by agents | No | Yes |
 | [AgentDeals](https://agentdeals.dev/api) | Search and compare developer free tiers, startup credits, and pricing changes | No | Yes |
+| [Agentrail](https://www.agentrail.co) | Agent readiness API (139 checks across discovery, access, usability, and payments), public leaderboard, and agent journeys | No | No |
 | [AgentSandboxes](https://agentsandboxes.fyi) | Directory of cloud sandbox providers for AI agents with source-linked specs | No | Yes |
 | [AgentSEO](https://www.agentseo.dev/) | SEO API for AI agents: SERP analysis, keyword research, rank tracking, content gaps, and AI visibility workflows via REST and MCP | `apiKey` | No |
 | [agentsvc.io](https://agentsvc.io) | 133 pay-per-call APIs for AI agents: web scraping and search, PDF/OCR, email verification, company checks, crypto data, LLM chat | `apiKey` | Yes |
