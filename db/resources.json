@@ -1,5 +1,5 @@
 {
-"count": 2417,
+"count": 2418,
 "entries": [
     {
         "API": "11book",
@@ -13031,6 +13031,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://mcp.10ml.com",
+        "Category": "Open Data"
+    },
+    {
+        "API": "Alertadata",
+        "Description": "Daily public tenders, job postings and economic calendar from official sources, as an API and an MCP server for AI agents; free samples without a key",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://alertadata.com",
         "Category": "Open Data"
     },
     {
