@@ -13875,7 +13875,7 @@
     },
     {
         "API": "CheckThatPhone",
-        "Description": "Real-time phone validation API for US & Canada: carrier and line type from live carrier data, portability, deliverability, GeoIP and TCPA litigator scrub",
+        "Description": "Phone validation API for US and Canadian numbers: carrier, line type, porting and recent deactivation from a live carrier dip; optional TCPA litigator and free state do-not-call (38 states plus DC) checks.",
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://checkthatphone.com",
