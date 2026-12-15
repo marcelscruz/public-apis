@@ -2306,14 +2306,6 @@
         "Category": "Business"
     },
     {
-        "API": "Feasify",
-        "Description": "Employee and shift scheduling: send shifts, staffing needs, rules and time off, get back a balanced schedule with any shifts it couldn't staff listed",
-        "Auth": "apiKey",
-        "Cors": "no",
-        "Link": "https://feasify.dev",
-        "Category": "Business"
-    },
-    {
         "API": "FoxAPIs",
         "Description": "Company data from one key: Form D raises, layoff notices, executive changes, vendor risk. Free sample lists need no key",
         "Auth": "apiKey",
@@ -2767,6 +2759,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://rapidapi.com/agebreak/api/european-public-holidays-business-days",
+        "Category": "Calendar"
+    },
+    {
+        "API": "Feasify",
+        "Description": "Employee and shift scheduling: send shifts, staffing needs, rules and time off, get back a balanced schedule with any shifts it couldn't staff listed",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://feasify.dev",
         "Category": "Calendar"
     },
     {
