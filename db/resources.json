@@ -1,5 +1,5 @@
 {
-"count": 2401,
+"count": 2402,
 "entries": [
     {
         "API": "11book",
@@ -16007,6 +16007,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.schedchie.com",
+        "Category": "Social"
+    },
+    {
+        "API": "SeedTopic",
+        "Description": "Self-serve Reddit marketing API: subreddit rule pre-checks, scheduled posting, comments, OP replies, logged-out verification & 48h–30d retention refunds",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://seedtopic.com/en/home",
         "Category": "Social"
     },
     {
