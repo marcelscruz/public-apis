@@ -1,5 +1,5 @@
 {
-"count": 2405,
+"count": 2406,
 "entries": [
     {
         "API": "11book",
@@ -159,6 +159,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://bf16.ai",
+        "Category": "AI"
+    },
+    {
+        "API": "BoxTrack",
+        "Description": "Turn a photo or short video into a counted item list: names, quantities, brands, condition, value",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://box-track.com/developers",
         "Category": "AI"
     },
     {
