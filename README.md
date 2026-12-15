@@ -1390,6 +1390,7 @@
 | [Clash of Clans](https://developer.clashofclans.com) | Clash of Clans Game Information | `apiKey` | Unknown |
 | [Clash Royale](https://developer.clashroyale.com) | Clash Royale Game Information | `apiKey` | Unknown |
 | [Comic Vine](https://comicvine.gamespot.com/api/documentation) | Comics | No | Unknown |
+| [CoopRank](https://cooprank.com) | Open CC-BY 4.0 JSON API and MCP endpoint for 72 game servers: RAM formulas, ports and pricing | No | Unknown |
 | [Crafatar](https://crafatar.com) | API for Minecraft skins and faces | No | Yes |
 | [Cross Universe](https://crossuniverse.psychpsyo.com/apiDocs.html) | Cross Universe Card Data | No | Yes |
 | [CSGO](https://bymykel.github.io/CSGO-API/) | An unofficial JSON API for Counter-Strike: Global Offensive | No | No |
