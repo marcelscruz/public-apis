@@ -1273,7 +1273,6 @@
 | [FXMacroData](https://fxmacrodata.com/) | Real-time forex macroeconomic API for all major currency pairs sourced from central bank announcements | `apiKey` | Yes |
 | [German Tax Calculator](https://rechner-hub.de) | Tax calculations for Germany: income tax, crypto, commuter allowance, and more | `apiKey` | No |
 | [IBANforge](https://ibanforge.com) | IBAN and bank/BIC reference checks, with sourced results and a keyless validation trial | `apiKey` | No |
-| [IEX Cloud](https://iexcloud.io/docs/api/) | Realtime & Historical Stock and Market Data | `apiKey` | Yes |
 | [IG](https://labs.ig.com/gettingstarted) | Spreadbetting and CFD Market Data | `apiKey` | Unknown |
 | [IIN API](https://iinapi.com) | IIN API allows you to accurately identify the issuing bank, card type, country of origin, and other details from a credit or debit card number. This is essential for fraud prevention, payment processing, and customer verification. | `apiKey` | Yes |
 | [IMBA Wallet](https://api-docs.imbawallet.com) | Prepaid virtual Visa/MasterCard issuance, Travel eSIM (150+ countries), 20,000+ gift cards, and USDT (TON & TRC-20) REST & MCP API | `apiKey` | Yes |
@@ -1328,6 +1327,7 @@
 | [Tradestie](https://tradestie.com) | Reddit community data: posts, comments and stock sentiment analysis | No | Yes |
 | [TradeWatch](https://tradewatch.io/) | Real time financial market data | `apiKey` | Yes |
 | [Tradier](https://developer.tradier.com) | US equity/option market data (delayed, intraday, historical) | `OAuth` | Yes |
+| [TradingLookup](https://tradinglookup.com/data/) | Keyless CC BY 4.0 datasets for exchange hours, holidays, macro releases, and CFD loss rates | No | Yes |
 | [Twelve Data](https://twelvedata.com/) | Stock market data (real-time & historical) | `apiKey` | Unknown |
 | [Undertow](https://liquilens-undertow.com) | Public market-depth and sized exit estimates, not executable quotes | No | Yes |
 | [Validate IBAN API ](https://apyhub.com/utility/finance-validator-iban) | This API lets you quickly validate IBAN bank codes | `apiKey` | Yes |
