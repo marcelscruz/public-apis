@@ -1,5 +1,5 @@
 {
-"count": 2408,
+"count": 2409,
 "entries": [
     {
         "API": "11book",
@@ -2303,6 +2303,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://fantasticforms.com",
+        "Category": "Business"
+    },
+    {
+        "API": "Feasify",
+        "Description": "Employee and shift scheduling: send shifts, staffing needs, rules and time off, get back a balanced schedule with any shifts it couldn't staff listed",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://feasify.dev",
         "Category": "Business"
     },
     {
