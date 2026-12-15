@@ -1,5 +1,5 @@
 {
-"count": 2402,
+"count": 2403,
 "entries": [
     {
         "API": "11book",
@@ -559,6 +559,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://openai.com/index/openai-api",
+        "Category": "AI"
+    },
+    {
+        "API": "OpenAny",
+        "Description": "B2A gateway: web search, SEO keyword data, social and e-commerce data, crypto prices and image generation for AI agents via one key",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://openany.si",
         "Category": "AI"
     },
     {
