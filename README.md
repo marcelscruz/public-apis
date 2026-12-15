@@ -2223,6 +2223,7 @@
 | [OWASP ZAP](https://www.zaproxy.org/docs/api/) | Automated security testing API for web apps | No | Unknown |
 | [Passwordinator](https://github.com/fawazsullia/password-generator/) | Generate random passwords of varying complexities | No | Yes |
 | [Patronus Protect](https://api.patronus.studio/) | Detect prompt injection in text, public webpages and documents for AI agents and RAG pipelines | `apiKey` | No |
+| [Phishnoo Sandbox](https://api.phishnoo.nl/docs/public-apis-directory/) | Fake security awareness scores, phishing campaigns and training data over REST and a hosted MCP endpoint | `apiKey` | Unknown |
 | [PhishStats](https://phishstats.info/) | Phishing database | No | Unknown |
 | [Portscan](https://portscan.com) | Scans the requesting client's IP for open TCP ports with fast or deep modes on IPv4/IPv6 | No | Yes |
 | [Privacy.com](https://privacy.com/developer/docs) | Generate merchant-specific and one-time use credit card numbers that link back to your bank | `apiKey` | Unknown |
