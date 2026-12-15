@@ -1,5 +1,5 @@
 {
-"count": 2403,
+"count": 2404,
 "entries": [
     {
         "API": "11book",
@@ -15063,6 +15063,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://api.patronus.studio/",
+        "Category": "Security"
+    },
+    {
+        "API": "Phishnoo Sandbox",
+        "Description": "Fake security awareness scores, phishing campaigns and training data over REST and a hosted MCP endpoint",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://api.phishnoo.nl/docs/public-apis-directory/",
         "Category": "Security"
     },
     {
