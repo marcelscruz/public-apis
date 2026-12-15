@@ -1,5 +1,5 @@
 {
-"count": 2411,
+"count": 2412,
 "entries": [
     {
         "API": "11book",
@@ -3423,6 +3423,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://docs.cryptapi.io/",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "Crypto Papi",
+        "Description": "Historical and live crypto prices since 2011 in 170+ fiat currencies at central-bank rates, OHLCV and capital gains",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://cryptopapi.dev",
         "Category": "Cryptocurrency"
     },
     {
