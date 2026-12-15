@@ -1,5 +1,5 @@
 {
-"count": 2413,
+"count": 2414,
 "entries": [
     {
         "API": "11book",
@@ -12295,6 +12295,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://musedin.com",
+        "Category": "Jobs"
+    },
+    {
+        "API": "Notify",
+        "Description": "Job postings from employers' own career sites (Workday, Greenhouse, Lever, iCIMS and more), with a change feed of new, closed and reopened jobs",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://notify.careers/data-api",
         "Category": "Jobs"
     },
     {
