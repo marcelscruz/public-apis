@@ -1367,7 +1367,6 @@
 | [PunkAPI](https://github.com/alxiw/punkapi) | BrewDog's DIY Dog beer catalogue as an API | No | Yes |
 | [ReceptAPI](https://receptapi.se) | Swedish recipes as structured JSON: normalized ingredients, EU-14 allergens, steps with timers and scalable servings | `apiKey` | Yes |
 | [RecipeAPI](https://recipeapi.io) | Recipes, ingredients, nutrition data and cooking instructions | `apiKey` | Yes |
-| [Restaurant Web Presence](https://research.porchandpaige.com/) | Restaurant website checks, city comparisons and multilingual research from Porch & Paige | No | Yes |
 | [Spoonacular](https://spoonacular.com/food-api) | Recipes, Food Products, and Meal Planning | `apiKey` | Unknown |
 | [Status Pizza](https://status.pizza) | Pizza for every HTTP Status | No | Unknown |
 | [TacoFancy](https://github.com/evz/tacofancy-api) | Community-driven taco database | No | Unknown |
@@ -2596,7 +2595,6 @@
 | [Boston MBTA Transit](https://www.mbta.com/developers/v3-api) | Stations and predicted arrivals for MBTA | `apiKey` | Unknown |
 | [Carrier Ledger](https://carrierledger.steellantern.com) | FMCSA carrier records with authority, insurance and suspension notices, and daily change alerts for brokers | `apiKey` | Unknown |
 | [Community Transit](https://github.com/transitland/transitland-datastore/blob/master/README.md#api-endpoints) | Transitland API | No | Unknown |
-| [Cruisello Routes](https://cruisello.com/business/routes) | Sea routes between ports or coordinates as GeoJSON, with distance in km and nautical miles | `apiKey` | Yes |
 | [CTS](https://api.cts-strasbourg.eu/) | CTS Realtime API | `apiKey` | Yes |
 | [DOT Verdict](https://dotverdict.com) | US FMCSA USDOT and MC carrier authority, active BMC-91X insurance filings, OSHA citations and USCG vessel lookups | No | Yes |
 | [facha](https://docs.api.facha.dev/) | Aircraft Tracking, AIS Ship Tracking, Temporary Email Detection, IP GeoLocation, Package Tracking | No | Unknown |
