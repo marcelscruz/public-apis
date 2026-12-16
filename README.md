@@ -2764,6 +2764,7 @@
 | [Tomorrow](https://docs.tomorrow.io) | Weather API Powered by Proprietary Technology | `apiKey` | Unknown |
 | [US Weather](https://www.weather.gov/documentation/services-web-api) | US National Weather Service | No | Yes |
 | [Visual Crossing](https://www.visualcrossing.com/weather-api) | Global historical and weather forecast data | `apiKey` | Yes |
+| [WaterDamageRepair](https://waterdamagerepair.now/tools/freeze-risk-widget) | US pipe-freeze risk, NOAA 1991-2020 normals, and restoration cost benchmarks across 2,808 US cities by ZIP or city | No | Yes |
 | [weather-api](https://github.com/robertoduessmann/weather-api) | A RESTful free API to check the weather | No | No |
 | [WeatherAPI](https://www.weatherapi.com/) | Weather API with other stuff like Astronomy and Geolocation API | `apiKey` | Yes |
 | [Weatherbit](https://www.weatherbit.io/api) | Weather | `apiKey` | Unknown |
