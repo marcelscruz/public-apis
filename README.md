@@ -2413,6 +2413,7 @@
 | [Xquik API](https://xquik.com) | Search X posts, profiles, followers, trends, and communities through 128 REST operations, MCP, webhooks, SDKs, and exports. Not affiliated with X Corp | `apiKey` | Unknown |
 | [Zernio](https://zernio.com) | One API to post on 11 social networks, answer DMs and comments, run ads on 12 networks, send WhatsApp and SMS, and read analytics | `apiKey` | Yes |
 | [Zoom](https://developers.zoom.us/docs/api) | Video communication, web conferencing, chat, and webinars | `OAuth` | Unknown |
+| [Zumpo](https://zumpo.io) | Schedule social posts, read inbox replies and check delivery results per connected account | `apiKey` | No |
 
 **[⬆ Back to Index](#index)**
 
