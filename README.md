@@ -632,6 +632,7 @@
 | [MintMe](https://www.mintme.com/) | Crypto exchange and free token creator: open market summary, ticker, assets, order book and trades without an API key | No | No |
 | [Mobula](https://mobula.io) | Real-time onchain market data, wallet portfolios, and trading streams across multiple chains | `apiKey` | Yes |
 | [Nexchange](https://nexchange2.docs.apiary.io/) | Automated cryptocurrency exchange service | No | Yes |
+| [NEXORA](https://nexorra.cv/api-docs.html) | Real-time spot and perpetual futures market data: pairs, tickers, order books and trades for 800+ pairs, free with no API key | No | Yes |
 | [NoncePay](https://noncepay.app) | Non-custodial crypto payment API: a deposit address per payment, forwarded to your wallet, with signed callbacks and payment links | No | Yes |
 | [NovaDax](https://doc.novadax.com/en-US/#introduction) | NovaDAX API to access all market data, trading management endpoints | `apiKey` | Unknown |
 | [OKEx](https://okx.com/okx-api) | Cryptocurrency exchange based in Seychelles | `apiKey` | Unknown |
