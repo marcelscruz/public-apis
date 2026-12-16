@@ -1,5 +1,5 @@
 {
-"count": 2423,
+"count": 2424,
 "entries": [
     {
         "API": "11book",
@@ -16479,6 +16479,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://developers.zoom.us/docs/api",
+        "Category": "Social"
+    },
+    {
+        "API": "Zumpo",
+        "Description": "Schedule social posts, read inbox replies and check delivery results per connected account",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://zumpo.io",
         "Category": "Social"
     },
     {
