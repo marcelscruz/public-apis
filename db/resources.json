@@ -1,5 +1,5 @@
 {
-"count": 2424,
+"count": 2425,
 "entries": [
     {
         "API": "11book",
@@ -2199,6 +2199,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://www.carbonsutra.com/",
+        "Category": "Business"
+    },
+    {
+        "API": "CarteaMare",
+        "Description": "Romanian company data from ONRC, ANAF and the Finance Ministry: VAT, e-Factura, ANAF debts, balance sheets 2008-2025, risk score, watchlist",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://carteamare.ro/en/api",
         "Category": "Business"
     },
     {
