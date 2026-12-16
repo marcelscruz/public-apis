@@ -1,5 +1,5 @@
 {
-"count": 2421,
+"count": 2422,
 "entries": [
     {
         "API": "11book",
@@ -16039,6 +16039,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://okdata.online",
+        "Category": "Social"
+    },
+    {
+        "API": "OneFeed",
+        "Description": "Search public posts, comments and trends from Xiaohongshu, Douyin and WeChat with OneFeedAPI",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://onefeedapi.com/",
         "Category": "Social"
     },
     {
