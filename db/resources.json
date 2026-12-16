@@ -1,5 +1,5 @@
 {
-"count": 2422,
+"count": 2423,
 "entries": [
     {
         "API": "11book",
@@ -15847,6 +15847,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://feedmcp.com",
+        "Category": "Social"
+    },
+    {
+        "API": "fetcher.sh",
+        "Description": "Twitter/X, YouTube, Reddit, Google and more - 100+ endpoints in total. No account, no OAuth, no subscription. Pay per call in USDC, or top up once and spend one",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://fetcher.sh/",
         "Category": "Social"
     },
     {
