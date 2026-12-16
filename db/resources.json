@@ -1,5 +1,5 @@
 {
-"count": 2423,
+"count": 2424,
 "entries": [
     {
         "API": "11book",
@@ -8407,6 +8407,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://docs.klarna.com/klarna-payments/api/payments-api/",
+        "Category": "Finance"
+    },
+    {
+        "API": "Kronos Quant Signal API",
+        "Description": "Multi-asset financial intelligence API with ML-based price-path forecasts, trading signals, & calibration metrics for crypto, commodities, and equities",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://kronos.seshat.markets",
         "Category": "Finance"
     },
     {
