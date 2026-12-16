@@ -1,5 +1,5 @@
 {
-"count": 2426,
+"count": 2427,
 "entries": [
     {
         "API": "11book",
@@ -2527,6 +2527,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.ohspotted.com",
+        "Category": "Business"
+    },
+    {
+        "API": "PackOpt",
+        "Description": "Pure-Rust 3D cartonization, 2027 UPS/FedEx DIM-weight & Cubic rating, Pallet Ti-Hi, and EU PPWR Art. 24 compliance REST & MCP API",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://packopt.xyz/mcp",
         "Category": "Business"
     },
     {
