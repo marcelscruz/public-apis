@@ -1,5 +1,5 @@
 {
-"count": 2420,
+"count": 2421,
 "entries": [
     {
         "API": "11book",
@@ -5855,6 +5855,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.scrapingdog.com/",
+        "Category": "Development"
+    },
+    {
+        "API": "ScrapingRabbit",
+        "Description": "Web scraping API with 144 JSON endpoints for Google, Amazon, Walmart, YouTube, TikTok, Instagram and X data, plus an MCP server",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://scrapingrabbit.com",
         "Category": "Development"
     },
     {
