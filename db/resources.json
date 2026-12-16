@@ -1,5 +1,5 @@
 {
-"count": 2424,
+"count": 2425,
 "entries": [
     {
         "API": "11book",
@@ -16151,6 +16151,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://developers.revolt.chat",
+        "Category": "Social"
+    },
+    {
+        "API": "Rizamo",
+        "Description": "Publish and schedule social media posts, read their analytics and answer comments and messages through one REST API and a hosted MCP server",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://rizamo.com",
         "Category": "Social"
     },
     {
