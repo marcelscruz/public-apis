@@ -1,5 +1,5 @@
 {
-"count": 2433,
+"count": 2434,
 "entries": [
     {
         "API": "11book",
@@ -1431,6 +1431,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://dicebear.com",
+        "Category": "Art & Design"
+    },
+    {
+        "API": "Drawtab",
+        "Description": "Render on-brand graphics from templates or JSON with text, images, shapes and QR codes",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://drawtab.app",
         "Category": "Art & Design"
     },
     {
