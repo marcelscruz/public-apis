@@ -1,5 +1,5 @@
 {
-"count": 2437,
+"count": 2438,
 "entries": [
     {
         "API": "11book",
@@ -5087,6 +5087,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.openwebninja.com",
+        "Category": "Development"
+    },
+    {
+        "API": "ReplyNodes",
+        "Description": "Web data API and MCP server for AI agents: scrape, crawl and map sites, URL to Markdown, web search, brand and logo lookup",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://replynodes.com",
         "Category": "Development"
     },
     {
