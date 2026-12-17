@@ -464,7 +464,7 @@
 | [markerapi](https://markerapi.com) | Trademark Search | No | Unknown |
 | [Mydentify](https://mydentify.com) | Startup-directory research and weekly product leaderboard data | No | Yes |
 | [NioLeads](https://nioleads.com/apidoc) | LinkedIn Email Finder and Email Verifier | `apiKey` | Yes |
-| [Niyam](https://www.niyamprivacy.com) | Server-side consent capture, versioned privacy notices and data-rights workflows for Indian startups (early access) | `apiKey` | No |
+| [niyamprivacy](https://www.niyamprivacy.com) | Server-side consent capture, versioned privacy notices and data-rights workflows for Indian startups (early access) | `apiKey` | No |
 | [OhSpotted](https://www.ohspotted.com) | Company and hiring signals from public LinkedIn company pages and job posts, read daily, for prospecting and account monitoring | `apiKey` | No |
 | [PackOpt](https://packopt.xyz/mcp) | Pure-Rust 3D cartonization, 2027 UPS/FedEx DIM-weight & Cubic rating, Pallet Ti-Hi, and EU PPWR Art. 24 compliance REST & MCP API | `apiKey` | Yes |
 | [Prisma Reviews](https://prismareviews.com) | Read and reply to reviews from Google, the App Store, Google Play, Trustpilot and 60+ platforms in one JSON format | `apiKey` | No |
