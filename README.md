@@ -1972,6 +1972,7 @@
 | [Reference Source](https://referencesource.org/api/) | Regulatory thresholds, statutory deadlines, end-of-support and AI model retirement dates, each value with its source URL and the sentence that states it | No | Yes |
 | [Rielx](https://rielx.ai/devs) | Verified public datasets for Chile and 6 LatAm countries (3.4M companies, fuel prices, wages, healthcare copays, macro) with source provenance | No | No |
 | [rytify](https://rytify.com) | Verified facts with source, date and trust level on companies (LEI, headquarters), universities, species, genes, airports and official codes | No | Yes |
+| [SaaS Facts](https://saasfacts.org/) | SaaS pricing, plan, security and AI facts, each with the vendor's own quote, source URL and check date. CC BY 4.0, REST and MCP | No | Yes |
 | [Salary Explorer](https://salarywiki.com) | Wages and employment for every US occupation by state and metro area, from Bureau of Labor Statistics survey data, with cost-of-living adjustment | No | Yes |
 | [Scento Perfume API](https://www.scento.com/developers/perfume-api) | Perfume notes, families, houses and raw materials, each tied to a page on scento.com | No | Yes |
 | [Scoop.it](https://www.scoop.it/dev) | Content Curation Service | `apiKey` | Unknown |
