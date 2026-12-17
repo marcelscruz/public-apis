@@ -710,6 +710,7 @@
 | [EU B2B Compliance](https://compliance.bltech.tech) | Validate French SIREN/SIRET, 31-country EU VAT, live VIES Art. 138, INSEE SIRENE, SEPA IBAN, and Factur-X PDF/A-3 & EN 16931 XML via REST, MCP and A2A | No | Yes |
 | [EuroValidate](https://eurovalidate.com) | EU VAT (VIES), IBAN and EORI validation with company name & address lookup | `apiKey` | Yes |
 | [FacturNorm](https://facturnorm.com/en) | Validate EN 16931, XRechnung, ZUGFeRD, Factur-X, and Peppol XML/PDF invoices (20 free calls/day, zero retention) | No | No |
+| [Finnish Validators](https://api.marginnotes.me) | Validate Finnish business IDs, IBANs, reference numbers and hetu, plus holidays and business days, no key needed | No | Yes |
 | [INECheck](https://inecheck.com) | Checks whether a Mexican voter ID is current in INE Lista Nominal | `apiKey` | No |
 | [invowerk](https://invowerk.dev) | Validate e-invoices (ZUGFeRD, Factur-X, XRechnung, Peppol BIS) and get a validation report | `apiKey` | Unknown |
 | [Lob.com](https://lob.com/) | US Address Verification | `apiKey` | Unknown |
