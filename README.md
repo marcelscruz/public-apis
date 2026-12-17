@@ -914,9 +914,9 @@
 | [QuickChart](https://quickchart.io/) | Generate chart and graph images | No | Yes |
 | [ReefAPI](https://reefapi.com/) | One API for 185+ live web data sources including search, social, e-commerce, real estate, jobs and finance, returning clean JSON | `apiKey` | No |
 | [Render API](https://render.com/docs/api) | Lets you programmatically manage your Render services (web apps, APIs, and static sites) including deployments, scaling, and configuration | `apiKey` | Unknown |
+| [ReplyNodes](https://replynodes.com) | Web data API and MCP server for AI agents: scrape, crawl and map sites, URL to Markdown, web search, brand and logo lookup | `apiKey` | Unknown |
 | [ReqRes](https://reqres.in/) | A hosted REST-API ready to respond to your AJAX requests | No | Unknown |
 | [RSS to JSON](https://github.com/ayusharma/RSS-to-JSON) | Returns RSS feed in JSON format using feed URL | No | Yes |
-| [ReplyNodes](https://replynodes.com) | Web data API and MCP server for AI agents: scrape, crawl and map sites, URL to Markdown, web search, brand and logo lookup | `apiKey` | Unknown |
 | [Scrape.ly](https://scrape.ly) | Run ready-made scrapers for sites like Google Maps, Amazon and LinkedIn in the cloud and fetch structured JSON results | `apiKey` | Yes |
 | [ScrapeBeaver](https://scrapebeaver.com) | Google Search, News, Images, Videos and AI Overview results as JSON for developers and AI agents, with an MCP server and 100 free credits a month | `apiKey` | No |
 | [ScrapeNinja](https://scrapeninja.net) | Scraping API with Chrome fingerprint and residential proxies | `apiKey` | Unknown |
