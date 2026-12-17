@@ -1,5 +1,5 @@
 {
-"count": 2427,
+"count": 2428,
 "entries": [
     {
         "API": "11book",
@@ -4199,6 +4199,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://facturnorm.com/en",
+        "Category": "Data Validation"
+    },
+    {
+        "API": "Finnish Validators",
+        "Description": "Validate Finnish business IDs, IBANs, reference numbers and hetu, plus holidays and business days, no key needed",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://api.marginnotes.me",
         "Category": "Data Validation"
     },
     {
