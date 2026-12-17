@@ -1,5 +1,5 @@
 {
-"count": 2431,
+"count": 2432,
 "entries": [
     {
         "API": "11book",
@@ -13215,6 +13215,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://cv.cm/en/api/",
+        "Category": "Open Data"
+    },
+    {
+        "API": "DataRelay",
+        "Description": "Public web data over one REST API: Google Maps places, YouTube transcripts, app reviews, jobs, company registries, websites to Markdown",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://datarelay.tools",
         "Category": "Open Data"
     },
     {
