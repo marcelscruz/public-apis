@@ -1275,6 +1275,7 @@
 | [FinHot](https://finhot.wangdada8208.xyz/en/agent) | Near-real-time bilingual financial news and market intelligence, hot topics, curated items, reports and event timelines | No | Yes |
 | [Finnhub](https://finnhub.io/docs/api) | Real-Time RESTful APIs and Websocket for Stocks, Currencies, and Crypto | `apiKey` | Unknown |
 | [FinSignals](https://finsignals.ai/docs/) | Sentiment, direction & quality classification for Reddit financial social posts | `apiKey` | Yes |
+| [FranchisorMap](https://franchisormap.com) | Public-record US franchise FDD (1,989 brands) and SBA 7(a)/504 loan (35K+ loans) index with read-only JSON, SQL, and remote MCP APIs | No | Yes |
 | [FRED](https://fred.stlouisfed.org/docs/api/fred/) | Economic data from the Federal Reserve Bank of St. Louis | `apiKey` | Yes |
 | [Front Accounting APIs](https://frontaccounting.com/fawiki/index.php) | Front accounting is multilingual and multicurrency software for small businesses | `OAuth` | Yes |
 | [FundedThisWeek](https://fundedthisweek.com/startup-funding-api/) | Daily U.S. SEC EDGAR Form D operating startup funding raises with 86% fund/SPV noise stripped, verified domains, summaries and live ATS hiring counts | No | Yes |
