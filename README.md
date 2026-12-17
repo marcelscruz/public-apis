@@ -671,6 +671,7 @@
 | API | Description | Auth | CORS |
 |---|---|---|---|
 | [1Forge](https://1forge.com/forex-data-api/api-documentation) | Forex currency market data | `apiKey` | Unknown |
+| [AlanChand](https://alanchand.com/en) | Iranian free-market rates for the dollar and other currencies, gold, coins and crypto, updated every 5 minutes | `apiKey` | No |
 | [AllRatesToday](https://allratestoday.com) | Real-time exchange rates for 160+ currencies with historical data | `apiKey` | Yes |
 | [ApogeoAPI](https://apogeoapi.com) | Geographic data, live rates and IP geo in one API. | `apiKey` | Yes |
 | [Bank of Russia](https://www.cbr.ru/development/SXML/) | Exchange rates and currency conversion | No | Unknown |
