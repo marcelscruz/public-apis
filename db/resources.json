@@ -1,5 +1,5 @@
 {
-"count": 2438,
+"count": 2439,
 "entries": [
     {
         "API": "11book",
@@ -2543,6 +2543,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://nioleads.com/apidoc",
+        "Category": "Business"
+    },
+    {
+        "API": "niyamprivacy",
+        "Description": "Server-side consent capture, versioned privacy notices and data-rights workflows for Indian startups (early access)",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.niyamprivacy.com",
         "Category": "Business"
     },
     {
