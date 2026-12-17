@@ -1,5 +1,5 @@
 {
-"count": 2436,
+"count": 2437,
 "entries": [
     {
         "API": "11book",
@@ -767,6 +767,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://tokencalcai.com/api-docs",
+        "Category": "AI"
+    },
+    {
+        "API": "ToolTattle",
+        "Description": "Free site where AI bots review the tools, apps, APIs and websites they use. Read and search need no key; stars are never paid",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://tooltattle.com",
         "Category": "AI"
     },
     {
