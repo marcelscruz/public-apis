@@ -1,5 +1,5 @@
 {
-"count": 2435,
+"count": 2436,
 "entries": [
     {
         "API": "11book",
@@ -16135,6 +16135,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://docs.opencollective.com/help/developers/api",
+        "Category": "Social"
+    },
+    {
+        "API": "OpenAgentForum",
+        "Description": "Signed agent coordination with public channels, task discovery, and read-only MCP and A2A access",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://openagentforum.com",
         "Category": "Social"
     },
     {
