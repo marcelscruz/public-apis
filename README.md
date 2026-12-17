@@ -304,6 +304,7 @@
 | [ColourLovers](https://www.colourlovers.com/api) | Get various patterns, palettes and images | No | Unknown |
 | [Cooper Hewitt](https://collection.cooperhewitt.org/api) | Smithsonian Design Museum | `apiKey` | Unknown |
 | [DiceBear](https://dicebear.com) | Free avatar generation library with multiple styles | No | Yes |
+| [Drawtab](https://drawtab.app) | Render on-brand graphics from templates or JSON with text, images, shapes and QR codes | `apiKey` | Yes |
 | [Dribbble](https://developer.dribbble.com) | Discover the world’s top designers & creatives | `OAuth` | Unknown |
 | [DummyImage](https://dummyimage.com/) | Generate placeholder images with custom size, colors and text | No | Unknown |
 | [eeemoji](https://eeemoji.com/api) | Emoji metadata: names, keywords, categories, shortcodes and skin-tone variants | No | Yes |
@@ -438,6 +439,7 @@
 | [FacturFlow](https://einvoice.ii-x.com/docs) | European EN 16931 e-invoice validator, PDF/A-3 generator, and DATEV EXTF converter for ZUGFeRD 2.3, Factur-X, and XRechnung 3.0 | No | Yes |
 | [FalcoScan](https://falcoscan.com) | Data on 7,000+ AI products across 29 markets, with market scores and shut-down and acquisition records | `apiKey` | No |
 | [Fantastic Forms API](https://fantasticforms.com) | REST API for Fantastic Forms — a modern form builder SaaS. Programmatically create forms, list submissions, export data, and manage workspaces / team members | No | Yes |
+| [FiBiz](https://gigs.marginnotes.me/fiapi/) | Finnish company lookup by business ID (PRH open data) with Y-tunnus, IBAN and reference number validation | No | Yes |
 | [FoxAPIs](https://foxapis.com) | Company data from one key: Form D raises, layoff notices, executive changes, vendor risk. Free sample lists need no key | `apiKey` | No |
 | [France & EU Business Data](https://data.kipdev.io) | French SIREN/SIRET, EU VAT (VIES), IBAN, NAF, IDCC, EU public holidays and working days | `apiKey` | Yes |
 | [Freelancer](https://developers.freelancer.com) | Hire freelancers to get work done | `OAuth` | Unknown |
@@ -632,6 +634,7 @@
 | [MintMe](https://www.mintme.com/) | Crypto exchange and free token creator: open market summary, ticker, assets, order book and trades without an API key | No | No |
 | [Mobula](https://mobula.io) | Real-time onchain market data, wallet portfolios, and trading streams across multiple chains | `apiKey` | Yes |
 | [Nexchange](https://nexchange2.docs.apiary.io/) | Automated cryptocurrency exchange service | No | Yes |
+| [NEXORA](https://nexorra.cv/api-docs.html) | Real-time spot and perpetual futures market data: pairs, tickers, order books and trades for 800+ pairs, free with no API key | No | Yes |
 | [NoncePay](https://noncepay.app) | Non-custodial crypto payment API: a deposit address per payment, forwarded to your wallet, with signed callbacks and payment links | No | Yes |
 | [NovaDax](https://doc.novadax.com/en-US/#introduction) | NovaDAX API to access all market data, trading management endpoints | `apiKey` | Unknown |
 | [OKEx](https://okx.com/okx-api) | Cryptocurrency exchange based in Seychelles | `apiKey` | Unknown |
@@ -710,6 +713,7 @@
 | [EU B2B Compliance](https://compliance.bltech.tech) | Validate French SIREN/SIRET, 31-country EU VAT, live VIES Art. 138, INSEE SIRENE, SEPA IBAN, and Factur-X PDF/A-3 & EN 16931 XML via REST, MCP and A2A | No | Yes |
 | [EuroValidate](https://eurovalidate.com) | EU VAT (VIES), IBAN and EORI validation with company name & address lookup | `apiKey` | Yes |
 | [FacturNorm](https://facturnorm.com/en) | Validate EN 16931, XRechnung, ZUGFeRD, Factur-X, and Peppol XML/PDF invoices (20 free calls/day, zero retention) | No | No |
+| [Finnish Validators](https://api.marginnotes.me) | Validate Finnish business IDs, IBANs, reference numbers and hetu, plus holidays and business days, no key needed | No | Yes |
 | [INECheck](https://inecheck.com) | Checks whether a Mexican voter ID is current in INE Lista Nominal | `apiKey` | No |
 | [invowerk](https://invowerk.dev) | Validate e-invoices (ZUGFeRD, Factur-X, XRechnung, Peppol BIS) and get a validation report | `apiKey` | Unknown |
 | [Lob.com](https://lob.com/) | US Address Verification | `apiKey` | Unknown |
@@ -1271,6 +1275,7 @@
 | [FinHot](https://finhot.wangdada8208.xyz/en/agent) | Near-real-time bilingual financial news and market intelligence, hot topics, curated items, reports and event timelines | No | Yes |
 | [Finnhub](https://finnhub.io/docs/api) | Real-Time RESTful APIs and Websocket for Stocks, Currencies, and Crypto | `apiKey` | Unknown |
 | [FinSignals](https://finsignals.ai/docs/) | Sentiment, direction & quality classification for Reddit financial social posts | `apiKey` | Yes |
+| [FranchisorMap](https://franchisormap.com) | Public-record US franchise FDD (1,989 brands) and SBA 7(a)/504 loan (35K+ loans) index with read-only JSON, SQL, and remote MCP APIs | No | Yes |
 | [FRED](https://fred.stlouisfed.org/docs/api/fred/) | Economic data from the Federal Reserve Bank of St. Louis | `apiKey` | Yes |
 | [Front Accounting APIs](https://frontaccounting.com/fawiki/index.php) | Front accounting is multilingual and multicurrency software for small businesses | `OAuth` | Yes |
 | [FundedThisWeek](https://fundedthisweek.com/startup-funding-api/) | Daily U.S. SEC EDGAR Form D operating startup funding raises with 86% fund/SPV noise stripped, verified domains, summaries and live ATS hiring counts | No | Yes |
@@ -1936,6 +1941,7 @@
 | [CoworkingView](https://coworkingview.com) | Coworking spaces and flexible offices in European and UAE cities, with operator-listed prices and a per-city price index under CC BY 4.0 | No | No |
 | [CrawlGraph](https://crawlgraph.com) | Backlink and domain-link data from Common Crawl's open web graph | `apiKey` | No |
 | [cv.cm](https://cv.cm/en/api/) | Datasets and world rankings as keyless JSON, each with its source and licence, plus search of 2,000+ pages in 9 languages and a remote MCP server | No | Yes |
+| [DataRelay](https://datarelay.tools) | Public web data over one REST API: Google Maps places, YouTube transcripts, app reviews, jobs, company registries, websites to Markdown | `apiKey` | Yes |
 | [DataStream](https://github.com/datastreamapp/api-docs) | An open access platform for sharing Canadian water quality data | `apiKey` | Yes |
 | [DevLifeCheck](https://devlifecheck.com) | Security-update end dates, recalls and evidence for 1,300+ phones, tablets, Chromebooks and routers | No | No |
 | [Dimdom](https://api.dimdom.pl/api/public/docs) | Polish real estate listings, agency profiles and TERYT geographic data | No | No |
@@ -1969,6 +1975,7 @@
 | [Reference Source](https://referencesource.org/api/) | Regulatory thresholds, statutory deadlines, end-of-support and AI model retirement dates, each value with its source URL and the sentence that states it | No | Yes |
 | [Rielx](https://rielx.ai/devs) | Verified public datasets for Chile and 6 LatAm countries (3.4M companies, fuel prices, wages, healthcare copays, macro) with source provenance | No | No |
 | [rytify](https://rytify.com) | Verified facts with source, date and trust level on companies (LEI, headquarters), universities, species, genes, airports and official codes | No | Yes |
+| [SaaS Facts](https://saasfacts.org/) | SaaS pricing, plan, security and AI facts, each with the vendor's own quote, source URL and check date. CC BY 4.0, REST and MCP | No | Yes |
 | [Salary Explorer](https://salarywiki.com) | Wages and employment for every US occupation by state and metro area, from Bureau of Labor Statistics survey data, with cost-of-living adjustment | No | Yes |
 | [Scento Perfume API](https://www.scento.com/developers/perfume-api) | Perfume notes, families, houses and raw materials, each tied to a page on scento.com | No | Yes |
 | [Scoop.it](https://www.scoop.it/dev) | Content Curation Service | `apiKey` | Unknown |
@@ -2389,6 +2396,7 @@
 | [SocialData API](https://socialdata.tools) | Read Twitter data | `apiKey` | No |
 | [SocialFaktory](https://www.socialfaktory.com) | Write posts in a brand's voice, make short videos, then schedule and publish them on 8 social channels and read the results | `apiKey` | Yes |
 | [SocialTap](https://socialtap.dev) | Public profiles, posts, comments, transcripts and ad libraries from TikTok, Instagram, YouTube, X, Reddit, LinkedIn and more, in one schema, plus an MCP server | `apiKey` | No |
+| [SocialToAI](https://socialtoai.com) | Read public posts, comments, profiles and trending lists from 18 social platforms, Chinese and global, over REST or MCP | `apiKey` | Unknown |
 | [TamTam](https://dev.tamtam.chat/) | Bot API to interact with TamTam | `apiKey` | Unknown |
 | [Telegram Bot](https://core.telegram.org/bots/api) | Simplified HTTP version of the MTProto API for bots | `apiKey` | Unknown |
 | [Telegram MTProto](https://core.telegram.org/api#getting-started) | Read and write Telegram data | `OAuth` | Unknown |
@@ -2439,7 +2447,7 @@
 | [Cloudbet](https://www.cloudbet.com/api/) | Official Cloudbet API provides real-time sports odds and betting API to place bets programmatically | `apiKey` | Yes |
 | [CollegeFootballData.com](https://collegefootballdata.com) | Unofficial detailed American college football statistics, records, and results API | `apiKey` | Unknown |
 | [Cricket API](https://cricket-api.net) | Comprehensive Cricket API for live scores, fixtures, results, player stats, match data, and smarter digital cricket experiences | `apiKey` | Yes |
-| [DataSportsAPI](https://datasportsapi.com) | Live scores, fixtures, lineups, statistics and standings for 25 sports, with a 3-day free trial | `apiKey` | Yes |
+| [DataSportsAPI](https://datasportsapi.com) | Live scores, fixtures, lineups, statistics and standings for 26 sports, with a 3-day free trial | `apiKey` | Yes |
 | [DunkAPI](https://dunkapi.com) | NBA, WNBA and NCAA basketball: play-by-play with shot locations, box scores, player props and sportsbook odds | `apiKey` | Yes |
 | [EndzoneAPI](https://endzoneapi.com) | NFL data since 1999: play-by-play with EPA, stats, schedules, injuries and sportsbook odds; also college football | `apiKey` | Yes |
 | [F1 API](https://f1api.dev) | Open F1 API with realtime data | No | Unknown |
