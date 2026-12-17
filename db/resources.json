@@ -1,5 +1,5 @@
 {
-"count": 2432,
+"count": 2433,
 "entries": [
     {
         "API": "11book",
@@ -16319,6 +16319,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://socialtap.dev",
+        "Category": "Social"
+    },
+    {
+        "API": "SocialToAI",
+        "Description": "Read public posts, comments, profiles and trending lists from 18 social platforms, Chinese and global, over REST or MCP",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://socialtoai.com",
         "Category": "Social"
     },
     {
