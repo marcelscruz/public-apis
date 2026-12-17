@@ -1,5 +1,5 @@
 {
-"count": 2430,
+"count": 2431,
 "entries": [
     {
         "API": "11book",
@@ -13479,6 +13479,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://rytify.com",
+        "Category": "Open Data"
+    },
+    {
+        "API": "SaaS Facts",
+        "Description": "SaaS pricing, plan, security and AI facts, each with the vendor's own quote, source URL and check date. CC BY 4.0, REST and MCP",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://saasfacts.org/",
         "Category": "Open Data"
     },
     {
