@@ -1,5 +1,5 @@
 {
-"count": 2440,
+"count": 2441,
 "entries": [
     {
         "API": "11book",
@@ -14167,6 +14167,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apitemplate.io",
+        "Category": "Photography"
+    },
+    {
+        "API": "BingWalls",
+        "Description": "Daily 4K Microsoft Bing wallpapers, stories, and archives across 15 regions",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://bingwalls.com/developers",
         "Category": "Photography"
     },
     {
