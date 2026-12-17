@@ -1,5 +1,5 @@
 {
-"count": 2434,
+"count": 2435,
 "entries": [
     {
         "API": "11book",
@@ -8335,6 +8335,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://finsignals.ai/docs/",
+        "Category": "Finance"
+    },
+    {
+        "API": "FranchisorMap",
+        "Description": "Public-record US franchise FDD (1,989 brands) and SBA 7(a)/504 loan (35K+ loans) index with read-only JSON, SQL, and remote MCP APIs",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://franchisormap.com",
         "Category": "Finance"
     },
     {
