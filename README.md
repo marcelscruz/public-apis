@@ -692,6 +692,7 @@
 | [FxFeed.io](https://fxfeed.io) | Foreign exchange rates, currency conversion and time series data | `apiKey` | Yes |
 | [FXpeek](https://fxpeek.com) | Source-linked historical reference exchange rates with CSV, JSON and an MCP server | `apiKey` | Yes |
 | [FxRatesAPI](https://fxratesapi.com/) | Real-time exchange rates, historical rates and currency conversion | `apiKey` | No |
+| [LocalExchangeRates](https://localexchangerates.com) | Live cash banknote exchange rates from licensed dealers in 322 cities and mid-market FX pairs | No | Yes |
 | [Manyapis](https://manyapis.com/products/currency/usd-to-eur-rate) | Exchange rates and currency conversion with free plan 50 requests/day | `apiKey` | Yes |
 | [MetalpriceAPI](https://metalpriceapi.com) | Real-time and historical exchange rates and currency conversion API | `apiKey` | Unknown |
 | [National Bank of Poland](https://api.nbp.pl/en.html) | A collection of currency exchange rates (data in XML and JSON) | No | Yes |
