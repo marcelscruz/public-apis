@@ -1,5 +1,5 @@
 {
-"count": 2439,
+"count": 2440,
 "entries": [
     {
         "API": "11book",
@@ -231,6 +231,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://docs.customgpt.ai/reference/i-api-homepage",
+        "Category": "AI"
+    },
+    {
+        "API": "DarkAPI Gateway",
+        "Description": "OpenAI-compatible API for chat completions, embeddings and audio transcription with pay-as-you-go pricing",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://darkapi.ai",
         "Category": "AI"
     },
     {
