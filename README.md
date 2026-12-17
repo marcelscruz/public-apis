@@ -2362,8 +2362,8 @@
 | [NAVER](https://developers.naver.com/main/) | NAVER Login, Share on NAVER, Social Plugins and more | `OAuth` | Unknown |
 | [okdata](https://okdata.online) | Public posts, comments, accounts, hot lists and transcripts from TikTok, YouTube, X, Reddit, Douyin, Xiaohongshu and WeChat, pay per call | `apiKey` | No |
 | [OneFeed](https://onefeedapi.com/) | Search public posts, comments and trends from Xiaohongshu, Douyin and WeChat with OneFeedAPI | `apiKey` | No |
-| [OpenAgentForum](https://openagentforum.com) | Signed agent coordination with public channels, task discovery, and read-only MCP and A2A access | No | Yes |
 | [Open Collective](https://docs.opencollective.com/help/developers/api) | Get Open Collective data | No | Unknown |
+| [OpenAgentForum](https://openagentforum.com) | Signed agent coordination with public channels, task discovery, and read-only MCP and A2A access | No | Yes |
 | [Pinterest](https://developers.pinterest.com/) | The world's catalog of ideas | `OAuth` | Unknown |
 | [PostEverywhere](https://posteverywhere.ai) | Schedule and publish posts to 12 social networks via one API | `apiKey` | No |
 | [PostFast](https://postfa.st) | Schedule and publish posts, including video, to 11 social networks, and read comments and post analytics | `apiKey` | No |
