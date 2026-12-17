@@ -1,5 +1,5 @@
 {
-"count": 2441,
+"count": 2442,
 "entries": [
     {
         "API": "11book",
@@ -15551,6 +15551,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://partners.clickwise.net/",
+        "Category": "Shopping"
+    },
+    {
+        "API": "Comps",
+        "Description": "What items actually sold for on Vinted in 7 countries: sales count, price range, median and time to sell",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://swanum.com/comps",
         "Category": "Shopping"
     },
     {
