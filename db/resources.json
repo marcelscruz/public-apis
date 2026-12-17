@@ -1,5 +1,5 @@
 {
-"count": 2429,
+"count": 2430,
 "entries": [
     {
         "API": "11book",
@@ -3679,6 +3679,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://nexchange2.docs.apiary.io/",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "NEXORA",
+        "Description": "Real-time spot and perpetual futures market data: pairs, tickers, order books and trades for 800+ pairs, free with no API key",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://nexorra.cv/api-docs.html",
         "Category": "Cryptocurrency"
     },
     {
