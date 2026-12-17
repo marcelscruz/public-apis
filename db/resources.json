@@ -1,5 +1,5 @@
 {
-"count": 2428,
+"count": 2429,
 "entries": [
     {
         "API": "11book",
@@ -2311,6 +2311,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://fantasticforms.com",
+        "Category": "Business"
+    },
+    {
+        "API": "FiBiz",
+        "Description": "Finnish company lookup by business ID (PRH open data) with Y-tunnus, IBAN and reference number validation",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://gigs.marginnotes.me/fiapi/",
         "Category": "Business"
     },
     {
