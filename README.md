@@ -2304,6 +2304,7 @@
 | [ParseShelf](https://parseshelf.com) | Amazon US Best Sellers history, price/BSR tracking, and structured product data via REST API and MCP; not affiliated with Amazon | `apiKey` | Unknown |
 | [Platzi Fake Store](https://fakeapi.platzi.com/) | A fake store API for your e-commerce or shopping website prototype. For testing and learning | `apiKey` | Unknown |
 | [PriceBell](https://www.pricebell.dev) | Google Shopping price tracking in 33 countries: product search, price history, sellers, cross-country comparison and price-drop alerts | `apiKey` | No |
+| [PriceSentry](https://pricesentry.listingrail.com) | Read-only competitor price, stock-out and MAP monitoring API with a free 5-URL checker, alerts and MCP tools | `apiKey` | No |
 | [Printful](https://developers.printful.com) | Printful's official API to manage and integrate their services | `OAuth` | Unknown |
 | [Printify](https://developers.printify.com/) | Printify's official API to manage and integrate their services | `OAuth` | Unknown |
 | [Rappi](https://dev-portal.rappi.com/) | Manage orders from Rappi's app | `OAuth` | Unknown |
