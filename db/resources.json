@@ -1,5 +1,5 @@
 {
-"count": 2469,
+"count": 2470,
 "entries": [
     {
         "API": "11book",
@@ -16231,6 +16231,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://github.com/HackerNews/API",
+        "Category": "Social"
+    },
+    {
+        "API": "HandleHaul",
+        "Description": "Public Instagram and TikTok data (profiles, posts, reels, comments, followers, transcripts) with one API key",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://handlehaul.com",
         "Category": "Social"
     },
     {
