@@ -1,5 +1,5 @@
 {
-"count": 2459,
+"count": 2460,
 "entries": [
     {
         "API": "11book",
@@ -7703,6 +7703,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://memesio.com",
+        "Category": "Entertainment"
+    },
+    {
+        "API": "MemeStack",
+        "Description": "Search memes, charts and screenshots by meaning, by the text inside them or by a similar image. Tenor-compatible, free daily calls",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://memestack.ai",
         "Category": "Entertainment"
     },
     {
