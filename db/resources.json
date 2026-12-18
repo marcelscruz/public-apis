@@ -1,5 +1,5 @@
 {
-"count": 2465,
+"count": 2466,
 "entries": [
     {
         "API": "11book",
@@ -367,6 +367,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://hop-base.com",
+        "Category": "AI"
+    },
+    {
+        "API": "Hopscotch",
+        "Description": "OpenAI-compatible LLM router with 500+ models at provider rate-card prices",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://hopscotchlabs.ai",
         "Category": "AI"
     },
     {
