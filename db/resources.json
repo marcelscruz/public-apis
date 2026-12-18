@@ -1,5 +1,5 @@
 {
-"count": 2466,
+"count": 2467,
 "entries": [
     {
         "API": "11book",
@@ -167,6 +167,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://box-track.com/developers",
+        "Category": "AI"
+    },
+    {
+        "API": "BullModel",
+        "Description": "OpenAI- and Anthropic-compatible LLM gateway for 240+ live-priced models (Claude, GPT, Gemini, DeepSeek, Qwen) with USD pay-as-you-go billing",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.bullmodel.com",
         "Category": "AI"
     },
     {
