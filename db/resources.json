@@ -1,5 +1,5 @@
 {
-"count": 2454,
+"count": 2455,
 "entries": [
     {
         "API": "11book",
@@ -4887,6 +4887,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://reader.citrel.ai",
+        "Category": "Development"
+    },
+    {
+        "API": "CleanMD",
+        "Description": "Extract clean LLM-ready Markdown, OpenGraph, JSON-LD, and llms.txt AI-readiness audits from any URL (100 free req/mo)",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/Swaraj--Gx_iIxN-/api/cleanmd-website-to-llm-markdown",
         "Category": "Development"
     },
     {
