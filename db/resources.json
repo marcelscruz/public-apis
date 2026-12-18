@@ -1,5 +1,5 @@
 {
-"count": 2450,
+"count": 2451,
 "entries": [
     {
         "API": "11book",
@@ -18567,6 +18567,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://carapi.app",
+        "Category": "Vehicle"
+    },
+    {
+        "API": "Carimagery",
+        "Description": "Realistic car, van, truck and motorcycle images on a transparent background by make, model, year and color, as WebP or PNG",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://carimageryapi.com/",
         "Category": "Vehicle"
     },
     {
