@@ -2380,6 +2380,7 @@
 | [GetXAPI](https://getxapi.com) | Twitter scraping and posting — 44 endpoints from $0.001 per call | `apiKey` | No |
 | [Groundsocial](https://groundsocial.dev) | Public posts, comments, profiles and search from Reddit, X, TikTok, Instagram, YouTube, LinkedIn and 70+ more platforms as JSON | `apiKey` | No |
 | [HackerNews](https://github.com/HackerNews/API) | Social news for CS and entrepreneurship | No | Unknown |
+| [HandleHaul](https://handlehaul.com) | Public Instagram and TikTok data (profiles, posts, reels, comments, followers, transcripts) with one API key | `apiKey` | Yes |
 | [Handles](https://handlesapi.com) | Public profile, post and audience data from X, Instagram, TikTok, YouTube, Telegram, Bluesky, Twitch, Kick and LinkedIn with one API key | `apiKey` | No |
 | [Hashnode](https://hashnode.com) | A blogging platform built for developers | No | Unknown |
 | [Hashtag](https://mukeshsolanki.gitbook.io/hashtag-api/) | Generate Hashtags using a keyword or an Image | `apiKey` | Unknown |
