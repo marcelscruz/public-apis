@@ -1,5 +1,5 @@
 {
-"count": 2461,
+"count": 2462,
 "entries": [
     {
         "API": "11book",
@@ -16047,6 +16047,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.bulkpublish.com",
+        "Category": "Social"
+    },
+    {
+        "API": "DataForTok",
+        "Description": "TikTok data API and remote MCP server: public profiles and videos as JSON, no TikTok login, pay per result",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://datafortok.com",
         "Category": "Social"
     },
     {
