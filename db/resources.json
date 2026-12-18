@@ -1,5 +1,5 @@
 {
-"count": 2447,
+"count": 2448,
 "entries": [
     {
         "API": "11book",
@@ -4135,6 +4135,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://fxratesapi.com/",
+        "Category": "Currency Exchange"
+    },
+    {
+        "API": "LocalExchangeRates",
+        "Description": "Live cash banknote exchange rates from licensed dealers in 322 cities and mid-market FX pairs",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://localexchangerates.com",
         "Category": "Currency Exchange"
     },
     {
