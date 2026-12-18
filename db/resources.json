@@ -1,5 +1,5 @@
 {
-"count": 2464,
+"count": 2465,
 "entries": [
     {
         "API": "11book",
@@ -703,6 +703,14 @@
         "Auth": "OAuth",
         "Cors": "no",
         "Link": "https://www.scalekit.com",
+        "Category": "AI"
+    },
+    {
+        "API": "Scrokroad",
+        "Description": "OpenAI- and Anthropic-compatible API for open-weight models, including uncensored variants, for security and research work. Prepaid USD credits",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://scrokroad.com",
         "Category": "AI"
     },
     {
