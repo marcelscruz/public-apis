@@ -1,5 +1,5 @@
 {
-"count": 2460,
+"count": 2461,
 "entries": [
     {
         "API": "11book",
@@ -3247,6 +3247,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.bitmex.com/app/apiOverview",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "Bitpont",
+        "Description": "Public DeFi data with bridge token addresses, decimals and native asset flags by chain ID",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://www.bitpont.com/",
         "Category": "Cryptocurrency"
     },
     {
