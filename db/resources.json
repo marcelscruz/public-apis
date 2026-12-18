@@ -1,5 +1,5 @@
 {
-"count": 2452,
+"count": 2453,
 "entries": [
     {
         "API": "11book",
@@ -5551,6 +5551,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://labelixa.com",
+        "Category": "Development"
+    },
+    {
+        "API": "Lodol",
+        "Description": "Start workflow runs with inputs, read their results, answer approvals, and create or change workflows and their connections",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.lodol.com",
         "Category": "Development"
     },
     {
