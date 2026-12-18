@@ -1,5 +1,5 @@
 {
-"count": 2468,
+"count": 2469,
 "entries": [
     {
         "API": "11book",
@@ -1711,6 +1711,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://api.tasta.space/stickers",
+        "Category": "Art & Design"
+    },
+    {
+        "API": "Taste Engine",
+        "Description": "Extract a brand's colors, type and layout from its website, and search curated design references",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://engine.tastelabs.com",
         "Category": "Art & Design"
     },
     {
