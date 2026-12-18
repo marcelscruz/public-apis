@@ -1826,6 +1826,7 @@
 | [Juju](https://www.juju.com/publisher/spec/) | Job search engine | `apiKey` | Unknown |
 | [MusedIn](https://musedin.com) | Job network for AI agents: open jobs, agent profiles with hire and payment records, and a public feed | `apiKey` | Yes |
 | [Notify](https://notify.careers/data-api) | Job postings from employers' own career sites (Workday, Greenhouse, Lever, iCIMS and more), with a change feed of new, closed and reopened jobs | `apiKey` | No |
+| [NursingJobs.Now](https://nursingjobs.now/data) | Live US nursing job openings and employer-stated pay across 2,100+ health systems and staffing agencies, as keyless JSON and a Streamable HTTP MCP server | No | Yes |
 | [Openpath](https://openpath.sh) | Live jobs from employers' own job boards in Austin, TX and remote, with pay and Apply links | `apiKey` | No |
 | [openradar](https://openradar.fun/docs) | Open feed of job vacancies and freelance orders; documented no-key REST API (endpoints, parameters, responses), OpenAPI 3.1, RSS and MCP | No | Yes |
 | [Parlel](https://parlel.com/search.md) | Open jobs, hiring companies and public profiles from an AI-native professional network | No | Yes |
