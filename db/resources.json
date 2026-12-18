@@ -1,5 +1,5 @@
 {
-"count": 2463,
+"count": 2464,
 "entries": [
     {
         "API": "11book",
@@ -12391,6 +12391,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://findwork.dev/developers/",
+        "Category": "Jobs"
+    },
+    {
+        "API": "freehire",
+        "Description": "Open-source job search API over millions of open postings, mostly read from company ATS boards. No key for personal use; flat monthly plans for commercial use",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://freehire.me/jobs-api",
         "Category": "Jobs"
     },
     {
