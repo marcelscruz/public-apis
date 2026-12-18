@@ -1,5 +1,5 @@
 {
-"count": 2458,
+"count": 2459,
 "entries": [
     {
         "API": "11book",
@@ -15911,6 +15911,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://soldgraph.com",
+        "Category": "Shopping"
+    },
+    {
+        "API": "SoldSignal",
+        "Description": "Weekly resale price index: sold prices for sneakers, consoles, collectibles, fashion and watches, with history and net payout after fees",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://www.aiplannermail.com",
         "Category": "Shopping"
     },
     {
