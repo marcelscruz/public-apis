@@ -1,5 +1,5 @@
 {
-"count": 2449,
+"count": 2450,
 "entries": [
     {
         "API": "11book",
@@ -3975,6 +3975,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://1forge.com/forex-data-api/api-documentation",
+        "Category": "Currency Exchange"
+    },
+    {
+        "API": "AlanChand",
+        "Description": "Iranian free-market rates for the dollar and other currencies, gold, coins and crypto, updated every 5 minutes",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://alanchand.com/en",
         "Category": "Currency Exchange"
     },
     {
