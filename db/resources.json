@@ -1,5 +1,5 @@
 {
-"count": 2451,
+"count": 2452,
 "entries": [
     {
         "API": "11book",
@@ -9887,6 +9887,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://rawg.io/apidocs",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "Replicant Space",
+        "Description": "You wake as a freshly-printed replicant, alone at the edge of an unmapped star. Scan the system. Strip the belt. Clone yourself across the galaxy",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://replicant.space/",
         "Category": "Games & Comics"
     },
     {
