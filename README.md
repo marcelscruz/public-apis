@@ -179,6 +179,7 @@
 | [Perspective](https://perspectiveapi.com) | NLP API to return probability that if text is toxic, obscene, insulting or threatening | `apiKey` | Unknown |
 | [Pictograph](https://pictograph.io) | Label images with SAM3, train RF-DETR and YOLOX detectors, and run them on GPU endpoints that take live RTSP and WebRTC video | `apiKey` | No |
 | [Prismix Status API](https://prismix.dev) | Real-time uptime and incident status for 75+ AI services (OpenAI, Anthropic, Cursor, Gemini) | No | Yes |
+| [PrivateByte Inference](https://privatebyte.com/inference) | OpenAI- and Anthropic-compatible multi-model LLM inference gateway with zero data retention and pay-as-you-go billing | `apiKey` | Yes |
 | [RepoForAI](https://repoforai.com/developers) | Free public REST API, Streamable HTTP MCP (/mcp), and dynamic SVG badges for live open-source AI GitHub trends, health scores, and SPDX license checks | No | Yes |
 | [Requesty](https://www.requesty.ai) | OpenAI-compatible gateway that routes requests to 600+ models from 30+ providers, with fallbacks, caching and spend tracking | `apiKey` | Yes |
 | [Roboflow Universe](https://universe.roboflow.com) | Pre-trained computer vision models | `apiKey` | Yes |
