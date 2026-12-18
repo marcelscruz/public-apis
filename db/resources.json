@@ -1,5 +1,5 @@
 {
-"count": 2462,
+"count": 2463,
 "entries": [
     {
         "API": "11book",
@@ -16087,6 +16087,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://developers.facebook.com/",
+        "Category": "Social"
+    },
+    {
+        "API": "FanOwl",
+        "Description": "Public profiles, posts, comments, transcripts and ad libraries from TikTok, Instagram, YouTube, X, LinkedIn, Facebook and Threads as JSON",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://fanowl.dev",
         "Category": "Social"
     },
     {
