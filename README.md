@@ -2334,6 +2334,7 @@
 | [Printful](https://developers.printful.com) | Printful's official API to manage and integrate their services | `OAuth` | Unknown |
 | [Printify](https://developers.printify.com/) | Printify's official API to manage and integrate their services | `OAuth` | Unknown |
 | [Rappi](https://dev-portal.rappi.com/) | Manage orders from Rappi's app | `OAuth` | Unknown |
+| [Reach Dog](https://reach.dog) | Product type, categories, attributes and search keywords from a product title | `apiKey` | No |
 | [ScoutAPI](https://scoutapi.com) | Affordable, Swift, and Reliable Amazon Data in Real-Time | `apiKey` | Unknown |
 | [Shopee](https://open.shopee.com/documents) | Shopee's official API for integration of various services from Shopee | `apiKey` | Unknown |
 | [Shopify](https://shopify.dev/docs/api) | Manage sales channels, customers, products, and discounts for a retail business | `OAuth` | Unknown |
