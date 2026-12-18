@@ -1,5 +1,5 @@
 {
-"count": 2443,
+"count": 2444,
 "entries": [
     {
         "API": "11book",
@@ -5727,6 +5727,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.postman.com/postman/workspace/postman-public-workspace/documentation/12959542-c8142d51-e97c-46b6-bd77-52bb66712c9a",
+        "Category": "Development"
+    },
+    {
+        "API": "PrivateByte Data",
+        "Description": "Structured JSON data extraction across 48 web, search, jobs, and social endpoints with pay-as-you-go pricing",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://privatebyte.com/data",
         "Category": "Development"
     },
     {
