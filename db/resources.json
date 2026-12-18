@@ -1,5 +1,5 @@
 {
-"count": 2442,
+"count": 2443,
 "entries": [
     {
         "API": "11book",
@@ -631,6 +631,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://prismix.dev",
+        "Category": "AI"
+    },
+    {
+        "API": "PrivateByte Inference",
+        "Description": "OpenAI- and Anthropic-compatible multi-model LLM inference gateway with zero data retention and pay-as-you-go billing",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://privatebyte.com/inference",
         "Category": "AI"
     },
     {
