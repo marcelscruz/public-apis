@@ -1,5 +1,5 @@
 {
-"count": 2456,
+"count": 2457,
 "entries": [
     {
         "API": "11book",
@@ -4119,6 +4119,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://exchangerate.host",
+        "Category": "Currency Exchange"
+    },
+    {
+        "API": "ExchangeRateHistory",
+        "Description": "Official ECB & Fed H.10 historical FX rates (1971-present), exact-date conversions, USD indexes, pre-Euro currencies, JSON/CSV API, and free remote MCP server",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://www.exchangeratehistory.com",
         "Category": "Currency Exchange"
     },
     {
