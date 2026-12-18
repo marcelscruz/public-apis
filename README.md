@@ -2336,6 +2336,7 @@
 | [SI5 Global](https://global.si5.com.br) | Product lookup by GTIN/EAN or name for ERP, POS and e-commerce, with brands, images and NCM/CEST when available | `apiKey` | Yes |
 | [SoldFetch](https://soldfetch.com) | eBay sold and active listings via REST and MCP; not affiliated with eBay | `apiKey` | Yes |
 | [Soldgraph](https://soldgraph.com) | Sold prices and live resale listings from eBay, Poshmark, Mercari and more via REST and MCP; not affiliated with the marketplaces | `apiKey` | No |
+| [SoldSignal](https://www.aiplannermail.com) | Weekly resale price index: sold prices for sneakers, consoles, collectibles, fashion and watches, with history and net payout after fees | No | Yes |
 | [Tokopedia](https://developer.tokopedia.com/openapi/guide/#/) | Tokopedia's Official API for integration of various services from Tokopedia | `OAuth` | Unknown |
 | [URL to Price](https://urltoprice.com) | Price, old price, currency, stock status and product details from any online store by a product page URL | `apiKey` | No |
 | [Waltrack](https://www.waltrack.dev) | Walmart product search and price history by item ID, with seller, stock, coupons and price-drop alerts | `apiKey` | No |
