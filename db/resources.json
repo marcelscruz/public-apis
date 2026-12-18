@@ -1,5 +1,5 @@
 {
-"count": 2467,
+"count": 2468,
 "entries": [
     {
         "API": "11book",
@@ -15895,6 +15895,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://dev-portal.rappi.com/",
+        "Category": "Shopping"
+    },
+    {
+        "API": "Reach Dog",
+        "Description": "Product type, categories, attributes and search keywords from a product title",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://reach.dog",
         "Category": "Shopping"
     },
     {
