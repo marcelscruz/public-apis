@@ -1,5 +1,5 @@
 {
-"count": 2446,
+"count": 2447,
 "entries": [
     {
         "API": "11book",
@@ -4159,6 +4159,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://api.nbp.pl/en.html",
+        "Category": "Currency Exchange"
+    },
+    {
+        "API": "Rate-API",
+        "Description": "Latest and historical exchange rates for 160+ currencies in JSON, XML or CSV, with SDKs and a hosted MCP server",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rate-api.com",
         "Category": "Currency Exchange"
     },
     {
