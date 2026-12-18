@@ -1178,6 +1178,7 @@
 | [Keanu Reeves Whoa](https://whoa.onrender.com/) | JSON API for every "whoa" said by actor Keanu Reeves in his movies | No | Unknown |
 | [Meme Maker](https://mememaker.github.io/API/) | REST API for create your own meme | No | Unknown |
 | [Memesio](https://memesio.com) | Meme creation API with templates, editable captions and hosted share links | No | No |
+| [MemeStack](https://memestack.ai) | Search memes, charts and screenshots by meaning, by the text inside them or by a similar image. Tenor-compatible, free daily calls | `apiKey` | Yes |
 | [Multilingual AI Zodiac](https://rapidapi.com/vintarok-vintarok-default/api/multilingual-ai-zodiac-customized-horoscopes-for-all-signs) | Personalized daily horoscopes and zodiac insights in 100+ languages | `apiKey` | Yes |
 | [myjoyu](https://myjoyu.com/api/docs) | Japanese adult video database: performers, works, price history | No | Yes |
 | [Official Joke](https://official-joke-api.appspot.com/) | API for random and programming jokes | No | Unknown |
