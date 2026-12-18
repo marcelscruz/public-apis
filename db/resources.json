@@ -1,5 +1,5 @@
 {
-"count": 2457,
+"count": 2458,
 "entries": [
     {
         "API": "11book",
@@ -639,6 +639,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://privatebyte.com/inference",
+        "Category": "AI"
+    },
+    {
+        "API": "QCode",
+        "Description": "Independent API service for AI coding tools: one key, Anthropic Messages, OpenAI and Gemini protocols. Plans from $9 / 30 days",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://qcode.cc",
         "Category": "AI"
     },
     {
