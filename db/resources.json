@@ -1,5 +1,5 @@
 {
-"count": 2445,
+"count": 2446,
 "entries": [
     {
         "API": "11book",
@@ -4847,6 +4847,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://citability.ai",
+        "Category": "Development"
+    },
+    {
+        "API": "Citrel Reader",
+        "Description": "Turns any public web page, PDF or JavaScript app into clean Markdown with one GET. 20 free reads a day without a key, then prepaid credits",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://reader.citrel.ai",
         "Category": "Development"
     },
     {
