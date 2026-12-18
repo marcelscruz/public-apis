@@ -1,5 +1,5 @@
 {
-"count": 2448,
+"count": 2449,
 "entries": [
     {
         "API": "11book",
@@ -2615,6 +2615,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://publicadjusters.fyi",
+        "Category": "Business"
+    },
+    {
+        "API": "Real Data",
+        "Description": "Technologies any website runs, with email provider, SPF and DMARC, plus CSV lists of every site that uses a given tool. REST API and MCP server",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://realdatahq.com",
         "Category": "Business"
     },
     {
