@@ -1,5 +1,5 @@
 {
-"count": 2455,
+"count": 2456,
 "entries": [
     {
         "API": "11book",
@@ -16079,6 +16079,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://fetchproof.com",
+        "Category": "Social"
+    },
+    {
+        "API": "FinderLaunch",
+        "Description": "Search indie product launches and the weekly launch board; a free API key lets you submit products",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://finderlaunch.com",
         "Category": "Social"
     },
     {
