@@ -1530,6 +1530,7 @@
 | [Wynncraft](https://docs.wynncraft.com/) | Wynncraft Information | No | Unknown |
 | [xkcd](https://xkcd.com/json.html) | Retrieve xkcd comics as JSON | No | No |
 | [Yu-Gi-Oh!](https://db.ygoprodeck.com/api-guide/) | Yu-Gi-Oh! TCG Information | No | Unknown |
+| [Zadely](https://zadely.com) | Read-only Streamable HTTP MCP API to search curated AI-made browser games by genre, engine, tool, and multiplayer support | No | Yes |
 | [Zelda](https://docs.zelda.fanapis.com/docs) | The Legend of Zelda franchise data | No | Unknown |
 
 **[⬆ Back to Index](#index)**
