@@ -1,5 +1,5 @@
 {
-"count": 2485,
+"count": 2486,
 "entries": [
     {
         "API": "11book",
@@ -19567,6 +19567,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://developers.google.com/youtube/",
+        "Category": "Video"
+    },
+    {
+        "API": "YT to Text",
+        "Description": "YouTube video, Shorts, playlist and channel transcript REST API and hosted remote MCP server",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://yttotext.com/youtube-transcript-api",
         "Category": "Video"
     },
     {
