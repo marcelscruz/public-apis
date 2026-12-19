@@ -1,5 +1,5 @@
 {
-"count": 2486,
+"count": 2487,
 "entries": [
     {
         "API": "11book",
@@ -7335,6 +7335,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://email59.com",
+        "Category": "Email"
+    },
+    {
+        "API": "Emailit",
+        "Description": "Transactional and marketing email API, SMTP relay, inbound email, webhooks, verification, and hosted MCP server on EU infrastructure",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://emailit.com",
         "Category": "Email"
     },
     {
