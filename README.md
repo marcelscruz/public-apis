@@ -1341,6 +1341,7 @@
 | [PolyOdds AI](https://www.polyoddsai.com) | Prediction market data and AI probability estimates API with public grading, MCP server, SDKs and a free tier. | `apiKey` | Yes |
 | [Portfolio Optimizer](https://portfoliooptimizer.io/) | Portfolio analysis and optimization | No | Yes |
 | [Priorcase](https://priorcase.com) | Precedent search for markets: past moments that look like a given one, with what followed each | `apiKey` | No |
+| [QuantEdge Labs](https://stylefuse.top/store/) | Live SEC EDGAR XBRL/Form 4 insiders, EU grid power dispatch, DeFi yields, DEX scanner & Polymarket arb; free JSON previews, paid calls via x402 on Base | No | Yes |
 | [Quotelinks](https://www.quotelinks.com/api/) | Free SEC EDGAR financial statements, filings and company profiles by ticker or CIK, plus ECB exchange rates since 1999 | No | Yes |
 | [Razorpay IFSC](https://razorpay.com/docs/) | Indian Financial Systems Code (Bank Branch Codes) | No | Unknown |
 | [Real Time Finance](https://github.com/Real-time-finance/finance-websocket-API/) | Websocket API to access realtime stock data | `apiKey` | Unknown |
