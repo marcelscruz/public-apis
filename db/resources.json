@@ -1,5 +1,5 @@
 {
-"count": 2478,
+"count": 2479,
 "entries": [
     {
         "API": "11book",
@@ -7855,6 +7855,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://docs.breezometer.com/api-documentation/pollen-api/v2/",
+        "Category": "Environment"
+    },
+    {
+        "API": "Building Asset Feed",
+        "Description": "Daily US underground storage tank (UST), leaking tank (LUST), state spill & EPA environmental remediation filings via REST/OpenAPI and MCP",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://buildingassetfeed.com",
         "Category": "Environment"
     },
     {
