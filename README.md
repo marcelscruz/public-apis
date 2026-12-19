@@ -1669,6 +1669,7 @@
 | [Brazil Receita WS](https://www.receitaws.com.br/) | Consult companies by CNPJ for Brazilian companies | No | Unknown |
 | [Brazilian Chamber of Deputies Open Data](https://dadosabertos.camara.leg.br/swagger/api.html) | Provides legislative information in Apis XML and JSON, as well as files in various formats | No | No |
 | [BuildData](https://builddata.ca) | Canadian construction and development data from 17 cities | `apiKey` | Unknown |
+| [CAGELookup](https://cagelookup.com) | SAM.gov CAGE code, UEI and name lookup with registration data and an exclusion check (EXCLUDED, REVIEW, CLEAR); free tier, no key for single lookups | No | Yes |
 | [Canada PR Plan](https://canadaprplan.ca) | Canada Express Entry draw rounds and CRS pool distribution, from IRCC's published data | No | Yes |
 | [Census.gov](https://www.census.gov/data/developers/data-sets.html) | The US Census Bureau provides various APIs and data sets on demographics and businesses | No | Unknown |
 | [City, Berlin](https://daten.berlin.de/) | Berlin(DE) City Open Data | No | Unknown |
