@@ -2001,6 +2001,7 @@
 | [openAFRICA](https://africaopendata.org/) | Large datasets repository of African open data | No | Unknown |
 | [OpenCorporates](https://api.opencorporates.com/documentation/API-Reference) | Data on corporate entities and directors in many countries | `apiKey` | Unknown |
 | [OpenSanctions](https://www.opensanctions.org/docs/api/) | Data on international sanctions, crime and politically exposed persons | No | Yes |
+| [ParcelPermit](https://parcelpermit.com/openapi.json) | US municipal building permit lookups, contractor filing histories, and zoning summaries across 20 US metros | No | Unknown |
 | [PetrolCast](https://petrolcast.com) | Official fuel prices by country, with history, forecasts and their accuracy record | `apiKey` | No |
 | [Pluraterra](https://www.pluraterra.com/) | Compare income, life expectancy and living conditions across 197 economies with dated observations in JSON or CSV | No | Yes |
 | [PolandRent](https://polandrent.com) | Dated Polish asking-rent medians, fitted quartiles and sample sizes by city, district and room count; keyless CC BY 4.0 | No | Yes |
