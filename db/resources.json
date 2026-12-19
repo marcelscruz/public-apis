@@ -1,5 +1,5 @@
 {
-"count": 2496,
+"count": 2497,
 "entries": [
     {
         "API": "11book",
@@ -6455,6 +6455,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apyhub.com/utility/sharpapi-web-scraping-api",
+        "Category": "Development"
+    },
+    {
+        "API": "Webcrawl",
+        "Description": "Open-source (MIT) web search, scrape, map and crawl API for AI agents, with an MCP server",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://webcrawl.app",
         "Category": "Development"
     },
     {
