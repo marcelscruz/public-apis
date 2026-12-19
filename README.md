@@ -486,6 +486,7 @@
 | [Redash](https://redash.io/help/user-guide/integrations-and-api/api) | Access your queries and dashboards on Redash | `apiKey` | Yes |
 | [Renidly](https://renidly.com) | Resolve any B2B identityin milliseconds | `apiKey` | Yes |
 | [RestoSignals](https://restosignals.com) | US restaurants and bars 1-6 months before opening, fused from liquor-license, food-permit and business filings and scored | `apiKey` | No |
+| [Seasonal Hire Feed](https://seasonalhirefeed.com) | Daily US DOL FLAG H-2A agriculture & H-2B hospitality/landscaping seasonal visa employer filings with headcount & wage data via REST/OpenAPI and MCP | `apiKey` | No |
 | [Sirenic](https://api.sirenic.eu/en) | French and European company data from official registers: search, filed accounts, officers, KYB files, sanctions screening, VAT and IBAN checks | `apiKey` | Yes |
 | [Skael](https://api.skael.de/en/) | German commercial register data, new registrations, Google Maps businesses and job boards as B2B lead lists with verified work emails | `apiKey` | Yes |
 | [Smartsheet](https://smartsheet.redoc.ly/) | Allows you to programmatically access and Smartsheet data and account information | `OAuth` | No |
