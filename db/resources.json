@@ -1,5 +1,5 @@
 {
-"count": 2491,
+"count": 2492,
 "entries": [
     {
         "API": "11book",
@@ -5271,6 +5271,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.thordata.com/",
+        "Category": "Development"
+    },
+    {
+        "API": "Uppinger",
+        "Description": "Uptime, SSL, keyword and port monitoring: create monitors, run checks and read incidents over REST; included in the $5 one-year pass",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://uppinger.com",
         "Category": "Development"
     },
     {
