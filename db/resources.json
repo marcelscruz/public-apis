@@ -1,5 +1,5 @@
 {
-"count": 2476,
+"count": 2477,
 "entries": [
     {
         "API": "11book",
@@ -11967,6 +11967,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://represent.opennorth.ca/",
+        "Category": "Government"
+    },
+    {
+        "API": "Site Plan Feed",
+        "Description": "Daily US pre-permit commercial site plans, rezonings, planning board filings & construction stormwater NOIs across 20+ states via REST/OpenAPI and MCP",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://siteplanfeed.com",
         "Category": "Government"
     },
     {
