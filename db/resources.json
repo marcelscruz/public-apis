@@ -1,5 +1,5 @@
 {
-"count": 2482,
+"count": 2483,
 "entries": [
     {
         "API": "11book",
@@ -12319,6 +12319,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://open.fda.gov",
+        "Category": "Health"
+    },
+    {
+        "API": "OpiCalc Clinical & Drug",
+        "Description": "Clinical calculations, structured drug references and interaction screening",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://www.opicalc.com/developers",
         "Category": "Health"
     },
     {
