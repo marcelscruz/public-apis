@@ -1,5 +1,5 @@
 {
-"count": 2479,
+"count": 2480,
 "entries": [
     {
         "API": "11book",
@@ -2695,6 +2695,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://restosignals.com",
+        "Category": "Business"
+    },
+    {
+        "API": "Seasonal Hire Feed",
+        "Description": "Daily US DOL FLAG H-2A agriculture & H-2B hospitality/landscaping seasonal visa employer filings with headcount & wage data via REST/OpenAPI and MCP",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://seasonalhirefeed.com",
         "Category": "Business"
     },
     {
