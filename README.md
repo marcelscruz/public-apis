@@ -1203,6 +1203,7 @@
 |---|---|---|---|
 | [1ClickImpact](https://1clickimpact.com) | Environmental impact API for tree planting, carbon offsetting and ocean cleanup | `apiKey` | Yes |
 | [BreezoMeter Pollen](https://docs.breezometer.com/api-documentation/pollen-api/v2/) | Daily Forecast pollen conditions data for a specific location | `apiKey` | Unknown |
+| [Building Asset Feed](https://buildingassetfeed.com) | Daily US underground storage tank (UST), leaking tank (LUST), state spill & EPA environmental remediation filings via REST/OpenAPI and MCP | `apiKey` | No |
 | [Carbon Interface](https://docs.carboninterface.com/) | API to calculate carbon (C02) emissions estimates for common C02 emitting activities | `apiKey` | Yes |
 | [Carbonmark x402](https://www.carbonmark.com/ai-agents) | Retire verified carbon credits from an AI agent or any HTTP client: free live quotes, pay per retirement in USDC over x402, public certificate | No | No |
 | [Climatiq](https://docs.climatiq.io) | Calculate the environmental footprint created by a broad range of emission-generating activities | `apiKey` | Yes |
