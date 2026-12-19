@@ -1,5 +1,5 @@
 {
-"count": 2477,
+"count": 2478,
 "entries": [
     {
         "API": "11book",
@@ -12239,6 +12239,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://documenter.getpostman.com/view/16605343/Tzm8GG7u",
+        "Category": "Health"
+    },
+    {
+        "API": "New Clinic Feed",
+        "Description": "Daily US outpatient clinic openings, dental & behavioral health practices, state CON filings & CMS NPPES Type-2 registrations via REST/OpenAPI and MCP",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://newclinicfeed.com",
         "Category": "Health"
     },
     {
