@@ -1,5 +1,5 @@
 {
-"count": 2490,
+"count": 2491,
 "entries": [
     {
         "API": "11book",
@@ -7047,6 +7047,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://pdfgate.com/html-to-pdf-api",
+        "Category": "Documents & Productivity"
+    },
+    {
+        "API": "PDFGeny",
+        "Description": "Generate PDFs from HTML, a URL or 40 document templates such as invoices and receipts; batches of 100, signed webhooks, 100 free documents",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://pdfgeny.com",
         "Category": "Documents & Productivity"
     },
     {
