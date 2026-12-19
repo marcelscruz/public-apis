@@ -1,5 +1,5 @@
 {
-"count": 2486,
+"count": 2487,
 "entries": [
     {
         "API": "11book",
@@ -12191,6 +12191,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://fdc.nal.usda.gov/",
+        "Category": "Health"
+    },
+    {
+        "API": "HairLossCompare",
+        "Description": "Verified US and UK self-pay hair-loss treatment, refill, blood test, and FDA 510(k) laser cap prices with OpenAPI 3.1 and MCP",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://hairlosscompare.com/data",
         "Category": "Health"
     },
     {
