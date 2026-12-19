@@ -1829,6 +1829,7 @@
 | [Careerjet](https://www.careerjet.com/partners/api/) | Job search engine | `apiKey` | Unknown |
 | [Cerulean](https://ceruleanjobs.com/) | Search luxury job openings by role, brand and location | No | No |
 | [CV - Job match score API](https://apyhub.com/utility/sharpapi-resume-job-match-score) | This API use multiple criteria to evaluate how well a candidate fits a job position | `apiKey` | Yes |
+| [CyberJobs.cc](https://cyberjobs.cc) | Open US, UK and European cybersecurity jobs with employer-stated salaries, refreshed every 3 hours via keyless JSON API, CSV and MCP | No | Yes |
 | [DevITjobs UK](https://devitjobs.uk/job_feed.xml) | Jobs with GraphQL | No | Yes |
 | [Fantastic.jobs](https://fantastic.jobs/api) | Access over 14 million jobs per month directly from company career sites and leading job boards. We refresh jobs every hour with several AI enriched job and company fields. | `apiKey` | Yes |
 | [Findwork](https://findwork.dev/developers/) | Job board | `apiKey` | Unknown |
