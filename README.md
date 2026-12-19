@@ -658,6 +658,7 @@
 | [OursMeme](https://ours.meme) | Perpetual futures data, OpenAPI, and remote MCP endpoints for BTC, ETH, and 24/7 Gold on BNB Chain Testnet with 0-Fee or Low-Fee market modes | No | Yes |
 | [Paymos](https://paymos.io) | Stablecoin (USDT, USDC, USD1, DAI) and gold-backed XAUT payment gateway API across 13 networks with hosted checkout and signed webhooks | `apiKey` | No |
 | [Plaxswap](https://plaxswap.com) | Crypto swap quotes and orders across many networks, plus a payment gateway API with hosted checkout, payment links and signed webhooks | `apiKey` | No |
+| [PNL](https://pnl.social) | Trader and market data for Solana memecoins and Hyperliquid perps: named traders' PnL, leaderboards, calls and trending tokens; keyless REST and MCP | No | Yes |
 | [Poloniex](https://docs.poloniex.com) | US based digital asset exchange | `apiKey` | Unknown |
 | [Pulse Verity](https://thepulse.markets/developers) | Signed crypto index prices, each checkable against a published public key; BTC, ETH and SOL samples need no key | `apiKey` | No |
 | [PunkPrice](https://punkprice.com) | CryptoPunks floor price since 2017 replayed from the marketplace contract, daily floors per trait and a valuation per punk | No | Yes |
