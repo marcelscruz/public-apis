@@ -1,5 +1,5 @@
 {
-"count": 2470,
+"count": 2471,
 "entries": [
     {
         "API": "11book",
@@ -8791,6 +8791,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://docs.polymarket.com",
+        "Category": "Finance"
+    },
+    {
+        "API": "PolyOdds AI",
+        "Description": "Prediction market data and AI probability estimates API with public grading, MCP server, SDKs and a free tier.",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://www.polyoddsai.com",
         "Category": "Finance"
     },
     {
