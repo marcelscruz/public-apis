@@ -1,5 +1,5 @@
 {
-"count": 2488,
+"count": 2489,
 "entries": [
     {
         "API": "11book",
@@ -10279,6 +10279,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://db.ygoprodeck.com/api-guide/",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "Zadely",
+        "Description": "Read-only Streamable HTTP MCP API to search curated AI-made browser games by genre, engine, tool, and multiplayer support",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://zadely.com",
         "Category": "Games & Comics"
     },
     {
