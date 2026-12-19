@@ -1,5 +1,5 @@
 {
-"count": 2494,
+"count": 2495,
 "entries": [
     {
         "API": "11book",
@@ -17895,6 +17895,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apyhub.com/utility/sharpapi-translate-text",
+        "Category": "Text Analysis"
+    },
+    {
+        "API": "aintAI",
+        "Description": "Detect AI-generated text: send up to 25,000 characters, get an AI probability score, label and writing statistics as JSON (Pro plan)",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://aintai.io",
         "Category": "Text Analysis"
     },
     {
