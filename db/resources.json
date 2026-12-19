@@ -1,5 +1,5 @@
 {
-"count": 2495,
+"count": 2496,
 "entries": [
     {
         "API": "11book",
@@ -7231,6 +7231,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apyhub.com/utility/audio-converter-wav-mp3",
+        "Category": "Documents & Productivity"
+    },
+    {
+        "API": "xtra-ocr",
+        "Description": "Hosted API that converts PDFs, scans and photos to Markdown for LLM and RAG pipelines. 200 free pages per month, then $1 per 1,000 pages",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://xtraocr.com",
         "Category": "Documents & Productivity"
     },
     {
