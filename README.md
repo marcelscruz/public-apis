@@ -495,6 +495,7 @@
 | [Tomba email finder](https://tomba.io/api) | Email Finder for B2B sales and email marketing and email verifier | `apiKey` | Yes |
 | [ToolCompare](https://toolcompare.net/data) | Software pricing for 512 tools with the source URL and the date each price was read | No | Yes |
 | [TradeData](https://tradedata.io) | Global customs manifest and bill of lading APIs across 10 sovereign nations | `apiKey` | Yes |
+| [traxy](https://traxy.ai/linkedin-mcp) | AI GTM engine and remote MCP server for B2B lead discovery and outbound | `apiKey` | Yes | Unknown |
 | [Trello](https://developers.trello.com/) | Boards, lists and cards to help you organize and prioritize your projects | `OAuth` | Unknown |
 | [Trends API](https://trendsapi.ai) | Search, social and shopping trend data as JSON: Google Trends, TikTok, YouTube, Amazon, Reddit and more | `apiKey` | No |
 | [USPTO Trademark](https://rapidapi.com/pentium10/api/uspto-trademark) | Trademark keyword search, availability, owner, serial search, attorney info, MCP ready | `apiKey` | Yes |
