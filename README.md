@@ -2309,6 +2309,7 @@
 | [Trustgate](https://trustgate.live) | Fraud scores for IP/proxy/VPN, email, phone, domain and device checks, each with the weighted signals behind the score | `apiKey` | No |
 | [UK Police](https://data.police.uk/docs/) | UK Police data | No | Unknown |
 | [Veille](https://www.veille.io) | Validate emails, domains, IPs, phone numbers, VAT numbers and IBANs to block fake sign-ups and fraud | `apiKey` | No |
+| [VeriFeeds](https://verifeeds.com) | Normalized, urgency-scored CISA KEV vulnerabilities enriched with OSV.dev fixed versions | `apiKey` | Yes |
 | [Virus and Malware Scan API by attachmentAV](https://attachmentav.com/solution/virus-malware-scan-api/) | Scan files for viruses, worms, trojans, ransomware, and other kinds of malware by sending them to the attachmentAV API powered by Sophos | `apiKey` | No |
 | [VulDB](https://vuldb.com/) | VulDB API allows to initiate queries for one or more items along with transactional bots | `apiKey` | Unknown |
 | [Who Got Hacked](https://whogothacked.com) | Data breach records, each linked to a US regulator filing or Have I Been Pwned. Search organizations, check a domain or name, list recent incidents | No | Yes |
