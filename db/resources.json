@@ -1,5 +1,5 @@
 {
-"count": 2484,
+"count": 2485,
 "entries": [
     {
         "API": "11book",
@@ -12487,6 +12487,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apyhub.com/utility/sharpapi-resume-job-match-score",
+        "Category": "Jobs"
+    },
+    {
+        "API": "CyberJobs.cc",
+        "Description": "Open US, UK and European cybersecurity jobs with employer-stated salaries, refreshed every 3 hours via keyless JSON API, CSV and MCP",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://cyberjobs.cc",
         "Category": "Jobs"
     },
     {
