@@ -1,5 +1,5 @@
 {
-"count": 2492,
+"count": 2493,
 "entries": [
     {
         "API": "11book",
@@ -11295,6 +11295,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://builddata.ca",
+        "Category": "Government"
+    },
+    {
+        "API": "CAGELookup",
+        "Description": "SAM.gov CAGE code, UEI and name lookup with registration data and an exclusion check (EXCLUDED, REVIEW, CLEAR); free tier, no key for single lookups",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://cagelookup.com",
         "Category": "Government"
     },
     {
