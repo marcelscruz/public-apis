@@ -1,5 +1,5 @@
 {
-"count": 2473,
+"count": 2474,
 "entries": [
     {
         "API": "11book",
@@ -13503,6 +13503,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://fairappraisers.org",
+        "Category": "Open Data"
+    },
+    {
+        "API": "FarOut",
+        "Description": "Verified 2027 multi-day expedition prices, permit cutoffs, operator comparisons and evacuation rules (CC BY 4.0 REST + MCP)",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://farout.now",
         "Category": "Open Data"
     },
     {
