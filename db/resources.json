@@ -1,5 +1,5 @@
 {
-"count": 2471,
+"count": 2472,
 "entries": [
     {
         "API": "11book",
@@ -15711,6 +15711,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.bricktrack.dev",
+        "Category": "Shopping"
+    },
+    {
+        "API": "BuyMacbook.co",
+        "Description": "Live US and European MacBook street prices, Apple MSRP, refurbished stock, and holiday deals as free JSON, OpenAPI 3.1, RSS, and MCP",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://buymacbook.co",
         "Category": "Shopping"
     },
     {
