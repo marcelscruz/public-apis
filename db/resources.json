@@ -1,5 +1,5 @@
 {
-"count": 2493,
+"count": 2494,
 "entries": [
     {
         "API": "11book",
@@ -14439,6 +14439,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.simgate.app",
+        "Category": "Phone"
+    },
+    {
+        "API": "SMSRec",
+        "Description": "Buy one-time virtual numbers for SMS verification codes in 100+ countries: balance, live prices, activations and cancel with automatic refund",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://smsrec.com",
         "Category": "Phone"
     },
     {
