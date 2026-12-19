@@ -1,5 +1,5 @@
 {
-"count": 2487,
+"count": 2488,
 "entries": [
     {
         "API": "11book",
@@ -15743,6 +15743,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.veille.io",
+        "Category": "Security"
+    },
+    {
+        "API": "VeriFeeds",
+        "Description": "Normalized, urgency-scored CISA KEV vulnerabilities enriched with OSV.dev fixed versions",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://verifeeds.com",
         "Category": "Security"
     },
     {
