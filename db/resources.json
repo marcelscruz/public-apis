@@ -1,5 +1,5 @@
 {
-"count": 2481,
+"count": 2482,
 "entries": [
     {
         "API": "11book",
@@ -2599,6 +2599,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://mydentify.com",
+        "Category": "Business"
+    },
+    {
+        "API": "New Storefront Feed",
+        "Description": "Daily US pre-opening retail, restaurant, salon & local business permits from municipal registrations and state sales-tax registries via REST/OpenAPI and MCP",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://newstorefrontfeed.com",
         "Category": "Business"
     },
     {
