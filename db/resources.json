@@ -16371,7 +16371,7 @@
     },
     {
         "API": "HandleHaul",
-        "Description": "Public Instagram and TikTok data (profiles, posts, reels, comments, followers, transcripts) with one API key",
+        "Description": "Public social media profiles, posts, comments, engagement metrics and video transcripts across social networks",
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://handlehaul.com",
