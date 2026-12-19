@@ -1,5 +1,5 @@
 {
-"count": 2474,
+"count": 2475,
 "entries": [
     {
         "API": "11book",
@@ -807,6 +807,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://teapotrouter.com",
+        "Category": "AI"
+    },
+    {
+        "API": "TheRouter",
+        "Description": "OpenAI-compatible model gateway with Chat Completions, embeddings, and support for bringing upstream provider keys",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://therouter.ai/",
         "Category": "AI"
     },
     {
