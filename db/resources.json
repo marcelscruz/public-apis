@@ -1,5 +1,5 @@
 {
-"count": 2475,
+"count": 2476,
 "entries": [
     {
         "API": "11book",
@@ -12023,6 +12023,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://pollenapi.com",
+        "Category": "Health"
+    },
+    {
+        "API": "Care Facility Feed",
+        "Description": "Daily US post-acute SNF, assisted living, home health & hospice licensing, CMS enforcement, PBJ staffing & ownership filings via REST/OpenAPI and MCP",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://carefacilityfeed.com",
         "Category": "Health"
     },
     {
