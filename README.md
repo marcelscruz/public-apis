@@ -474,6 +474,7 @@
 | [mailjet](https://www.mailjet.com/) | Marketing email can be sent and mail templates made in MJML or HTML can be sent using API | `apiKey` | Unknown |
 | [markerapi](https://markerapi.com) | Trademark Search | No | Unknown |
 | [Mydentify](https://mydentify.com) | Startup-directory research and weekly product leaderboard data | No | Yes |
+| [New Storefront Feed](https://newstorefrontfeed.com) | Daily US pre-opening retail, restaurant, salon & local business permits from municipal registrations and state sales-tax registries via REST/OpenAPI and MCP | `apiKey` | No |
 | [NioLeads](https://nioleads.com/apidoc) | LinkedIn Email Finder and Email Verifier | `apiKey` | Yes |
 | [niyamprivacy](https://www.niyamprivacy.com) | Server-side consent capture, versioned privacy notices and data-rights workflows for Indian startups (early access) | `apiKey` | No |
 | [OhSpotted](https://www.ohspotted.com) | Company and hiring signals from public LinkedIn company pages and job posts, read daily, for prospecting and account monitoring | `apiKey` | No |
