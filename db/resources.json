@@ -1,5 +1,5 @@
 {
-"count": 2487,
+"count": 2486,
 "entries": [
     {
         "API": "11book",
@@ -8639,14 +8639,6 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://www.mfapi.in/",
-        "Category": "Finance"
-    },
-    {
-        "API": "InterestRateHistory",
-        "Description": "Historical U.S. interest-rate, Treasury yield curve, mortgage, FOMC, SOFR, and CPI-U inflation data (1947–present) via REST API and MCP",
-        "Auth": "",
-        "Cors": "unknown",
-        "Link": "https://www.interestratehistory.com",
         "Category": "Finance"
     },
     {
