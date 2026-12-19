@@ -1,5 +1,5 @@
 {
-"count": 2472,
+"count": 2473,
 "entries": [
     {
         "API": "11book",
@@ -5991,6 +5991,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://github.com/ayusharma/RSS-to-JSON",
+        "Category": "Development"
+    },
+    {
+        "API": "Rustyard",
+        "Description": "Search a catalog of open-source Rust apps and look up Rust alternatives to well-known programs",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://rustyard.store",
         "Category": "Development"
     },
     {
