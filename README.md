@@ -1332,6 +1332,7 @@
 | [Plaid](https://plaid.com/) | Connect with user's bank accounts and access transaction data | `apiKey` | Unknown |
 | [Polygon](https://polygon.io/) | Historical stock market data | `apiKey` | Unknown |
 | [Polymarket](https://docs.polymarket.com) | Prediction market data including markets, prices, and order book | `apiKey` | Yes |
+| [PolyOdds AI](https://www.polyoddsai.com) | Prediction market data and AI probability estimates API with public grading, MCP server, SDKs and a free tier. | `apiKey` | Yes |
 | [Portfolio Optimizer](https://portfoliooptimizer.io/) | Portfolio analysis and optimization | No | Yes |
 | [Priorcase](https://priorcase.com) | Precedent search for markets: past moments that look like a given one, with what followed each | `apiKey` | No |
 | [Quotelinks](https://www.quotelinks.com/api/) | Free SEC EDGAR financial statements, filings and company profiles by ticker or CIK, plus ECB exchange rates since 1999 | No | Yes |
