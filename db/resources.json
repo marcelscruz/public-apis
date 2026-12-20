@@ -1,5 +1,5 @@
 {
-"count": 2506,
+"count": 2507,
 "entries": [
     {
         "API": "11book",
@@ -18407,6 +18407,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://docs.apis.is/",
+        "Category": "Transportation"
+    },
+    {
+        "API": "Ignav",
+        "Description": "Live one-way, round-trip, multi-city, and cheapest-date flight prices, airport lookup, and booking links",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://ignav.com",
         "Category": "Transportation"
     },
     {
