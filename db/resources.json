@@ -1,5 +1,5 @@
 {
-"count": 2498,
+"count": 2499,
 "entries": [
     {
         "API": "11book",
@@ -16207,6 +16207,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.waltrack.dev",
+        "Category": "Shopping"
+    },
+    {
+        "API": "Wasmou",
+        "Description": "Wholesale game top-ups by player ID, gift cards and digital subscriptions for resellers, with automatic delivery, sandbox and signed webhooks",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://wasmou.net",
         "Category": "Shopping"
     },
     {
