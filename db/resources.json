@@ -1,5 +1,5 @@
 {
-"count": 2513,
+"count": 2514,
 "entries": [
     {
         "API": "11book",
@@ -16343,6 +16343,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.ayrshare.com",
+        "Category": "Social"
+    },
+    {
+        "API": "Blipbird",
+        "Description": "Search public X posts and read profiles, replies and timelines",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://blipbird.com/",
         "Category": "Social"
     },
     {
