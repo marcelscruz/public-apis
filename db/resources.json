@@ -1,5 +1,5 @@
 {
-"count": 2499,
+"count": 2500,
 "entries": [
     {
         "API": "11book",
@@ -5263,6 +5263,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://socialscrape.dev",
+        "Category": "Development"
+    },
+    {
+        "API": "Spork",
+        "Description": "Unified web & media API and remote MCP server: screenshots, HTML to PDF, URL to Markdown/JSON, background removal, image & audio tools",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://spork.run",
         "Category": "Development"
     },
     {
