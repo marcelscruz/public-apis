@@ -1,5 +1,5 @@
 {
-"count": 2507,
+"count": 2505,
 "entries": [
     {
         "API": "11book",
@@ -12290,14 +12290,6 @@
         "Category": "Health"
     },
     {
-        "API": "HairLossCompare",
-        "Description": "Verified US and UK self-pay hair-loss treatment, refill, blood test, and FDA 510(k) laser cap prices with OpenAPI 3.1 and MCP",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://hairlosscompare.com/data",
-        "Category": "Health"
-    },
-    {
         "API": "Health Vietnam",
         "Description": "Evidence-based medical article search, knowledge graph, and 16 clinical calculators across 8 languages",
         "Auth": "",
@@ -16879,14 +16871,6 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://socialtoai.com",
-        "Category": "Social"
-    },
-    {
-        "API": "Sorsa",
-        "Description": "Search public X (Twitter) posts and read timelines, profiles, replies and follower lists",
-        "Auth": "apiKey",
-        "Cors": "yes",
-        "Link": "https://api.sorsa.io/",
         "Category": "Social"
     },
     {
