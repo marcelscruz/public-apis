@@ -1,5 +1,5 @@
 {
-"count": 2503,
+"count": 2504,
 "entries": [
     {
         "API": "11book",
@@ -687,6 +687,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://universe.roboflow.com",
+        "Category": "AI"
+    },
+    {
+        "API": "Rolenod",
+        "Description": "15 pay-per-call x402 APIs and MCP tools for AI agents: web/SEO/GEO audits, dev security, finance, crypto, and leads",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://rolenod.com",
         "Category": "AI"
     },
     {
