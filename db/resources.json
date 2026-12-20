@@ -1,5 +1,5 @@
 {
-"count": 2506,
+"count": 2507,
 "entries": [
     {
         "API": "11book",
@@ -19223,6 +19223,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://finalspaceapi.com/docs/",
+        "Category": "Video"
+    },
+    {
+        "API": "Framecrawl",
+        "Description": "Find videos embedded on web pages and transcribe video and podcast URLs into timestamped Markdown or JSON with spending limits",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://framecrawl.com",
         "Category": "Video"
     },
     {
