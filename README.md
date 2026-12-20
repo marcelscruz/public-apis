@@ -378,6 +378,7 @@
 | [Etherscan](https://etherscan.io/apis) | Ethereum explorer API | `apiKey` | Yes |
 | [GetBlock](https://getblock.io/) | Blockchain RPC Node provider that supports over 50 multiple blockchains | `apiKey` | Unknown |
 | [HEY Research Lab](https://heyresearch.xyz) | Whether a Robinhood Chain token's or project's team is still shipping, and what it shipped, each ship with its public source | No | Yes |
+| [KERBIQ](https://kerbiq.eu) | Timestamp SHA-256 file hashes on Algorand and get a JSON proof anyone can verify against a public indexer | `apiKey` | Yes |
 | [Layer4](https://www.layer4.app/api-docs) | Layer4 is a blockchain integration platform that supports no-code and API use | `apiKey` | Yes |
 | [MoltNode](https://moltnode.ag) | Free JSON-RPC gateway for 31 blockchains, including Ethereum, Base, Arbitrum, Solana and Sui, with one URL per chain and no sign-up | No | Yes |
 | [Nownodes](https://nownodes.io/) | Blockchain-as-a-service solution that provides high-quality connection via API | `apiKey` | Unknown |
