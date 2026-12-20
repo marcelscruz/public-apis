@@ -1,5 +1,5 @@
 {
-"count": 2504,
+"count": 2505,
 "entries": [
     {
         "API": "11book",
@@ -4799,6 +4799,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apyhub.com/catalog",
+        "Category": "Development"
+    },
+    {
+        "API": "ASOAPI",
+        "Description": "App Store top grossing & breakout charts, 1-star review mining, keyword intelligence, and remote MCP server across 8+ markets",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://asoapi.dev/",
         "Category": "Development"
     },
     {
