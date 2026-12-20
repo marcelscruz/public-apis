@@ -1,5 +1,5 @@
 {
-"count": 2500,
+"count": 2501,
 "entries": [
     {
         "API": "11book",
@@ -8407,6 +8407,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://sandbox.developerhub.citi.com/api-catalog-list",
+        "Category": "Finance"
+    },
+    {
+        "API": "Consumer Health by Trifecta Signals",
+        "Description": "US household debt, delinquency, jobs and consumer sentiment statistics from source agencies as free JSON, updated as new data is published",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://github.com/trifectasignals/public-api",
         "Category": "Finance"
     },
     {
