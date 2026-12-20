@@ -1,5 +1,5 @@
 {
-"count": 2507,
+"count": 2508,
 "entries": [
     {
         "API": "11book",
@@ -19031,6 +19031,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://censusev.com/api/v1",
+        "Category": "Vehicle"
+    },
+    {
+        "API": "Evita Amenzi",
+        "Description": "Romanian vehicle data by license plate: VIN, make, model and engine, plus RCA insurance, ITP inspection and road vignette expiry dates",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://github.com/gondas33/evita-amenzi-api",
         "Category": "Vehicle"
     },
     {
