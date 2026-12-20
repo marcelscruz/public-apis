@@ -1462,6 +1462,7 @@
 | [FunTranslations](https://api.funtranslations.com/) | Translate Text into funny languages | No | Yes |
 | [Game Brain](https://gamebrain.co/api) | Search and discover video games with AI | `apiKey` | Yes |
 | [GamerPower](https://www.gamerpower.com/api-read) | Game Giveaways Tracker | No | Yes |
+| [GamesChart Drop-Rate Index](https://gameschart.com/open-data/v1/) | Publisher-disclosed video game loot box odds, hard pity mechanics, and UK GBP expected costs (CC BY 4.0) | No | Yes |
 | [Geek-Jokes](https://github.com/sameerkumar18/geek-joke-api) | Fetch a random geeky/programming related joke for use in all sorts of applications | No | Yes |
 | [Genshin Impact](https://genshin.dev) | Genshin Impact game data | No | Yes |
 | [Giant Bomb](https://www.giantbomb.com/api/documentation) | Video Games | `apiKey` | Unknown |
