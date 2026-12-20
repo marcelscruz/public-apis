@@ -1,5 +1,5 @@
 {
-"count": 2497,
+"count": 2498,
 "entries": [
     {
         "API": "11book",
@@ -12399,6 +12399,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://peptidelibrary.app/developers",
+        "Category": "Health"
+    },
+    {
+        "API": "PharmaDB",
+        "Description": "Brazilian medicines by name or barcode (EAN): leaflets, maximum prices, prescription rules and drug interactions, in Portuguese",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://pharmadb.com.br",
         "Category": "Health"
     },
     {
