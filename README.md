@@ -2551,6 +2551,7 @@
 | [NHL Records and Stats](https://gitlab.com/dword4/nhlapi) | NHL historical data and statistics | No | Unknown |
 | [NovigAPI](https://novigapi.com) | Unofficial read-only Novig exchange prices with intraday line history and no-vig fair prices | `apiKey` | No |
 | [Odds-API.io](https://odds-api.io) | Pre-match and live betting odds from 500+ bookmakers across 37 sports over REST and WebSocket | `apiKey` | Yes |
+| [OddsGrid](https://oddsgrid.dev) | Football odds, pre-match and live, with closing prices, odds history and match statistics as JSON; free test key | `apiKey` | Yes |
 | [Oddsmagnet](https://oddsmagnet.com/oddsdata) | Odds history from multiple UK bookmakers | No | Yes |
 | [OddsRelay](https://oddsrelay.io) | Bookmaker odds for the UK & Ireland and more regions, with UK exchange lay prices | `apiKey` | No |
 | [OpenLigaDB](https://www.openligadb.de) | Crowd sourced sports league results | No | Yes |
