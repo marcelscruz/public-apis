@@ -1,5 +1,5 @@
 {
-"count": 2509,
+"count": 2510,
 "entries": [
     {
         "API": "11book",
@@ -17423,6 +17423,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://livetennisapi.com",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "Live2Sport",
+        "Description": "Daily sports fixtures, live scores, TV schedules, odds consensus and forecasts across 27+ sports",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://live2sport.com/sports-api.php",
         "Category": "Sports & Fitness"
     },
     {
