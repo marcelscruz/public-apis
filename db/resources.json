@@ -16978,14 +16978,6 @@
         "Category": "Social"
     },
     {
-        "API": "Live2Sport",
-        "Description": "Daily sports fixtures, live scores, market odds consensus, and algorithmic match forecasts across 27+ sports",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://live2sport.com/sports-api.php",
-        "Category": "Sports & Fitness"
-    },
-    {
         "API": "5DollarFootballAPI",
         "Description": "Football fixtures, live scores, standings and tick-by-tick bet365 odds (+18 more bookmakers) with corner and card lines",
         "Auth": "apiKey",
