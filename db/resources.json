@@ -1,5 +1,5 @@
 {
-"count": 2502,
+"count": 2503,
 "entries": [
     {
         "API": "11book",
@@ -1927,6 +1927,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://heyresearch.xyz",
+        "Category": "Blockchain"
+    },
+    {
+        "API": "KERBIQ",
+        "Description": "Timestamp SHA-256 file hashes on Algorand and get a JSON proof anyone can verify against a public indexer",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://kerbiq.eu",
         "Category": "Blockchain"
     },
     {
