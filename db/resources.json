@@ -1,5 +1,5 @@
 {
-"count": 2505,
+"count": 2506,
 "entries": [
     {
         "API": "11book",
@@ -12559,6 +12559,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://documenter.getpostman.com/view/18545278/UVJbJdKh",
+        "Category": "Jobs"
+    },
+    {
+        "API": "Arbeitnow EU Jobs Scraper",
+        "Description": "Europe and remote tech jobs from Arbeitnow as JSON, up to 20 per request. Free BASIC 10 calls/mo; PRO $4.99/mo.",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/benthepythondev0/api/arbeitnow-eu-jobs-scraper",
         "Category": "Jobs"
     },
     {
