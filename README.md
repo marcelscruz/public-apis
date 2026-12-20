@@ -1356,6 +1356,7 @@
 | [Salary API](https://jobicy.com) | The REST API returns structured JSON responses containing salary ranges, hourly rates, compensation benchmarks, required skills, market demand, and regional emp | `apiKey` | Yes |
 | [SEC EDGAR Data](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) | API to access annual reports of public US companies | No | Yes |
 | [Seiche](https://seiche.info) | Free public funding, FX and capital-market evidence with source clocks | No | Yes |
+| [Sharpe Lookup by Trifecta Signals](https://github.com/trifectasignals/public-api) | Precomputed 1-year and 3-year Sharpe ratios with return and volatility for US stocks and ETFs as free JSON, updated daily | No | Yes |
 | [SiftingIO](https://sifting.io/) | Market data for stocks, forex, crypto, commodities and DEX | `apiKey` | Yes |
 | [Silicon Floor](https://siliconfloor.com) | Ownership, insider trades and filed fundamentals of listed AI and semiconductor companies, sourced from SEC and FINRA filings | No | No |
 | [SLDX](https://api.sldx.com.br) | Brazilian B3 stock quotes, dividends, fundamentals, FIIs, investment funds and exchange rates | `apiKey` | Yes |
