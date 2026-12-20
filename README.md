@@ -2462,6 +2462,7 @@
 | [SocialClaw](https://getsocialclaw.com/) | Unified API to schedule and publish posts across X, LinkedIn, Instagram, Facebook Pages, TikTok, YouTube, Reddit, Pinterest, Discord, Telegram, and WordPress | `apiKey` | Yes |
 | [SocialData API](https://socialdata.tools) | Read Twitter data | `apiKey` | No |
 | [SocialFaktory](https://www.socialfaktory.com) | Write posts in a brand's voice, make short videos, then schedule and publish them on 8 social channels and read the results | `apiKey` | Yes |
+| [SocialRows](https://socialrows.com) | Live public profiles, posts, comments and transcripts from Instagram, TikTok, YouTube, X, Facebook, Reddit, LinkedIn, Threads and Bluesky as JSON | `apiKey` | No |
 | [SocialTap](https://socialtap.dev) | Public profiles, posts, comments, transcripts and ad libraries from TikTok, Instagram, YouTube, X, Reddit, LinkedIn and more, in one schema, plus an MCP server | `apiKey` | No |
 | [SocialToAI](https://socialtoai.com) | Read public posts, comments, profiles and trending lists from 18 social platforms, Chinese and global, over REST or MCP | `apiKey` | Unknown |
 | [TamTam](https://dev.tamtam.chat/) | Bot API to interact with TamTam | `apiKey` | Unknown |
