@@ -186,6 +186,7 @@
 | [RepoForAI](https://repoforai.com/developers) | Free public REST API, Streamable HTTP MCP (/mcp), and dynamic SVG badges for live open-source AI GitHub trends, health scores, and SPDX license checks | No | Yes |
 | [Requesty](https://www.requesty.ai) | OpenAI-compatible gateway that routes requests to 600+ models from 30+ providers, with fallbacks, caching and spend tracking | `apiKey` | Yes |
 | [Roboflow Universe](https://universe.roboflow.com) | Pre-trained computer vision models | `apiKey` | Yes |
+| [Rolenod](https://rolenod.com) | 15 pay-per-call x402 APIs and MCP tools for AI agents: web/SEO/GEO audits, dev security, finance, crypto, and leads | No | Yes |
 | [RouterBase API](https://routerbase.com) | One OpenAI-compatible API for accessing 200+ AI models from OpenAI, Anthropic, Google, Meta, xAI, DeepSeek, and more | `apiKey` | Unknown |
 | [Rubk](https://rubk.ai) | OpenAI-, Anthropic-, and Gemini-compatible LLM API gateway with permanent $0 free models (GPT-6.2, Claude 5.5, Gemini 4) and public per-model pricing | `apiKey` | Yes |
 | [Runro AI](https://ai.runro.io/) | One API key for 209 AI models — Claude, GPT, Gemini, DeepSeek, Suno, Veo — via OpenAI-compatible API; pay as you go, 200 credits = $1, no monthly fee, credits never expire, 5 free credits on signup | `apiKey` | Unknown |
