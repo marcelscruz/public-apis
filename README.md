@@ -2800,6 +2800,7 @@
 | [Extract Audio from Video API](https://apyhub.com/utility/job-extract-video-audio) | This API helps you extract audio from any video at scale | `apiKey` | Yes |
 | [FilmeeAi](https://filmee.app/developers) | Auto-edit talking-head videos (subtitles, BGM, beautify, explainer animation) or make narrated anime from a story idea. Free monthly credits | `apiKey` | No |
 | [Final Space](https://finalspaceapi.com/docs/) | Final Space API | No | Yes |
+| [Framecrawl](https://framecrawl.com) | Find videos embedded on web pages and transcribe video and podcast URLs into timestamped Markdown or JSON with spending limits | `apiKey` | No |
 | [Game of Thrones Quotes](https://gameofthronesquotes.xyz/) | Some Game of Thrones quotes | No | Unknown |
 | [Gcore Streaming](https://docs.gcore.com/streaming) | Scale to 100+ million viewers and beyond. Stream everything from online games to online events reliably in minutes instead of months. | `apiKey` | Yes |
 | [Generate Thumbnail from video API](https://apyhub.com/utility/thumbnail-from-video) | This API generates image thumbnails from any input video file, in the desired size (pixels). The API supports multiple video formats including MP4, WEBM, FLV, AVI, MKV, MOV and 3GP | `apiKey` | Yes |
