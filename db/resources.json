@@ -1,5 +1,5 @@
 {
-"count": 2501,
+"count": 2502,
 "entries": [
     {
         "API": "11book",
@@ -9119,6 +9119,14 @@
         "Auth": "OAuth",
         "Cors": "yes",
         "Link": "https://developer.tradier.com",
+        "Category": "Finance"
+    },
+    {
+        "API": "Trifecta Oscillator",
+        "Description": "Daily close-based market-breadth oscillator reading as free JSON, history back to 1999",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://github.com/trifectasignals/oscillator-feed",
         "Category": "Finance"
     },
     {
