@@ -2520,6 +2520,7 @@
 | [Leo](https://ndhorizon.com/data-feed/) | Free NFL, NBA and MLB model win probabilities, projected margins and team ratings as CSV and JSON, frozen at the start and graded in public. CC BY 4.0 | No | Yes |
 | [LiftRadar](https://liftradar.eu) | Ski resorts across Europe: open lifts and slopes, snow depth and avalanche level, as free JSON with no key | No | Yes |
 | [Live Tennis API](https://livetennisapi.com) | Live tennis scores, historical results, market odds and AI win-probability for ATP, WTA, Challenger and ITF | `apiKey` | Yes |
+| [Live2Sport](https://live2sport.com/sports-api.php) | Daily sports fixtures, live scores, TV schedules, odds consensus and forecasts across 27+ sports | No | Yes |
 | [Lumify](https://lumify.ai) | Real-time sports intelligence: scores, odds, betting splits & AI bet analysis across 8 sports | `apiKey` | No |
 | [MLB Records and Stats](https://appac.github.io/mlb-data-api-docs/) | Current and historical MLB statistics | No | Unknown |
 | [MoveKit](https://movekit.com) | 588 looping 3D exercise animation videos, posters, and JSON metadata for fitness apps (12-exercise keyless sample) | `apiKey` | No |
