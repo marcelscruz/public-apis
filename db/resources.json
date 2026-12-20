@@ -1,5 +1,5 @@
 {
-"count": 2515,
+"count": 2516,
 "entries": [
     {
         "API": "11book",
@@ -5311,6 +5311,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://spork.run",
+        "Category": "Development"
+    },
+    {
+        "API": "Thirdwatch",
+        "Description": "REST API for 66 ready-made scrapers: jobs, e-commerce, reviews, property and social data. Free cost estimate before each run, 100 free credits",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://thirdwatch.dev",
         "Category": "Development"
     },
     {
