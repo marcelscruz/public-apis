@@ -1,5 +1,5 @@
 {
-"count": 2510,
+"count": 2511,
 "entries": [
     {
         "API": "11book",
@@ -18463,6 +18463,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://konkan-railway-api.vercel.app/",
+        "Category": "Transportation"
+    },
+    {
+        "API": "Ktemia",
+        "Description": "Flight, hotel and car rental prices from 100+ airlines and booking sites in one API, with each seller's booking link. Free tier",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.ktemia.com/",
         "Category": "Transportation"
     },
     {
