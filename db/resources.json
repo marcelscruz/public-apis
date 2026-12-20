@@ -1,5 +1,5 @@
 {
-"count": 2511,
+"count": 2512,
 "entries": [
     {
         "API": "11book",
@@ -16871,6 +16871,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.socialfaktory.com",
+        "Category": "Social"
+    },
+    {
+        "API": "SocialRows",
+        "Description": "Live public profiles, posts, comments and transcripts from Instagram, TikTok, YouTube, X, Facebook, Reddit, LinkedIn, Threads and Bluesky as JSON",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://socialrows.com",
         "Category": "Social"
     },
     {
