@@ -1,5 +1,5 @@
 {
-"count": 2514,
+"count": 2515,
 "entries": [
     {
         "API": "11book",
@@ -6519,6 +6519,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://webextract.dev",
+        "Category": "Development"
+    },
+    {
+        "API": "WebReader",
+        "Description": "Turn any web page into clean Markdown for LLM and RAG pipelines. Free 1,000-call trial, paid from $9/mo",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://inducive.ai/webreader",
         "Category": "Development"
     },
     {
