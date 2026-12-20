@@ -2373,6 +2373,7 @@
 | [Tokopedia](https://developer.tokopedia.com/openapi/guide/#/) | Tokopedia's Official API for integration of various services from Tokopedia | `OAuth` | Unknown |
 | [URL to Price](https://urltoprice.com) | Price, old price, currency, stock status and product details from any online store by a product page URL | `apiKey` | No |
 | [Waltrack](https://www.waltrack.dev) | Walmart product search and price history by item ID, with seller, stock, coupons and price-drop alerts | `apiKey` | No |
+| [Wasmou](https://wasmou.net) | Wholesale game top-ups by player ID, gift cards and digital subscriptions for resellers, with automatic delivery, sandbox and signed webhooks | `apiKey` | Yes |
 | [Watchlog](https://www.watchlog.dev) | Luxury watch search with the lowest asking price per reference, price history and price-drop alerts | `apiKey` | No |
 | [WooCommerce](https://woocommerce.github.io/woocommerce-rest-api-docs/) | WooCommerce REST APIS to create, read, update, and delete data on wordpress website in JSON format | `apiKey` | Yes |
 | [ZalTrack](https://www.zaltrack.dev) | Zalando product search and price history by article reference, with stock, coupons and price-drop alerts | `apiKey` | No |
