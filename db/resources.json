@@ -1,5 +1,5 @@
 {
-"count": 2508,
+"count": 2509,
 "entries": [
     {
         "API": "11book",
@@ -13991,6 +13991,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://sofiaplan.bg/api/",
+        "Category": "Open Data"
+    },
+    {
+        "API": "SuZhe AI Pricing & Status",
+        "Description": "2026-2027 15-model AI pricing math, 15-min provider uptime JSON feeds and 23 error codes, as a keyless JSON API and remote MCP server",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://github.com/suzhe-ai/ai-pricing-mcp",
         "Category": "Open Data"
     },
     {
