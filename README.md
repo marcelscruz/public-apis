@@ -855,6 +855,7 @@
 | [ScreenshotAPI](https://screenshotapi.to) | Website screenshots, PDFs, HTML rendering, caching, and webhooks | `apiKey` | Yes |
 | [SocialScrape](https://socialscrape.dev) | Scrape profiles, posts, comments and transcripts from 29 platforms through one API. 100 free credits, no card | `apiKey` | Unknown |
 | [Spork](https://spork.run) | Unified web & media API and remote MCP server: screenshots, HTML to PDF, URL to Markdown/JSON, background removal, image & audio tools | `apiKey` | No |
+| [Thirdwatch](https://thirdwatch.dev) | REST API for 66 ready-made scrapers: jobs, e-commerce, reviews, property and social data. Free cost estimate before each run, 100 free credits | `apiKey` | No |
 | [Thordata](https://www.thordata.com/) | Scrap any webpage or search engine with built-in residential proxies across 190+ countries. Web Scraping API, Search API, and Web Unlocker — pay as you go | `apiKey` | No |
 | [Uppinger](https://uppinger.com) | Uptime, SSL, keyword and port monitoring: create monitors, run checks and read incidents over REST; included in the $5 one-year pass | `apiKey` | No |
 | [X-APIKEY](https://x-apikey.com) | Unified OpenAI-compatible AI gateway (19 live LLMs, XVoice TTS/STT, ComfyUI /v1/xcomfy) on pay-as-you-go billing | `apiKey` | Unknown |
