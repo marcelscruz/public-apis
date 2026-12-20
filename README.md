@@ -1799,7 +1799,6 @@
 | [COVID-19 Tracker Sri Lanka](https://www.hpb.health.gov.lk/en/api-documentation) | Provides situation of the COVID-19 patients reported in Sri Lanka | No | Unknown |
 | [Dataflow Kit COVID-19](https://covid-19.dataflowkit.com) | COVID-19 live statistics into sites per hour | No | Unknown |
 | [FoodData Central](https://fdc.nal.usda.gov/) | National Nutrient Database for Standard Reference | `apiKey` | Unknown |
-| [HairLossCompare](https://hairlosscompare.com/data) | Verified US and UK self-pay hair-loss treatment, refill, blood test, and FDA 510(k) laser cap prices with OpenAPI 3.1 and MCP | No | Yes |
 | [Health Vietnam](https://healthvietnam.com/en/ai-agent) | Evidence-based medical article search, knowledge graph, and 16 clinical calculators across 8 languages | No | Yes |
 | [Healthcare.gov](https://www.healthcare.gov/developers/) | Educational content about the US Health Insurance Marketplace | No | Unknown |
 | [Humanitarian Data Exchange](https://data.humdata.org/) | Humanitarian Data Exchange (HDX) is open platform for sharing data across crises and organisations | No | Unknown |
@@ -2463,7 +2462,6 @@
 | [SocialFaktory](https://www.socialfaktory.com) | Write posts in a brand's voice, make short videos, then schedule and publish them on 8 social channels and read the results | `apiKey` | Yes |
 | [SocialTap](https://socialtap.dev) | Public profiles, posts, comments, transcripts and ad libraries from TikTok, Instagram, YouTube, X, Reddit, LinkedIn and more, in one schema, plus an MCP server | `apiKey` | No |
 | [SocialToAI](https://socialtoai.com) | Read public posts, comments, profiles and trending lists from 18 social platforms, Chinese and global, over REST or MCP | `apiKey` | Unknown |
-| [Sorsa](https://api.sorsa.io/) | Search public X (Twitter) posts and read timelines, profiles, replies and follower lists | `apiKey` | Yes |
 | [TamTam](https://dev.tamtam.chat/) | Bot API to interact with TamTam | `apiKey` | Unknown |
 | [Telegram Bot](https://core.telegram.org/bots/api) | Simplified HTTP version of the MTProto API for bots | `apiKey` | Unknown |
 | [Telegram MTProto](https://core.telegram.org/api#getting-started) | Read and write Telegram data | `OAuth` | Unknown |
