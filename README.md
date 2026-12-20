@@ -307,6 +307,7 @@
 |---|---|---|---|
 | [Art Institute of Chicago](https://api.artic.edu/docs/) | Art | No | Yes |
 | [Art Search](https://artsearch.io) | Search and discover art with semantic AI search | `apiKey` | Yes |
+| [Artic Artworks Scraper](https://rapidapi.com/benthepythondev0/api/artic-artworks-scraper) | Art Institute of Chicago artworks as JSON, CSV or Excel, up to 20 per request. Free BASIC 10 calls/mo; PRO $4.99/mo. | `apiKey` | Yes |
 | [ColorID](https://colorid.org/) | Look up paint colors by name or code and match a HEX color to the closest paint in 39 brands and RAL Classic, ranked by CIEDE2000. REST and remote MCP, no key | No | Yes |
 | [ColorMagic](https://colormagic.app/api) | Color Palette Generator | No | Yes |
 | [ColourLovers](https://www.colourlovers.com/api) | Get various patterns, palettes and images | No | Unknown |
