@@ -1,5 +1,5 @@
 {
-"count": 2505,
+"count": 2506,
 "entries": [
     {
         "API": "11book",
@@ -1463,6 +1463,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://artsearch.io",
+        "Category": "Art & Design"
+    },
+    {
+        "API": "Artic Artworks Scraper",
+        "Description": "Art Institute of Chicago artworks as JSON, CSV or Excel, up to 20 per request. Free BASIC 10 calls/mo; PRO $4.99/mo.",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/benthepythondev0/api/artic-artworks-scraper",
         "Category": "Art & Design"
     },
     {
