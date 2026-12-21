@@ -157,6 +157,7 @@
 | [Irisnet](https://irisnet.de/api/) | Realtime content moderation API that blocks or blurs unwanted images in real-time | `apiKey` | Yes |
 | [isGenAI](https://isgenai.com) | Check images, text and URLs for recorded evidence of AI use, such as C2PA Content Credentials, IPTC AI labels and saved prompts | No | No |
 | [ISMS Copilot](https://www.ismscopilot.com/products/api) | OpenAI-compatible text-only compliance completions: curated framework knowledge (100+ modules) injected before generation and disclosed on success | `apiKey` | No |
+| [Jarbird](https://jarbird.com) | OpenRouter-compatible Chat Completions API: Claude and GPT models via third-party relays or OpenRouter, capped at OpenRouter list price; USDC/USDT prepaid | `apiKey` | No |
 | [Keen IO](https://keen.io/) | Data Analytics | `apiKey` | Unknown |
 | [Keenable](https://keenable.ai) | Web search and page fetch API for AI agents, backed by an independent web index | `apiKey` | Unknown |
 | [Kling AI](https://kling.ai) | Text-to-video, image-to-video, motion control, and 4K image generation over REST and remote OAuth 2.1 MCP | `OAuth` | No |
