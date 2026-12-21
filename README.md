@@ -2509,6 +2509,7 @@
 ### Sports & Fitness
 | API | Description | Auth | CORS |
 |---|---|---|---|
+| [1club](https://1club.me) | Search sports clubs, gyms and studios, read their prices and find free court times to book | No | No |
 | [5DollarFootballAPI](https://5dollarfootballapi.com) | Football fixtures, live scores, standings and tick-by-tick bet365 odds (+18 more bookmakers) with corner and card lines | `apiKey` | Yes |
 | [AcesAPI](https://acesapi.com) | ATP and WTA tennis since 2007: match results, draws, rankings, head to head, surface Elo and odds | `apiKey` | Yes |
 | [American Football Highlights API](https://highlightly.net/documentation/american-football/) | Real time American Football (NFL/NCAA) highlights | `apiKey` | Unknown |
