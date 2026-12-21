@@ -1,5 +1,5 @@
 {
-"count": 2524,
+"count": 2525,
 "entries": [
     {
         "API": "11book",
@@ -17208,6 +17208,14 @@
         "Cors": "no",
         "Link": "https://zumpo.io",
         "Category": "Social"
+    },
+    {
+        "API": "1club",
+        "Description": "Search sports clubs, gyms and studios, read their prices and find free court times to book",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://1club.me",
+        "Category": "Sports & Fitness"
     },
     {
         "API": "5DollarFootballAPI",
