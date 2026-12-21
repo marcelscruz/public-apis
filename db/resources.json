@@ -1,5 +1,5 @@
 {
-"count": 2529,
+"count": 2530,
 "entries": [
     {
         "API": "11book",
@@ -7599,6 +7599,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://docs.indiepitcher.com/api-reference",
+        "Category": "Email"
+    },
+    {
+        "API": "KaijuVerifier",
+        "Description": "Verify email deliverability, resolve catch-all domains, block disposable domains and audit SPF/DMARC/MTA-STS",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://kaijuverifier.com/api-docs",
         "Category": "Email"
     },
     {
