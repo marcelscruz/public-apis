@@ -2442,6 +2442,7 @@
 | [Line](https://developers.line.biz/) | Line Login, Share on Line, Social Plugins and more | `OAuth` | Unknown |
 | [LinkedIn](https://docs.microsoft.com/en-us/linkedin/) | The foundation of all digital integrations with LinkedIn | `OAuth` | Unknown |
 | [LurkAPI](https://lurkapi.com) | LurkAPI turns public pages on 16 social platforms into clean JSON. One GET request, about a second on average, most calls 1 credit. 100 free credits, no card | `apiKey` | Yes |
+| [Maestro Ad Library](https://library.maestrogtm.com/) | Search LinkedIn and Meta B2B ads by phrase or advertiser and retrieve matching landing pages | No | Yes |
 | [Meetup](https://www.meetup.com/api/guide) | Data about Meetups from Meetup.com | `apiKey` | Unknown |
 | [Microsoft Graph](https://docs.microsoft.com/en-us/graph/api/overview) | Access the data and intelligence in Microsoft 365, Windows 10, and Enterprise Mobility | `OAuth` | Unknown |
 | [Mirrorfly Chat API](https://mirrorfly.com) | MirrorFly's chat API & SDK add real-time messaging to any app in minutes, with full source code access, custom security, and hosting on your own servers | `apiKey` | Unknown |
