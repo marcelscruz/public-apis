@@ -1,5 +1,5 @@
 {
-"count": 2531,
+"count": 2532,
 "entries": [
     {
         "API": "11book",
@@ -3815,6 +3815,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://www.melega.space/",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "Memecoin API",
+        "Description": "Real-time Solana (pump.fun, Meteora, Raydium) and 75+ chain memecoin launches, bonding curves, holders, safety scores, and wallet PnL",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://memecoinapi.com",
         "Category": "Cryptocurrency"
     },
     {
