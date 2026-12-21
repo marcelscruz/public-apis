@@ -1,5 +1,5 @@
 {
-"count": 2533,
+"count": 2534,
 "entries": [
     {
         "API": "11book",
@@ -13119,6 +13119,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://app.swaggerhub.com/apis/Bandsintown/PublicAPI/3.0.0",
+        "Category": "Music"
+    },
+    {
+        "API": "bmiapi",
+        "Description": "Who wrote a song, who controls its publishing and the publisher contact on file, from BMI Songview. Not run by BMI",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://bmiapi.com",
         "Category": "Music"
     },
     {
