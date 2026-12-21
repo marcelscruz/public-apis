@@ -1,5 +1,5 @@
 {
-"count": 2517,
+"count": 2518,
 "entries": [
     {
         "API": "11book",
@@ -15959,6 +15959,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apiwren.com/amazon-product-api",
+        "Category": "Shopping"
+    },
+    {
+        "API": "Arkhas Feen",
+        "Description": "Egyptian electronics and appliance prices across 100+ stores, cheapest store first, dated",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://arkhasfeen.com/api/v1/openapi.json",
         "Category": "Shopping"
     },
     {
