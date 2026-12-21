@@ -363,6 +363,7 @@
 | [MojoAuth](https://mojoauth.com) | Secure and modern passwordless authentication platform | `apiKey` | Yes |
 | [ReqKey](https://www.reqkey.com) | ReqKey validates API keys, meters credits, enforces rate limits, and logs every request — from a single SDK call inside your own middleware | `apiKey` | No |
 | [SignOps](https://signops.dev/docs/) | Push notifications, login approval, passkeys, authenticator codes and email OTP on one API key | `apiKey` | Yes |
+| [Studid](https://studid.io) | Verify that a user is a student, staff member or researcher through their own university login (SAML, eduGAIN). Free, no account needed | No | No |
 | [Stytch](https://stytch.com/) | User infrastructure for modern applications | `apiKey` | No |
 | [Warrant](https://docs.warrant.dev/) | APIs for authorization and access control | `apiKey` | Yes |
 
