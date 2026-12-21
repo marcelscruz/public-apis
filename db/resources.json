@@ -1,5 +1,5 @@
 {
-"count": 2526,
+"count": 2527,
 "entries": [
     {
         "API": "11book",
@@ -455,6 +455,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.ismscopilot.com/products/api",
+        "Category": "AI"
+    },
+    {
+        "API": "Jarbird",
+        "Description": "OpenRouter-compatible Chat Completions API: Claude and GPT models via third-party relays or OpenRouter, capped at OpenRouter list price; USDC/USDT prepaid",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://jarbird.com",
         "Category": "AI"
     },
     {
