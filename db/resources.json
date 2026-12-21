@@ -1,5 +1,5 @@
 {
-"count": 2524,
+"count": 2525,
 "entries": [
     {
         "API": "11book",
@@ -12623,6 +12623,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://jobsuche.api.bund.dev/",
+        "Category": "Jobs"
+    },
+    {
+        "API": "beBee Jobs & Salaries",
+        "Description": "Free read-only API, OpenAPI 3.1, CC BY 4.0 datasets & remote MCP server for salaries, city purchasing power, skill premiums, jobs and pros in 99 countries",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://bebee.com/ai-apps",
         "Category": "Jobs"
     },
     {
