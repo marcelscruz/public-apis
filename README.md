@@ -681,6 +681,7 @@
 | [x402-list](https://x402-list.com) | Directory of paid x402 APIs with per-endpoint USD pricing and live uptime, vetted before an agent pays, backed by on-chain settlement volume | No | Yes |
 | [xAxios](https://xaxios.com/solutions/api) | Solana and Robinhood Chain token rug risk scores over REST, plus a free public WebSocket with live prices, trades and new launches | `apiKey` | Yes |
 | [XRPL.to](https://xrpl.to/docs) | XRP Ledger token prices, holders, trades and NFT data | No | Yes |
+| [ZecBlock](https://zecblock.com) | Zcash blocks, transactions, transparent addresses, mempool and network data, mainnet and testnet | No | Yes |
 | [ZMOK](https://docs.zmok.io) | Ethereum JSON RPC API and Web3 provider | No | Unknown |
 
 **[⬆ Back to Index](#index)**
