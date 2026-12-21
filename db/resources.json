@@ -1,5 +1,5 @@
 {
-"count": 2530,
+"count": 2531,
 "entries": [
     {
         "API": "11book",
@@ -2991,6 +2991,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://holidayapi.com/",
+        "Category": "Calendar"
+    },
+    {
+        "API": "k7labs Date Maths",
+        "Description": "ISO week numbers, business-day counts that skip public holidays, and holiday lists, as JSON. Also a remote MCP server",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://k7labs.dev/dates/",
         "Category": "Calendar"
     },
     {
