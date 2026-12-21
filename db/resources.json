@@ -1,5 +1,5 @@
 {
-"count": 2532,
+"count": 2533,
 "entries": [
     {
         "API": "11book",
@@ -9463,6 +9463,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://lcbo.dev/",
+        "Category": "Food & Drink"
+    },
+    {
+        "API": "NedosTavka",
+        "Description": "Barcode-matched supermarket prices across 94 countries, weekly price history, 1,331-category tree, and nutrition facts ($1 free credit)",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://nedostavka.net/en/dev/api/overview",
         "Category": "Food & Drink"
     },
     {
