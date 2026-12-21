@@ -1,5 +1,5 @@
 {
-"count": 2525,
+"count": 2526,
 "entries": [
     {
         "API": "11book",
@@ -919,6 +919,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://upres.ai",
+        "Category": "AI"
+    },
+    {
+        "API": "Veselo",
+        "Description": "OpenAI- and Anthropic-compatible API for 205 text, image, video, voice, STT, music and embedding models, with public /v1/models catalog and MCP",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://veselo.ai",
         "Category": "AI"
     },
     {
