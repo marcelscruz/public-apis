@@ -1,5 +1,5 @@
 {
-"count": 2522,
+"count": 2523,
 "entries": [
     {
         "API": "11book",
@@ -3399,6 +3399,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://bravenewcoin.com/developers",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "BTCMox",
+        "Description": "Estimate Bitcoin fees, order book slippage and perpetual funding payments from supplied inputs",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://www.btcmox.com/",
         "Category": "Cryptocurrency"
     },
     {
