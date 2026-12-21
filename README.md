@@ -1037,6 +1037,7 @@
 | [Words](https://www.wordsapi.com/docs/) | Definitions and synonyms for more than 150,000 words | `apiKey` | Unknown |
 | [WordsAPI](https://www.wordsapi.com/docs/) | An API for the English Language. Find definitions, related words, and more | `apiKey` | Unknown |
 | [WordSoHard](https://wordsohard.com) | Word-game dictionary: definitions with Scrabble validity and tile score, bulk word checks, and letter unscrambling | No | Yes |
+| [Yapkin](https://yapkin.app) | Save words and phrases to a learner's language flashcards, look up meanings in context and get cards due for review | `apiKey` | Yes |
 
 **[⬆ Back to Index](#index)**
 
