@@ -1,5 +1,5 @@
 {
-"count": 2525,
+"count": 2526,
 "entries": [
     {
         "API": "11book",
@@ -16695,6 +16695,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://lurkapi.com",
+        "Category": "Social"
+    },
+    {
+        "API": "Maestro Ad Library",
+        "Description": "Search LinkedIn and Meta B2B ads by phrase or advertiser and retrieve matching landing pages",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://library.maestrogtm.com/",
         "Category": "Social"
     },
     {
