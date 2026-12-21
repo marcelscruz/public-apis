@@ -1,5 +1,5 @@
 {
-"count": 2528,
+"count": 2529,
 "entries": [
     {
         "API": "11book",
@@ -8615,6 +8615,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://eunormia.com",
+        "Category": "Finance"
+    },
+    {
+        "API": "Extractivio",
+        "Description": "Convert text-based PDF bank and credit card statements into structured transactions with a per-row running-balance check",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.extractivio.com",
         "Category": "Finance"
     },
     {
