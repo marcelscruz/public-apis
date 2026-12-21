@@ -1,5 +1,5 @@
 {
-"count": 2516,
+"count": 2517,
 "entries": [
     {
         "API": "11book",
@@ -13799,6 +13799,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://kuenstlerfinanzen.de/entwickler.html",
+        "Category": "Open Data"
+    },
+    {
+        "API": "La Grande Carte",
+        "Description": "French cadastral parcels, communes, départements and régions with property sales (DVF), energy ratings (DPE), natural risks, census and local statistics",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://lagrandecarte.fr",
         "Category": "Open Data"
     },
     {
