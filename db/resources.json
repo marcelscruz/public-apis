@@ -1,5 +1,5 @@
 {
-"count": 2523,
+"count": 2524,
 "entries": [
     {
         "API": "11book",
@@ -31,6 +31,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.agentik.cc",
+        "Category": "AI"
+    },
+    {
+        "API": "Agnost AI",
+        "Description": "Send AI agent conversations and OpenTelemetry traces, then query evals, datasets, experiments and tool errors over REST",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://agnost.ai",
         "Category": "AI"
     },
     {
