@@ -1,5 +1,5 @@
 {
-"count": 2534,
+"count": 2535,
 "entries": [
     {
         "API": "11book",
@@ -12607,6 +12607,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://verifiedsupplementdata.com",
+        "Category": "Health"
+    },
+    {
+        "API": "VerifiedDose",
+        "Description": "Dated cash prices for US GLP-1 telehealth programs, every fee included, with a free JSON API, CSV and MCP server",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://verifieddose.com",
         "Category": "Health"
     },
     {
