@@ -1,5 +1,5 @@
 {
-"count": 2518,
+"count": 2519,
 "entries": [
     {
         "API": "11book",
@@ -4063,6 +4063,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://xrpl.to/docs",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "ZecBlock",
+        "Description": "Zcash blocks, transactions, transparent addresses, mempool and network data, mainnet and testnet",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://zecblock.com",
         "Category": "Cryptocurrency"
     },
     {
