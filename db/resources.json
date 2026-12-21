@@ -1,5 +1,5 @@
 {
-"count": 2527,
+"count": 2524,
 "entries": [
     {
         "API": "11book",
@@ -1383,14 +1383,6 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://malshare.com/doc.php",
-        "Category": "Anti-Malware"
-    },
-    {
-        "API": "Malwagon",
-        "Description": "Detonate a file, URL or hash in a sandbox and read the verdict, behaviour and indicators",
-        "Auth": "apiKey",
-        "Cors": "unknown",
-        "Link": "https://malwagon.com/docs/api",
         "Category": "Anti-Malware"
     },
     {
@@ -2823,14 +2815,6 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://tomba.io/api",
-        "Category": "Business"
-    },
-    {
-        "API": "ToolCompare",
-        "Description": "Software pricing for 512 tools with the source URL and the date each price was read",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://toolcompare.net/data",
         "Category": "Business"
     },
     {
@@ -9783,14 +9767,6 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://open5e.com/",
-        "Category": "Games & Comics"
-    },
-    {
-        "API": "Eight Ball",
-        "Description": "Fortune-telling API with random, sentiment-biased, and multi-language responses",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://eightballapi.com/",
         "Category": "Games & Comics"
     },
     {
