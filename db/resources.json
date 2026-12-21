@@ -1,5 +1,5 @@
 {
-"count": 2519,
+"count": 2520,
 "entries": [
     {
         "API": "11book",
@@ -6471,6 +6471,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://upstash.com",
+        "Category": "Development"
+    },
+    {
+        "API": "UrlChart",
+        "Description": "Legacy Google Image Charts compatible PNG chart and QR rendering API (1,000 free unique renders/month per IP, no key)",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://urlchart.com",
         "Category": "Development"
     },
     {
