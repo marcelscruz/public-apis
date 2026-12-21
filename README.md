@@ -2361,6 +2361,7 @@
 | [BuyMacbook.co](https://buymacbook.co) | Live US and European MacBook street prices, Apple MSRP, refurbished stock, and holiday deals as free JSON, OpenAPI 3.1, RSS, and MCP | No | Yes |
 | [Canopy](https://www.canopyapi.co/) | A modern API for Amazon Data | `apiKey` | Unknown |
 | [Clickwise](https://partners.clickwise.net/) | Affiliate product search by GTIN with tracked links, affiliate programs and deals; free sandbox key | `apiKey` | No |
+| [Commercelogica](https://commercelogica.com/data/) | E-commerce software plans, prices and US marketplace seller fees | No | Yes |
 | [Comps](https://swanum.com/comps) | What items actually sold for on Vinted in 7 countries: sales count, price range, median and time to sell | `apiKey` | No |
 | [CompsAPI](https://compsapi.com) | Sold eBay listings with 3 years of price history, plus sold prices from 12 more marketplaces | `apiKey` | Yes |
 | [CosmeScan](https://cosmescan.com/api-docs/) | Decode cosmetic & perfume batch codes and search 2,375 beauty brands | No | Yes |
