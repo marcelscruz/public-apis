@@ -2342,6 +2342,7 @@
 |---|---|---|---|
 | [AMZ Downloader](https://amzdownloader.com/) | Retrieve available Amazon product images, grouped variant images, and listing videos through structured extraction jobs and cached media lookup. | `apiKey` | No |
 | [Apiwren Amazon Data](https://apiwren.com/amazon-product-api) | Third-party Amazon product search, details, reviews, seller offers and best sellers across 23 marketplaces | `apiKey` | Yes |
+| [Arkhas Feen](https://arkhasfeen.com/api/v1/openapi.json) | Egyptian electronics and appliance prices across 100+ stores, cheapest store first, dated | No | Yes |
 | [Asin](https://www.asin.dev) | Track Amazon products and prices across 11 marketplaces, with price history, offers and alerts | `apiKey` | No |
 | [Banner & Booth](https://docs.bannerandbooth.com/reference/api) | Trade show display catalog, booth plans, venue fire codes, order deadlines, artwork preflight and orders | No | Yes |
 | [Best Buy](https://bestbuyapis.github.io/api-documentation/#overview) | Products, Buying Options, Categories, Recommendations, Stores and Commerce | `apiKey` | Unknown |
