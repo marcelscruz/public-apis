@@ -1,5 +1,5 @@
 {
-"count": 2527,
+"count": 2528,
 "entries": [
     {
         "API": "11book",
@@ -6719,6 +6719,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://wordsohard.com",
+        "Category": "Dictionaries"
+    },
+    {
+        "API": "Yapkin",
+        "Description": "Save words and phrases to a learner's language flashcards, look up meanings in context and get cards due for review",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://yapkin.app",
         "Category": "Dictionaries"
     },
     {
