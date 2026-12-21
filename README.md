@@ -1310,6 +1310,7 @@
 | [Econdb](https://www.econdb.com/api/) | Global macroeconomic data | No | Yes |
 | [EU Invoice](https://euinvoiceapi.com) | E-invoice generation, validation and parsing API with free signup credits and paid credit packs | `apiKey` | No |
 | [eunormia E-Invoice API](https://eunormia.com) | eunormia turns your invoice data into a ZUGFeRD/Factur-X PDF/A-3 per EN 16931 — and validates every result before it is delivered | `apiKey` | Unknown |
+| [Extractivio](https://www.extractivio.com) | Convert text-based PDF bank and credit card statements into structured transactions with a per-row running-balance check | `apiKey` | No |
 | [EZ Rails](https://huggian.com/ez-rails/) | Argentina Mercado Pago & bank transfer reconciliation, CBU/CVU inspection and ARCA e-invoicing API | `apiKey` | Unknown |
 | [Fear Gauge by Trifecta Signals](https://github.com/trifectasignals/fear-gauge-feed) | Daily close-based stock market sentiment gauge (0-100) as free JSON | No | Yes |
 | [Fed Treasury](https://fiscaldata.treasury.gov/api-documentation/) | U.S. Department of the Treasury Data | No | Unknown |
