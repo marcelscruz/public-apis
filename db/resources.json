@@ -1,5 +1,5 @@
 {
-"count": 2520,
+"count": 2521,
 "entries": [
     {
         "API": "11book",
@@ -3911,6 +3911,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://plaxswap.com",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "PNL",
+        "Description": "Trader and market data for Solana memecoins and Hyperliquid perps: named traders' PnL, leaderboards, calls and trending tokens over REST and MCP",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://pnl.social",
         "Category": "Cryptocurrency"
     },
     {
