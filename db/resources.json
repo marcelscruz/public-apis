@@ -1,5 +1,5 @@
 {
-"count": 2526,
+"count": 2527,
 "entries": [
     {
         "API": "11book",
@@ -1855,6 +1855,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://signops.dev/docs/",
+        "Category": "Authentication & Authorization"
+    },
+    {
+        "API": "Studid",
+        "Description": "Verify that a user is a student, staff member or researcher through their own university login (SAML, eduGAIN). Free, no account needed",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://studid.io",
         "Category": "Authentication & Authorization"
     },
     {
