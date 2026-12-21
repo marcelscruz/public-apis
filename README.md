@@ -1839,6 +1839,7 @@
 | [Seal GxP & FDA Regulatory API](https://seal.run/agents) | Free, keyless OpenAPI 3.1 and MCP server for FDA Form 483 citations, live FY2026 QMSR clauses, 1,608 warning letters, openFDA recalls, 503B sites and 116 GxP clauses | No | Yes |
 | [US RN Labor Market](https://roundlyhq.com/data/api/) | US registered nurse (RN) wages, employment and job outlook by state and metro area from official BLS OEWS May 2025 data. Free, keyless, CORS, OpenAPI 3.1 | No | Yes |
 | [Verified Supplement Data](https://verifiedsupplementdata.com) | Supplement dosing, form comparisons and drug-nutrient interactions with PubMed citations | No | Yes |
+| [VerifiedDose](https://verifieddose.com) | Dated cash prices for US GLP-1 telehealth programs, every fee included, with a free JSON API, CSV and MCP server | No | Yes |
 | [Vitalityfit](https://vitality-fit.de/api/) | Current prices of medicines, supplements and care products from German online pharmacies and shops, by name, PZN or EAN | No | Yes |
 | [Wellnizz](https://wellnizz.com) | Free, EU-hosted API and MCP server that explains lab results, DNA files and wearable data, with trends across panels and a weekly action plan | `OAuth` | No |
 | [WIMSTA Formula Registry](https://wimsta.com/registry/) | Source-verified body-composition formulas queryable by id, plus calculation endpoints returning BMI, body fat, BMR, TDEE and max heart rate as ranges | No | Yes |
