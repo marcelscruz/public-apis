@@ -12347,7 +12347,7 @@
     },
     {
         "API": "Health Vietnam",
-        "Description": "Evidence-based medical article search, knowledge graph, and 16 clinical calculators across 8 languages",
+        "Description": "Medical search, 60 clinical calculators, 52 health quizzes, and 134,700+ Vietnam medical facilities",
         "Auth": "",
         "Cors": "yes",
         "Link": "https://healthvietnam.com/en/ai-agent",
