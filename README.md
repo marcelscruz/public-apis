@@ -1263,6 +1263,7 @@
 | [LONG Events](https://long.events) | Search events, schedules, artists and venues through REST or MCP. Free discovery, then pay per call over x402 or with an API key | `apiKey` | Yes |
 | [SeatGeek](https://platform.seatgeek.com/) | Search events, venues and performers | `apiKey` | Unknown |
 | [SF Tech Events](https://rynelabs.com/luma) | Upcoming San Francisco tech events from Luma as a free JSON feed, also available as an MCP server | No | Yes |
+| [The Local Swell](https://thelocalswell.com) | Live verified local events across 42 US & Gulf metros via keyless JSON, OpenAPI 3.1, spatial map API, RSS/ICS feeds and MCP | No | Yes |
 | [Things To Do](https://thingstodoapi.com) | Search local events in plain words: concerts, comedy, pop-ups, markets and classes, with times, venues and prices | No | Yes |
 | [Ticketmaster](https://developer.ticketmaster.com/products-and-docs/apis/getting-started/) | Search events, attractions, or venues | `apiKey` | Unknown |
 | [VenuNite](https://venunite.com) | U.S. local events by city or radius, with source links and cursor pagination; limited free trial, paid ongoing access | `apiKey` | No |
