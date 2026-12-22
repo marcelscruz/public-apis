@@ -956,6 +956,7 @@
 | [QRdx](https://qrdx.dev) | QR code images as SVG, PNG, WebP or EPS from one GET request with no key; dynamic codes and scan data need an API key | No | Yes |
 | [QuantumRand](https://quantumrand.org) | Random bytes, integers and floats from a quantum random number generator, by API key or paid per request with x402 | `apiKey` | No |
 | [QuickChart](https://quickchart.io/) | Generate chart and graph images | No | Yes |
+| [RealUptime](https://realuptime.io) | Uptime monitoring, status pages and error tracking: create monitors, read incidents and manage status pages over REST | `apiKey` | No |
 | [ReefAPI](https://reefapi.com/) | One API for 185+ live web data sources including search, social, e-commerce, real estate, jobs and finance, returning clean JSON | `apiKey` | No |
 | [Render API](https://render.com/docs/api) | Lets you programmatically manage your Render services (web apps, APIs, and static sites) including deployments, scaling, and configuration | `apiKey` | Unknown |
 | [ReqRes](https://reqres.in/) | A hosted REST-API ready to respond to your AJAX requests | No | Unknown |
