@@ -745,6 +745,7 @@
 | [Finnish Validators](https://api.marginnotes.me) | Validate Finnish business IDs, IBANs, reference numbers and hetu, plus holidays and business days, no key needed | No | Yes |
 | [INECheck](https://inecheck.com) | Checks whether a Mexican voter ID is current in INE Lista Nominal | `apiKey` | No |
 | [invowerk](https://invowerk.dev) | Validate e-invoices (ZUGFeRD, Factur-X, XRechnung, Peppol BIS) and get a validation report | `apiKey` | Unknown |
+| [INVOX](https://invoxapi.de) | Validate XRechnung, ZUGFeRD and Factur-X e-invoices against EN 16931 and KoSIT rules, with error explanations; 100 free checks/month | `apiKey` | No |
 | [Lob.com](https://lob.com/) | US Address Verification | `apiKey` | Unknown |
 | [Nonprofit Check Plus](https://pactman.org/nonprofitcheckplus-api/landing) | Verify charities via EIN using IRS, PUB78, BMF & OFAC data for compliance and legitimacy | `apiKey` | Unknown |
 | [Postman Echo](https://www.postman-echo.com) | Test api server to receive and return value from HTTP method | No | Unknown |
