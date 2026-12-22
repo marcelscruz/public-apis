@@ -1,5 +1,5 @@
 {
-"count": 2542,
+"count": 2543,
 "entries": [
     {
         "API": "11book",
@@ -5063,6 +5063,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.chartquery.com",
+        "Category": "Development"
+    },
+    {
+        "API": "CheckDomainRating",
+        "Description": "A 0 to 100 rating for any domain. Rate up to 100 domains per call. Free key with 25 calls a UTC day, paid plans lift the cap",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://checkdomainrating.com/en/domain-rating-api",
         "Category": "Development"
     },
     {
