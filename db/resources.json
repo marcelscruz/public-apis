@@ -1,5 +1,5 @@
 {
-"count": 2554,
+"count": 2555,
 "entries": [
     {
         "API": "11book",
@@ -2327,6 +2327,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://superset.apache.org/docs/api",
+        "Category": "Business"
+    },
+    {
+        "API": "Apier",
+        "Description": "Norwegian company status, roles and coded signing rules from Brønnøysundregistrene; sandbox needs no account",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.apier.no",
         "Category": "Business"
     },
     {
