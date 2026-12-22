@@ -1,5 +1,5 @@
 {
-"count": 2545,
+"count": 2546,
 "entries": [
     {
         "API": "11book",
@@ -17727,6 +17727,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://moviodds.com",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "My Dream Peaks",
+        "Description": "Mountains, routes and huts worldwide, plus your own climbs, trips and GPS tracks; free and non-commercial",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://mydreampeaks.com",
         "Category": "Sports & Fitness"
     },
     {
