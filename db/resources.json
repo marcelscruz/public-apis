@@ -1,5 +1,5 @@
 {
-"count": 2550,
+"count": 2551,
 "entries": [
     {
         "API": "11book",
@@ -19183,6 +19183,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://www.velib-metropole.fr/donnees-open-data-gbfs-du-service-velib-metropole",
+        "Category": "Transportation"
+    },
+    {
+        "API": "Whentofly",
+        "Description": "Cheapest flight fares by month, weekend or trip length from any airport, with booking links, no key needed",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://whentofly.io",
         "Category": "Transportation"
     },
     {
