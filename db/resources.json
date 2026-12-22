@@ -1,5 +1,5 @@
 {
-"count": 2541,
+"count": 2542,
 "entries": [
     {
         "API": "11book",
@@ -831,6 +831,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://teapotrouter.com",
+        "Category": "AI"
+    },
+    {
+        "API": "Tenured",
+        "Description": "Look up dated lessons from working specialists in marketing, design, product and engineering, with a source link for every quote. REST and MCP",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://asktenured.com",
         "Category": "AI"
     },
     {
