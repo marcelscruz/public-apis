@@ -2303,6 +2303,7 @@
 | [GitGuardian](https://api.gitguardian.com/docs) | Scan files for secrets (API Keys, database credentials) | `apiKey` | No |
 | [GreyNoise](https://docs.greynoise.io/reference/get_v3-community-ip) | Query IPs in the GreyNoise dataset and retrieve a subset of the full IP context data | `apiKey` | Unknown |
 | [HackerOne](https://api.hackerone.com/) | The industry’s first hacker API that helps increase productivity towards creative bug bounty hunting | `apiKey` | Unknown |
+| [HARD Agent Check](https://hard.fyi) | Check a company's agent card for lookalike domains and other risks before an AI agent signs in | No | No |
 | [Have I Been Ransomed?](https://haveibeenransom.com) | Check if an email, phone, username or domain appears in ransomware gang leaks, stealer logs or data breaches | `apiKey` | No |
 | [HaveIBeenPwned](https://haveibeenpwned.com/API/v3) | Passwords which have previously been exposed in data breaches | `apiKey` | Unknown |
 | [HostDeFi](https://hostdefi.com) | Token-safety grades (A+–F) for Solana and EVM tokens; keyless REST API, 100 checks/day/IP | No | Yes |
