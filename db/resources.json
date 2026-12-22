@@ -1,5 +1,5 @@
 {
-"count": 2551,
+"count": 2552,
 "entries": [
     {
         "API": "11book",
@@ -287,6 +287,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://github.com/justadudewhohacks/face-api.js",
+        "Category": "AI"
+    },
+    {
+        "API": "Firecrawl Alexandria",
+        "Description": "Library of data providers for AI agents over REST API and MCP: company filings, financial data, court records, jobs, and research papers",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://alexandria.firecrawl.dev/",
         "Category": "AI"
     },
     {
