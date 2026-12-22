@@ -1,5 +1,5 @@
 {
-"count": 2559,
+"count": 2560,
 "entries": [
     {
         "API": "11book",
@@ -17127,6 +17127,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://seedtopic.com/en/home",
+        "Category": "Social"
+    },
+    {
+        "API": "Set to Send",
+        "Description": "Schedule Bluesky posts and Pinterest Pins with one REST API, with signed webhooks and a hosted MCP server",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://settosend.com",
         "Category": "Social"
     },
     {
