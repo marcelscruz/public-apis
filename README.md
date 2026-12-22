@@ -1984,6 +1984,7 @@
 | [Inshorts News](https://github.com/cyberboysumanjay/Inshorts-News-API) | Provides news from inshorts | No | Unknown |
 | [Kiwi News](https://news.kiwistand.com) | Community-curated crypto and Ethereum news: hot, new and best feeds, stories with comments | No | Yes |
 | [MarketAux](https://www.marketaux.com/) | Live stock market news with tagged tickers + sentiment and stats JSON API | `apiKey` | Yes |
+| [Mooncatcher Wire](https://www.mooncatcherwire.com) | Live crypto news ranked by market impact, with search, topics and an AI digest, via MCP server and REST API, no key | No | Unknown |
 | [New York Times](https://developer.nytimes.com/) | The New York Times Developer Network | `apiKey` | Unknown |
 | [News](https://newsapi.org/) | Headlines currently published on a range of news sources and blogs | `apiKey` | Unknown |
 | [NewsAgent Data](https://newsagentdata.com/) | Russian & English news with urgency scoring, political-lean & event clustering | `apiKey` | Yes |
