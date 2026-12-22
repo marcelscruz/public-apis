@@ -1,5 +1,5 @@
 {
-"count": 2539,
+"count": 2540,
 "entries": [
     {
         "API": "11book",
@@ -12455,6 +12455,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://developer.infermedica.com/docs/",
+        "Category": "Health"
+    },
+    {
+        "API": "LabTestInsight",
+        "Description": "Open CC BY 4.0 cash-pay US Quest & Labcorp blood test price index across 61 tests and 16 providers",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://labtestinsight.com/api/",
         "Category": "Health"
     },
     {
