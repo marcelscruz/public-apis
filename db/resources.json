@@ -1,5 +1,5 @@
 {
-"count": 2546,
+"count": 2547,
 "entries": [
     {
         "API": "11book",
@@ -2703,6 +2703,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.ohspotted.com",
+        "Category": "Business"
+    },
+    {
+        "API": "Outbound Index",
+        "Description": "Vendor-sourced 2026 B2B outbound sales software pricing (38 vendors), SaaS pricing changes, and email sending limits (CC BY 4.0)",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://www.theoutboundindex.com/data/index.json",
         "Category": "Business"
     },
     {
