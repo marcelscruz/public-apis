@@ -1,5 +1,5 @@
 {
-"count": 2553,
+"count": 2554,
 "entries": [
     {
         "API": "11book",
@@ -4655,6 +4655,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apyhub.com/utility/data-postcodes-uk",
+        "Category": "Data Validation"
+    },
+    {
+        "API": "VAT Number API",
+        "Description": "EU VAT number validation against VIES with company name and address, 20 free checks per day per IP, paid tier for more",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://vatnumberapi.com",
         "Category": "Data Validation"
     },
     {
