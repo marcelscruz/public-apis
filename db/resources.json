@@ -9115,7 +9115,7 @@
     },
     {
         "API": "pdata",
-        "Description": "Prediction-market prices, 24h volume, price history and resolved results from Polymarket, Kalshi and 6 more venues in one schema",
+        "Description": "Prediction-market prices, 24h volume, price history and resolved results from Polymarket, Kalshi and 12 more venues in one schema",
         "Auth": "",
         "Cors": "yes",
         "Link": "https://pdata.world",
@@ -13123,7 +13123,7 @@
     },
     {
         "API": "The Jobs",
-        "Description": "US and Canada job listings from employer career sites, with search filters, full descriptions, apply links and a resumable change feed.",
+        "Description": "Search jobs in the US, Canada, the UK, Australia and Germany. Get full descriptions, application links and a feed of new, updated and expired jobs",
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://thejobsapi.com",
