@@ -1,5 +1,5 @@
 {
-"count": 2549,
+"count": 2550,
 "entries": [
     {
         "API": "11book",
@@ -3727,6 +3727,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://docs.dexpaprika.com",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "DexTrading",
+        "Description": "Ranked on-chain traders, wallet report cards, smart-money buys and meme coin narratives over remote MCP, no key; REST coin stories need a registered site",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://dextrading.com",
         "Category": "Cryptocurrency"
     },
     {
