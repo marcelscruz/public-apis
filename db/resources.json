@@ -1,5 +1,5 @@
 {
-"count": 2536,
+"count": 2537,
 "entries": [
     {
         "API": "11book",
@@ -2055,6 +2055,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://bible-api.com/",
+        "Category": "Books"
+    },
+    {
+        "API": "bibooks",
+        "Description": "Bilingual audiobooks for language learners in about 50 languages: search books, read sentence-by-sentence text with translations, get audio links",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://bibooks.org/developers",
         "Category": "Books"
     },
     {
