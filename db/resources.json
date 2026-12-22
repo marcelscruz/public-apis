@@ -1,5 +1,5 @@
 {
-"count": 2560,
+"count": 2561,
 "entries": [
     {
         "API": "11book",
@@ -5015,6 +5015,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://developer.atlassian.com/bitbucket/api/2/reference/",
+        "Category": "Development"
+    },
+    {
+        "API": "BlenderAPI",
+        "Description": "Remote Streamable HTTP MCP and REST API for Blender Cycles rendering with upfront estimates and capped per-frame billing",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://blenderapi.com/docs",
         "Category": "Development"
     },
     {
