@@ -5259,7 +5259,7 @@
     },
     {
         "API": "EveryInfra",
-        "Description": "Structured data from 90 platforms (RedNote, Douyin, TikTok, Amazon and more), web search and CAPTCHA solving via REST or MCP",
+        "Description": "Structured public data across 139 platforms (1,151 endpoints) and 17 real-time web search tools via REST or hosted MCP",
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://everyinfra.com",
