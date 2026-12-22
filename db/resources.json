@@ -1,5 +1,5 @@
 {
-"count": 2540,
+"count": 2541,
 "entries": [
     {
         "API": "11book",
@@ -4487,6 +4487,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://invowerk.dev",
+        "Category": "Data Validation"
+    },
+    {
+        "API": "INVOX",
+        "Description": "Validate XRechnung, ZUGFeRD and Factur-X e-invoices against EN 16931 and KoSIT rules, with error explanations; 100 free checks/month",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://invoxapi.de",
         "Category": "Data Validation"
     },
     {
