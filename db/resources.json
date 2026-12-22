@@ -1,5 +1,5 @@
 {
-"count": 2548,
+"count": 2549,
 "entries": [
     {
         "API": "11book",
@@ -575,6 +575,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://nnzen.com",
+        "Category": "AI"
+    },
+    {
+        "API": "NodeHelix",
+        "Description": "OpenAI-compatible API for DeepSeek chat, Seedance video and Seedream images with one key, pay per use from a prepaid balance",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://nodehelix.io",
         "Category": "AI"
     },
     {
