@@ -2299,6 +2299,7 @@
 | [cve.day](https://cve.day) | Public vulnerability records merged from the CVE List, NVD, GitHub Advisories, OSV, CISA KEV and EPSS, with semantic search | No | Yes |
 | [Defend Network](https://defend.network) | Free no-auth JSON feed of exploited CVEs with CVSS, EPSS and CISA KEV status | No | Yes |
 | [DomScan](https://domscan.net) | Domain, DNS, WHOIS/RDAP, TLS, email, brand and web intelligence | `apiKey` | Yes |
+| [Duckity](https://duckity.com) | Don't let AI simplify abusing your system. Protect your auth forms and other features with Duckity. Cross-platform, developer-first, made for UX | `OAuth` | Yes |
 | [EmailRep](https://docs.emailrep.io/) | Email address threat and risk prediction | No | Unknown |
 | [Escape](https://github.com/polarspetroll/EscapeAPI) | An API for escaping different kind of queries | No | No |
 | [Fidro](https://fidro.io) | Fraud detection API returning a weighted risk score from VPN, proxy, Tor and datacenter IP detection, email validation and Stripe payment signals | `apiKey` | Yes |
