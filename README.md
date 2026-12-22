@@ -2496,6 +2496,7 @@
 | [Rumoro](https://rumoro.dev) | Social listening API: brand, competitor and topic mentions from 16 sources, scored for relevance, sentiment and intent | `apiKey` | No |
 | [Schedchie](https://www.schedchie.com) | Social media scheduler API: schedule posts, import media, run approvals and read analytics on Instagram, TikTok, LinkedIn, Bluesky and more | `apiKey` | No |
 | [SeedTopic](https://seedtopic.com/en/home) | Self-serve Reddit marketing API: subreddit rule pre-checks, scheduled posting, comments, OP replies, logged-out verification & 48h–30d retention refunds | `apiKey` | No |
+| [Set to Send](https://settosend.com) | Schedule Bluesky posts and Pinterest Pins with one REST API, with signed webhooks and a hosted MCP server | `apiKey` | No |
 | [Shager](https://shager.ai) | Publish and schedule posts to YouTube, TikTok, X, LinkedIn, Pinterest and more, with comments, auto-replies and per-post stats | `apiKey` | Yes |
 | [ShapelessAI](https://shapelessai.com) | Schedule and publish posts to LinkedIn, X, Instagram, TikTok, YouTube, Facebook, Threads and Bluesky, plus AI images and video | `apiKey` | No |
 | [ShortsIntel](https://www.shortsintel.com) | Short-form video and ad intelligence API and MCP server: TikTok, Instagram Reels, YouTube Shorts and Meta ad library data with AI video analysis | `apiKey` | No |
