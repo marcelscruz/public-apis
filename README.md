@@ -2780,6 +2780,7 @@
 | [Tripadvisor](https://developer-tripadvisor.com/home/) | Rating content for a hotel, restaurant, attraction or destination | `apiKey` | Unknown |
 | [Uber](https://developer.uber.com/products) | Uber ride requests and price estimation | `OAuth` | Yes |
 | [Velib metropolis, Paris, France](https://www.velib-metropole.fr/donnees-open-data-gbfs-du-service-velib-metropole) | Velib Open Data API | No | No |
+| [Whentofly](https://whentofly.io) | Cheapest flight fares by month, weekend or trip length from any airport, with booking links, no key needed | No | Yes |
 
 **[⬆ Back to Index](#index)**
 
