@@ -1,5 +1,5 @@
 {
-"count": 2547,
+"count": 2548,
 "entries": [
     {
         "API": "11book",
@@ -8727,6 +8727,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://fiscaldata.treasury.gov/api-documentation/",
+        "Category": "Finance"
+    },
+    {
+        "API": "Feel",
+        "Description": "Buy and sell quotes for tokenized US stocks at three order sizes, compared across issuers and chains",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://feel.cash",
         "Category": "Finance"
     },
     {
