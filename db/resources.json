@@ -1,5 +1,5 @@
 {
-"count": 2544,
+"count": 2545,
 "entries": [
     {
         "API": "11book",
@@ -15663,6 +15663,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://domscan.net",
+        "Category": "Security"
+    },
+    {
+        "API": "Duckity",
+        "Description": "Don't let AI simplify abusing your system. Protect your auth forms and other features with Duckity. Cross-platform, developer-first, made for UX",
+        "Auth": "OAuth",
+        "Cors": "yes",
+        "Link": "https://duckity.com",
         "Category": "Security"
     },
     {
