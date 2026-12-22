@@ -1,5 +1,5 @@
 {
-"count": 2557,
+"count": 2558,
 "entries": [
     {
         "API": "11book",
@@ -10599,6 +10599,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://zadely.com",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "Zardix",
+        "Description": "Sealed Pokémon TCG prices, price history, deals and release dates from verified eBay and TCGplayer sales, over a free remote MCP server",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://zardix.com",
         "Category": "Games & Comics"
     },
     {
