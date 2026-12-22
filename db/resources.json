@@ -1,5 +1,5 @@
 {
-"count": 2535,
+"count": 2536,
 "entries": [
     {
         "API": "11book",
@@ -16135,6 +16135,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://partners.clickwise.net/",
+        "Category": "Shopping"
+    },
+    {
+        "API": "Commercelogica",
+        "Description": "E-commerce software plans, prices and US marketplace seller fees",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://commercelogica.com/api/",
         "Category": "Shopping"
     },
     {
