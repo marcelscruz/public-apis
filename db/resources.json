@@ -1,5 +1,5 @@
 {
-"count": 2555,
+"count": 2556,
 "entries": [
     {
         "API": "11book",
@@ -18711,6 +18711,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://rapidapi.com/farish978/api/flight-fare-search",
+        "Category": "Transportation"
+    },
+    {
+        "API": "FlightByte",
+        "Description": "Flight status by flight number and date, with signed webhooks for delays, gate changes, departures, arrivals and cancellations",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://flightbyte.dev",
         "Category": "Transportation"
     },
     {
