@@ -638,6 +638,7 @@
 | [CryptoRill](https://cryptorill.com) | Crypto market data API with REST and WebSocket endpoints, plus 20+ free framework-agnostic UI components | No | Yes |
 | [Deep Blue Alpha](https://deepbluealpha.io/whale-api) | Ethereum whale-flow data: moves by 20,000+ tracked wallets, exchange deposits/withdrawals labeled apart from DEX swaps | `apiKey` | Yes |
 | [DexPaprika](https://docs.dexpaprika.com) | DEX pools, tokens, prices and OHLCV across 36 blockchain networks | No | No |
+| [DexTrading](https://dextrading.com) | Ranked on-chain traders, wallet report cards, smart-money buys and meme coin narratives over remote MCP, no key; REST coin stories need a registered site | No | Yes |
 | [dYdX](https://docs.dydx.exchange/) | Decentralized cryptocurrency exchange | `apiKey` | Unknown |
 | [Ethplorer](https://github.com/EverexIO/Ethplorer/wiki/Ethplorer-API) | Ethereum tokens, balances, addresses, history of transactions, contracts, and custom structures | `apiKey` | Unknown |
 | [EXMO](https://documenter.getpostman.com/view/10287440/SzYXWKPi) | Cryptocurrencies exchange based in UK | `apiKey` | Unknown |
