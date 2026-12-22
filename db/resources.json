@@ -1,5 +1,5 @@
 {
-"count": 2556,
+"count": 2557,
 "entries": [
     {
         "API": "11book",
@@ -14367,6 +14367,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://www.yelp.com/developers",
+        "Category": "Open Data"
+    },
+    {
+        "API": "Zornade",
+        "Description": "Italian cadastral parcels, addresses, geocoding, OMI valuations and risk data API",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://zornade.com",
         "Category": "Open Data"
     },
     {
