@@ -1,5 +1,5 @@
 {
-"count": 2543,
+"count": 2544,
 "entries": [
     {
         "API": "11book",
@@ -6135,6 +6135,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://quickchart.io/",
+        "Category": "Development"
+    },
+    {
+        "API": "RealUptime",
+        "Description": "Uptime monitoring, status pages and error tracking: create monitors, read incidents and manage status pages over REST",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://realuptime.io",
         "Category": "Development"
     },
     {
