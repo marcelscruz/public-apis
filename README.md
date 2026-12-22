@@ -2080,6 +2080,7 @@
 | [Wikidata](https://www.wikidata.org/w/api.php) | Collaboratively edited knowledge base operated by the Wikimedia Foundation | `OAuth` | Unknown |
 | [Wikipedia](https://www.mediawiki.org/wiki/API:Main_page) | Mediawiki Encyclopedia | No | Unknown |
 | [Yelp](https://www.yelp.com/developers) | Find Local Business | `OAuth` | Unknown |
+| [Zornade](https://zornade.com) | Italian cadastral parcels, addresses, geocoding, OMI valuations and risk data API | `apiKey` | Yes |
 
 **[⬆ Back to Index](#index)**
 
