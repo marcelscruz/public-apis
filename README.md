@@ -2724,6 +2724,7 @@
 | [DOT Verdict](https://dotverdict.com) | US FMCSA USDOT and MC carrier authority, active BMC-91X insurance filings, OSHA citations and USCG vessel lookups | No | Yes |
 | [facha](https://docs.api.facha.dev/) | Aircraft Tracking, AIS Ship Tracking, Temporary Email Detection, IP GeoLocation, Package Tracking | No | Unknown |
 | [Flight Fare Search](https://rapidapi.com/farish978/api/flight-fare-search) | Search for realtime flight fares across destinations | `apiKey` | Yes |
+| [FlightByte](https://flightbyte.dev) | Flight status by flight number and date, with signed webhooks for delays, gate changes, departures, arrivals and cancellations | `apiKey` | Yes |
 | [FlightPortrait](https://docs.flightportrait.com/build/api) | Live and historical aircraft positions, flights, airlines and airframes from a community ADS-B receiver network, open data under ODbL | No | Yes |
 | [FlyItalyADSB](https://flyitalyadsb.com/en/data/api/) | Live aircraft positions in ADS-B JSON for any point on Earth from a community receiver network, plus history and overflights | `apiKey` | Yes |
 | [Fuel Prices at Spanish Gas Stations](https://datos.gob.es/en/apidata) | Provides information about fuel prices at gas stations in Spain | No | No |
