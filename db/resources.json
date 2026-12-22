@@ -1,5 +1,5 @@
 {
-"count": 2552,
+"count": 2553,
 "entries": [
     {
         "API": "11book",
@@ -4039,6 +4039,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://realcryptocap.com/api",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "ReserveWatch",
+        "Description": "Public-ledger supply, holders, liquidity and issuer controls for gold, silver and other commodity tokens on XRPL, Solana, Stellar and Ethereum, per ledger",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://thereservewatch.com",
         "Category": "Cryptocurrency"
     },
     {
