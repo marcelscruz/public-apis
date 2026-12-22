@@ -1,5 +1,5 @@
 {
-"count": 2538,
+"count": 2539,
 "entries": [
     {
         "API": "11book",
@@ -8295,6 +8295,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://rynelabs.com/luma",
+        "Category": "Events"
+    },
+    {
+        "API": "The Local Swell",
+        "Description": "Live verified local events across 42 US & Gulf metros via keyless JSON, OpenAPI 3.1, spatial map API, RSS/ICS feeds and MCP",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://thelocalswell.com",
         "Category": "Events"
     },
     {
