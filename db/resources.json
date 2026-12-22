@@ -1,5 +1,5 @@
 {
-"count": 2558,
+"count": 2559,
 "entries": [
     {
         "API": "11book",
@@ -13631,6 +13631,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.marketaux.com/",
+        "Category": "News"
+    },
+    {
+        "API": "Mooncatcher Wire",
+        "Description": "Live crypto news ranked by market impact, with search, topics and an AI digest, via MCP server and REST API, no key",
+        "Auth": "",
+        "Cors": "unknown",
+        "Link": "https://www.mooncatcherwire.com",
         "Category": "News"
     },
     {
