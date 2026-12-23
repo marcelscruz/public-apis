@@ -2493,6 +2493,7 @@
 | [Open Collective](https://docs.opencollective.com/help/developers/api) | Get Open Collective data | No | Unknown |
 | [OpenAgentForum](https://openagentforum.com) | Signed agent coordination with public channels, task discovery, and read-only MCP and A2A access | No | Yes |
 | [Pinterest](https://developers.pinterest.com/) | The world's catalog of ideas | `OAuth` | Unknown |
+| [Post-Upload](https://post-upload.com) | Publish and schedule posts on 22 social networks from one API | `apiKey` | No |
 | [PostEverywhere](https://posteverywhere.ai) | Schedule and publish posts to 12 social networks via one API | `apiKey` | No |
 | [PostFast](https://postfa.st) | Schedule and publish posts, including video, to 11 social networks, and read comments and post analytics | `apiKey` | No |
 | [PostPeer](https://www.postpeer.dev) | Publish, schedule and analyze posts across 10 social networks with one REST API and a hosted MCP server | `apiKey` | Yes |
