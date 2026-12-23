@@ -1,5 +1,5 @@
 {
-"count": 2564,
+"count": 2565,
 "entries": [
     {
         "API": "11book",
@@ -1639,6 +1639,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://github.com/harvardartmuseums/api-docs",
+        "Category": "Art & Design"
+    },
+    {
+        "API": "Horrd",
+        "Description": "Search 3D models and PBR textures, preview a contact sheet and retrieve file links and licenses",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://horrd.com/",
         "Category": "Art & Design"
     },
     {
