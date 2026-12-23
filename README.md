@@ -1334,6 +1334,7 @@
 | [Earnings Feed](https://earningsfeed.com/api/docs) | SEC filings, insider transactions, institutional holdings | `apiKey` | No |
 | [Econdb](https://www.econdb.com/api/) | Global macroeconomic data | No | Yes |
 | [EU Invoice](https://euinvoiceapi.com) | E-invoice generation, validation and parsing API with free signup credits and paid credit packs | `apiKey` | No |
+| [Euler](https://euler.capital) | Financials, KPIs, peer benchmarks, growth outlook, and valuation multiples for public SaaS companies (open REST API, OpenAPI docs, MCP) | No | No |
 | [eunormia E-Invoice API](https://eunormia.com) | eunormia turns your invoice data into a ZUGFeRD/Factur-X PDF/A-3 per EN 16931 — and validates every result before it is delivered | `apiKey` | Unknown |
 | [Extractivio](https://www.extractivio.com) | Convert text-based PDF bank and credit card statements into structured transactions with a per-row running-balance check | `apiKey` | No |
 | [EZ Rails](https://huggian.com/ez-rails/) | Argentina Mercado Pago & bank transfer reconciliation, CBU/CVU inspection and ARCA e-invoicing API | `apiKey` | Unknown |
