@@ -1,5 +1,5 @@
 {
-"count": 2576,
+"count": 2577,
 "entries": [
     {
         "API": "11book",
@@ -7911,6 +7911,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://developers.sendinblue.com/docs",
+        "Category": "Email"
+    },
+    {
+        "API": "Sendly",
+        "Description": "Transactional email and campaigns API with Resend, SendGrid and Postmark compatible send endpoints. Free plan: 5,000 emails a month",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://sendly.now",
         "Category": "Email"
     },
     {
