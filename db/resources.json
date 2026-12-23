@@ -1,5 +1,5 @@
 {
-"count": 2571,
+"count": 2572,
 "entries": [
     {
         "API": "11book",
@@ -12991,6 +12991,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://hirelayer.co",
+        "Category": "Jobs"
+    },
+    {
+        "API": "HireSignal",
+        "Description": "B2B hiring intent, tech stacks, and USD salaries across 1,285 US/EU ATS boards via REST & MCP; free public endpoints plus API key or x402",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://hiresignal.dovafy.com",
         "Category": "Jobs"
     },
     {
