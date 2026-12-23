@@ -1,5 +1,5 @@
 {
-"count": 2586,
+"count": 2587,
 "entries": [
     {
         "API": "11book",
@@ -2639,6 +2639,14 @@
         "Auth": "OAuth",
         "Cors": "yes",
         "Link": "https://lead-scorer.com/mcp-server",
+        "Category": "Business"
+    },
+    {
+        "API": "LeadFuze",
+        "Description": "US B2B lead database, buyer intent data, contact enrichment and validation (paid)",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://www.leadfuze.com/",
         "Category": "Business"
     },
     {
