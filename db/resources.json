@@ -1,5 +1,5 @@
 {
-"count": 2585,
+"count": 2586,
 "entries": [
     {
         "API": "11book",
@@ -14503,6 +14503,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://warnely.com",
+        "Category": "Open Data"
+    },
+    {
+        "API": "Who Sponsors",
+        "Description": "Which brands sponsor which YouTube channels, with the moment of each ad (non-commercial use)",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://whosponsors.org",
         "Category": "Open Data"
     },
     {
