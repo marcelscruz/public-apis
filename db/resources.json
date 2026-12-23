@@ -1,5 +1,5 @@
 {
-"count": 2583,
+"count": 2584,
 "entries": [
     {
         "API": "11book",
@@ -8807,6 +8807,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://euinvoiceapi.com",
+        "Category": "Finance"
+    },
+    {
+        "API": "Euler",
+        "Description": "Financials, KPIs, peer benchmarks, growth outlook, and valuation multiples for public SaaS companies (open REST API, OpenAPI docs, MCP)",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://euler.capital",
         "Category": "Finance"
     },
     {
