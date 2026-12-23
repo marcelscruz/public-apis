@@ -1,5 +1,5 @@
 {
-"count": 2581,
+"count": 2582,
 "entries": [
     {
         "API": "11book",
@@ -18263,6 +18263,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://tabletennis-api.com",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "Table Tennis Data",
+        "Description": "Table tennis results since 2020, live scores, points, player stats, head to head and bookmaker odds for six leagues, with a free key for today's matches",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://tabletennisdata.dev",
         "Category": "Sports & Fitness"
     },
     {
