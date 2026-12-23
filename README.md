@@ -2190,6 +2190,7 @@
 | [Sparetext](https://sparetext.dev) | Send and receive SMS from your own Android phone or iPhone through a REST API, signed webhooks and an MCP server | `apiKey` | Yes |
 | [textbee](https://textbee.dev) | Send and receive SMS through your own Android phone and number: REST API, webhooks, bulk and scheduled sends. Free plan: 300 SMS a month | `apiKey` | Yes |
 | [USA Caller Lookup](https://www.usacallerlookup.com/api/) | US reverse phone lookup: carrier, location and FTC robocall complaint data, no key needed | No | Yes |
+| [UYO eSIM](https://www.uyosim.com/en/developers) | 5G/4G travel eSIM plans, local mobile carriers and PGW exit-IP routing in 101+ countries: REST API, OpenAPI spec and MCP, no key | No | Yes |
 | [Veriphone](https://veriphone.io) | Phone number validation & carrier lookup | `apiKey` | Yes |
 
 **[⬆ Back to Index](#index)**
