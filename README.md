@@ -752,6 +752,7 @@
 | [Brevo Suit](https://developers.brevo.com/) | Connection for brevo CRM suite | `apiKey` | Yes |
 | [CURPCheck](https://curpcheck.com) | Looks up a Mexican CURP in RENAPO and finds a CURP from personal data | `apiKey` | No |
 | [EU B2B Compliance](https://compliance.bltech.tech) | Validate French SIREN/SIRET, 31-country EU VAT, live VIES Art. 138, INSEE SIRENE, SEPA IBAN, and Factur-X PDF/A-3 & EN 16931 XML via REST, MCP and A2A | No | Yes |
+| [EU E-Invoice Validator](https://einvoice-api.tryouraitools.com/docs) | Stateless REST API validating EU Peppol BIS 3.0, EN 16931, and XRechnung 3.0 XML e-invoices | No | Yes |
 | [EuroValidate](https://eurovalidate.com) | EU VAT (VIES), IBAN and EORI validation with company name & address lookup | `apiKey` | Yes |
 | [FacturNorm](https://facturnorm.com/en) | Validate EN 16931, XRechnung, ZUGFeRD, Factur-X, and Peppol XML/PDF invoices (20 free calls/day, zero retention) | No | No |
 | [Finnish Validators](https://api.marginnotes.me) | Validate Finnish business IDs, IBANs, reference numbers and hetu, plus holidays and business days, no key needed | No | Yes |
