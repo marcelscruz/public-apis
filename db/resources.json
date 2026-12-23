@@ -1,5 +1,5 @@
 {
-"count": 2566,
+"count": 2567,
 "entries": [
     {
         "API": "11book",
@@ -407,6 +407,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://humanshot.dev/",
+        "Category": "AI"
+    },
+    {
+        "API": "iKawn Mirror",
+        "Description": "Live virtual try-on for camera video, plus photo try-on and video editing. An alternative to Decart and AnyWear.studio",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://platform.ikawn.com",
         "Category": "AI"
     },
     {
