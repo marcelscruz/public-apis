@@ -1,5 +1,5 @@
 {
-"count": 2563,
+"count": 2564,
 "entries": [
     {
         "API": "11book",
@@ -13815,6 +13815,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apiindonesia.id",
+        "Category": "Open Data"
+    },
+    {
+        "API": "Arab Country Domains",
+        "Description": "Registry, WHOIS and RDAP servers and DNSSEC status of every Arab country domain extension, Latin and Arabic script",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://arabyhost.com/en/guides/arab-country-domains/",
         "Category": "Open Data"
     },
     {
