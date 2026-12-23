@@ -1,5 +1,5 @@
 {
-"count": 2584,
+"count": 2585,
 "entries": [
     {
         "API": "11book",
@@ -9815,6 +9815,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://untappd.com/api/docs",
+        "Category": "Food & Drink"
+    },
+    {
+        "API": "vegan.xyz",
+        "Description": "Free vegan kitchen reference and read-only JSON API, USDA nutrition data",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://vegan.xyz/",
         "Category": "Food & Drink"
     },
     {
