@@ -151,6 +151,7 @@
 | [HopBase](https://hop-base.com) | Text, image and video models such as Claude, GPT, Gemini, DeepSeek and Qwen through one OpenAI-, Anthropic- and Gemini-compatible API | `apiKey` | Yes |
 | [Hopscotch](https://hopscotchlabs.ai) | OpenAI-compatible LLM router with 500+ models at provider rate-card prices | `apiKey` | No |
 | [HumanShot GEO Probe](https://humanshot.dev/) | Regional ChatGPT web search with source links (South Korea, Japan, US). POST /v1/chat costs 0.06 USDC per call via x402 on Solana mainnet. | No | No |
+| [iKawn Mirror](https://platform.ikawn.com) | Live virtual try-on for camera video, plus photo try-on and video editing. An alternative to Decart and AnyWear.studio | `apiKey` | Yes |
 | [Imagera](https://imagera.ai/developers) | One API key for 328 image, video and audio models plus 320+ language models on an OpenAI-compatible endpoint, paid from a prepaid balance | `apiKey` | Yes |
 | [Imagga](https://imagga.com/) | Image Recognition Solutions like Tagging, Visual Search, NSFW moderation | `apiKey` | Unknown |
 | [Inferdo](https://rapidapi.com/user/inferdo) | Computer Vision services like Facial detection, Image labeling, NSFW classification | `apiKey` | Unknown |
