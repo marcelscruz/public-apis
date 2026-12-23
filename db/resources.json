@@ -1,5 +1,5 @@
 {
-"count": 2567,
+"count": 2568,
 "entries": [
     {
         "API": "11book",
@@ -8927,6 +8927,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://rechner-hub.de",
+        "Category": "Finance"
+    },
+    {
+        "API": "Gloom News",
+        "Description": "Clustered real-time financial news with ticker links, sentiment, and WebSocket streaming",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://gloom.sh/news",
         "Category": "Finance"
     },
     {
