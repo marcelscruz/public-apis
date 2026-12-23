@@ -1,5 +1,5 @@
 {
-"count": 2568,
+"count": 2569,
 "entries": [
     {
         "API": "11book",
@@ -351,6 +351,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://grexlabs.in",
+        "Category": "AI"
+    },
+    {
+        "API": "Guts Verse",
+        "Description": "OpenAI- and Anthropic-compatible API for DeepSeek, GLM, Kimi, MiniMax and other models with per-token prices, paid from a prepaid balance",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://gutsverse.com",
         "Category": "AI"
     },
     {
