@@ -2149,6 +2149,7 @@
 | API | Description | Auth | CORS |
 |---|---|---|---|
 | [Abstract Phone Validation](https://www.abstractapi.com/phone-validation-api) | Validate phone numbers, carrier, and line type. 100 free requests on signup | `apiKey` | Yes |
+| [Arab Phone Numbers](https://arabybot.com/phone-api) | Validate and format phone numbers from the 22 Arab countries: type, network, E.164 and national form. Free, no key | No | Yes |
 | [CallForMe](https://callforme.tel) | Phone US and Canada businesses from an AI agent: REST API and MCP server, handles hold and phone menus, returns answers and a transcript. Pay per call | `apiKey` | Yes |
 | [CheckThatPhone](https://checkthatphone.com) | Phone validation API for US and Canadian numbers: carrier, line type, porting and recent deactivation from a live carrier dip; optional TCPA litigator and free state do-not-call (38 states plus DC) checks. | `apiKey` | Unknown |
 | [Cloudmersive Validate](https://cloudmersive.com/phone-number-validation-API) | Validate international phone numbers | `apiKey` | Yes |
