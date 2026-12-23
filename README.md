@@ -2951,7 +2951,7 @@
 | [Vidmoat](https://www.vidmoat.com) | Video editing API on the same engine as the Vidmoat editor, with free test keys | `apiKey` | No |
 | [Vimeo](https://developer.vimeo.com/) | Vimeo Developer API | `OAuth` | Unknown |
 | [Watchmode](https://api.watchmode.com/) | API for finding out the streaming availability of movies & shows | `apiKey` | Unknown |
-| [Wondercraft](https://www.wondercraft.ai) | Commercial AI video, image, voice discovery, music, and SFX REST API across Google Veo, Kling, Seedance, MiniMax, ElevenLabs, and Lyria | `apiKey` | No |
+| [Wondercraft](https://www.wondercraft.ai) | Commercial AI video, image, voiceover, music, and SFX REST API across Gemini Omni, Kling, Seedance, MiniMax, ElevenLabs, and Lyria | `apiKey` | No |
 | [YouTube](https://developers.google.com/youtube/) | Add YouTube functionality to your sites and apps | `OAuth` | Unknown |
 | [YT to Text](https://yttotext.com/youtube-transcript-api) | YouTube video, Shorts, playlist and channel transcript REST API and hosted remote MCP server | `apiKey` | Unknown |
 
