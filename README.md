@@ -330,6 +330,7 @@
 | [Folkroom](https://folkroom.org/data) | Open-access cultural heritage REST API for living folk traditions, instruments and UNESCO records | No | Yes |
 | [GetGenAI (Packaging Compliance Review)](https://www.getgen.ai/build) | Compliance review API for product labels and marketing assets — automated checks against regulations, retailer specs, and brand guidelines, always up to date | `apiKey` | No |
 | [Harvard Art Museums](https://github.com/harvardartmuseums/api-docs) | Art | `apiKey` | Unknown |
+| [Horrd](https://horrd.com/) | Search 3D models and PBR textures, preview a contact sheet and retrieve file links and licenses | No | Yes |
 | [Icon Horse](https://icon.horse/usage) | Favicons for any website, with fallbacks | No | Yes |
 | [Icons8](https://img.icons8.com/) | Icons (find "search icon" hyperlink in page) | No | Unknown |
 | [Islam Museum](https://islam.museum/en/developers/) | Islamic history knowledge graph — people, places, events and texts in Arabic, English and Urdu | No | Yes |
