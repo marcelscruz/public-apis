@@ -1514,6 +1514,7 @@
 | [Lichess](https://lichess.org/api) | Access to all data of users, games, puzzles and etc on Lichess | `OAuth` | Unknown |
 | [Lotería Online](https://loteriacards.com/api/) | Mexican Lotería card data: 54 cards with bilingual names, categories and traditional verses in JSON and CSV (CC BY 4.0) | No | Yes |
 | [Magic The Gathering](https://magicthegathering.io/) | Magic The Gathering Game Information | No | Unknown |
+| [MCAPI](https://mcapi.tr) | Live status, player history and connection diagnostics for Minecraft Java and Bedrock servers, plus PNG banners | No | Yes |
 | [Minecraft Server Status](https://api.mcsrvstat.us) | API to get Information about a Minecraft Server | No | No |
 | [Minecraft ServerHub](https://minecraft-serverhub.com/developers) | Minecraft server status, player counts, MOTD, and live status badges | No | Yes |
 | [MMO Games](https://www.mmobomb.com/api) | MMO Games Database, News and Giveaways | No | No |
