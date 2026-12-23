@@ -1096,6 +1096,7 @@
 | [FormatJet](https://formatjet.com) | Convert images, PDFs, Office files, audio and video, and turn documents into Markdown. Free plan with 300 credits a month | `apiKey` | Yes |
 | [Formfeed](https://formfeed.dev) | Render PDFs and images from HTML templates (Jinja2, Liquid, Handlebars) or Word files with one API call. EU-hosted, free tier | `apiKey` | No |
 | [fynk](https://fynk.com) | Generate, update, and manage contracts from your own systems with a secure and scalable REST API | `apiKey` | Yes |
+| [Google Lens OCR](https://apify.com/getascraper/google-lens-ocr) | OCR for images, screenshots and scanned PDFs with language detection and optional translation | `apiKey` | Yes |
 | [Hexloom File](https://hexloomlabs.com/api/) | Merge PDFs and strip or inspect photo metadata (EXIF, GPS) with one HTTP call; files processed in memory, not stored | `apiKey` | Yes |
 | [Html2PDF](https://html2pdf.app/) | HTML/URL to PDF | `apiKey` | Unknown |
 | [HumanPen](https://api.humanpen.net/v1/docs.md) | Document-level humanize (DOCX/PPTX/TXT), condense (DOCX), citation format correction (12 styles), and translation (12 languages) | `apiKey` | Unknown |
