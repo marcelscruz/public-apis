@@ -1,5 +1,5 @@
 {
-"count": 2561,
+"count": 2562,
 "entries": [
     {
         "API": "11book",
@@ -14743,6 +14743,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://faxforagents.com",
+        "Category": "Phone"
+    },
+    {
+        "API": "Hasos",
+        "Description": "Make and receive WhatsApp voice calls from a business's existing WhatsApp number: number linking by QR code, browser dialer tokens, signed call webhooks, recordings and transcripts. REST API, OpenAPI spec and MCP server",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://hasos.com.br",
         "Category": "Phone"
     },
     {
