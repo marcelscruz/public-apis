@@ -1,5 +1,5 @@
 {
-"count": 2565,
+"count": 2566,
 "entries": [
     {
         "API": "11book",
@@ -10159,6 +10159,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://magicthegathering.io/",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "MCAPI",
+        "Description": "Live status, player history and connection diagnostics for Minecraft Java and Bedrock servers, plus PNG banners",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://mcapi.tr",
         "Category": "Games & Comics"
     },
     {
