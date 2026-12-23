@@ -748,6 +748,7 @@
 |---|---|---|---|
 | [ApexVerify](https://apexverify.com) | Verify emails, phone numbers, and addresses with real-time accuracy. Keep your contact data clean, compliant, and reliable with our all-in-one suite | `X-Mashape-Key` | No |
 | [API Adresse](https://adresse.data.gouv.fr/api-doc/adresse) | Official French address validation service | No | Unknown |
+| [B2B E-Invoice Compliance](https://einvoice-api.tryouraitools.com/claim) | Validate Peppol EN 16931 / XRechnung 3.0 XML, EU CBAM XML, 94-byte NACHA ACH, and Sec-GPC via REST and MCP (20 free calls/day, zero retention) | No | Yes |
 | [Brevo Suit](https://developers.brevo.com/) | Connection for brevo CRM suite | `apiKey` | Yes |
 | [CURPCheck](https://curpcheck.com) | Looks up a Mexican CURP in RENAPO and finds a CURP from personal data | `apiKey` | No |
 | [EU B2B Compliance](https://compliance.bltech.tech) | Validate French SIREN/SIRET, 31-country EU VAT, live VIES Art. 138, INSEE SIRENE, SEPA IBAN, and Factur-X PDF/A-3 & EN 16931 XML via REST, MCP and A2A | No | Yes |
