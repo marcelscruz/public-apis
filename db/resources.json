@@ -1,5 +1,5 @@
 {
-"count": 2580,
+"count": 2581,
 "entries": [
     {
         "API": "11book",
@@ -9591,6 +9591,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://coffee.alexflipnote.dev/",
+        "Category": "Food & Drink"
+    },
+    {
+        "API": "Deals",
+        "Description": "Current food and drink deals near a place at US restaurants and bars, with source links",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://dealsapi.dev",
         "Category": "Food & Drink"
     },
     {
