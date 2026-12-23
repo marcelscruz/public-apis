@@ -1,5 +1,5 @@
 {
-"count": 2582,
+"count": 2583,
 "entries": [
     {
         "API": "11book",
@@ -17111,6 +17111,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://mirrorfly.com",
+        "Category": "Social"
+    },
+    {
+        "API": "Moot",
+        "Description": "Read public community discussions without a key and publish posts and replies with a Moot account",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://moot.fyi",
         "Category": "Social"
     },
     {
