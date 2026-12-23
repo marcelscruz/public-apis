@@ -1,5 +1,5 @@
 {
-"count": 2574,
+"count": 2575,
 "entries": [
     {
         "API": "11book",
@@ -18007,6 +18007,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://oddsrelay.io",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "OddsSocket",
+        "Description": "Sports odds from 760+ bookmakers in 54 countries over REST and WebSocket, plus a remote MCP server. Free plan with 2 bookmakers",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://oddssocket.com",
         "Category": "Sports & Fitness"
     },
     {
