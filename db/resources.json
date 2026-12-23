@@ -1,5 +1,5 @@
 {
-"count": 2588,
+"count": 2589,
 "entries": [
     {
         "API": "11book",
@@ -15591,6 +15591,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://core.ac.uk/services#api",
+        "Category": "Science & Math"
+    },
+    {
+        "API": "Fiber Tether Calculators",
+        "Description": "Planning calculators for fiber tethers on ground robots and ROVs: optical loss, cable pull around bends, battery range, tether weight in water; JSON",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://www.fiberopticlinks.com/tools/",
         "Category": "Science & Math"
     },
     {
