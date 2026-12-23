@@ -1,5 +1,5 @@
 {
-"count": 2575,
+"count": 2576,
 "entries": [
     {
         "API": "11book",
@@ -535,6 +535,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://latentide.com",
+        "Category": "AI"
+    },
+    {
+        "API": "LightCanvas AI",
+        "Description": "Generate PNG images from text or a reference image, poll jobs and download transparent assets",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://lightcanvasai.com/",
         "Category": "AI"
     },
     {
