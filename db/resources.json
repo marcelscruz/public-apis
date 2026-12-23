@@ -1,5 +1,5 @@
 {
-"count": 2578,
+"count": 2579,
 "entries": [
     {
         "API": "11book",
@@ -9463,6 +9463,14 @@
         "Auth": "OAuth",
         "Cors": "yes",
         "Link": "https://developer.tradier.com",
+        "Category": "Finance"
+    },
+    {
+        "API": "Trading Agent Data",
+        "Description": "Company financial statements from official filings and registers in 14 markets, private companies included, for point-in-time queries. REST and MCP",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.tradingagentapp.com",
         "Category": "Finance"
     },
     {
