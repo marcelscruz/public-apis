@@ -1198,6 +1198,7 @@
 | [Sendfinery](https://sendfinery.com) | Check a domain's SPF, DKIM, DMARC and MX records, look up DNS and analyze email headers | No | Yes |
 | [Sendgrid](https://docs.sendgrid.com/api-reference/) | A cloud-based SMTP provider that allows you to send emails without having to maintain email servers | `apiKey` | Unknown |
 | [Sendinblue](https://developers.sendinblue.com/docs) | A service that provides solutions relating to marketing and/or transactional email and/or SMS | `apiKey` | Unknown |
+| [Sendly](https://sendly.now) | Transactional email and campaigns API with Resend, SendGrid and Postmark compatible send endpoints. Free plan: 5,000 emails a month | `apiKey` | No |
 | [SendRaven](https://sendraven.ai) | Email API for AI agents: send from your own domain, receive replies as threads, and cap or hold sends for approval per API key | `apiKey` | No |
 | [SimpleVerifier](https://simpleverifier.com) | Email verification API with a live SMTP mailbox check, catch-all grading and the mail server's reason on every result | `apiKey` | No |
 | [SMTP Senpai](https://en.mailsenpai.com/smtp-senpai/) | EU-hosted transactional email API and SMTP relay: DKIM on your domain, signed webhooks, delivery events | `apiKey` | No |
