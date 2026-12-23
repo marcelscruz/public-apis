@@ -683,6 +683,7 @@
 | [Pulse Verity](https://thepulse.markets/developers) | Signed crypto index prices, each checkable against a published public key; BTC, ETH and SOL samples need no key | `apiKey` | No |
 | [PunkPrice](https://punkprice.com) | CryptoPunks floor price since 2017 replayed from the marketplace contract, daily floors per trait and a valuation per punk | No | Yes |
 | [RealCryptoCap](https://realcryptocap.com/api) | Real crypto market cap without stables, wrapped or tokenized assets: native Top 500, coin lookup and market briefs (paid Pro/Ultra) | `apiKey` | Yes |
+| [Recupero Ariane](https://recupero.io) | Multi-chain blockchain forensics API and MCP: OFAC/EU/UKSL sanctions screening, phishing/ENS OSINT, bridge decoding, and STIX 2.1 export | `apiKey` | Yes |
 | [ReserveWatch](https://thereservewatch.com) | Public-ledger supply, holders, liquidity and issuer controls for gold, silver and other commodity tokens on XRPL, Solana, Stellar and Ethereum, per ledger | No | No |
 | [send21](https://send21.io) | Crypto pay links and API for people and AI agents: non-custodial BTC, Lightning, USDC, USDT, EURC, SOL and ETH payment requests | `apiKey` | No |
 | [Sharpe](https://sharpe.ai) | Crypto market data for funding, futures, options, arbitrage, narratives, and news | No | No |
