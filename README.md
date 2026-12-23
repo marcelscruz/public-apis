@@ -1274,6 +1274,7 @@
 |---|---|---|---|
 | [Eventbrite](https://www.eventbrite.com/platform/api/) | Find events | `OAuth` | Unknown |
 | [LONG Events](https://long.events) | Search events, schedules, artists and venues through REST or MCP. Free discovery, then pay per call over x402 or with an API key | `apiKey` | Yes |
+| [NY Latin Dance Directory](https://dance-directory.com/scene-report) | Upcoming salsa and bachata socials, classes, live-music nights and venues across NYC and Long Island as free JSON, CSV and ICS feeds (CC BY 4.0) | No | Yes |
 | [SeatGeek](https://platform.seatgeek.com/) | Search events, venues and performers | `apiKey` | Unknown |
 | [SF Tech Events](https://rynelabs.com/luma) | Upcoming San Francisco tech events from Luma as a free JSON feed, also available as an MCP server | No | Yes |
 | [The Local Swell](https://thelocalswell.com) | Live verified local events across 42 US & Gulf metros via keyless JSON, OpenAPI 3.1, spatial map API, RSS/ICS feeds and MCP | No | Yes |
