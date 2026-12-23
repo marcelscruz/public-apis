@@ -1,5 +1,5 @@
 {
-"count": 2569,
+"count": 2570,
 "entries": [
     {
         "API": "11book",
@@ -8399,6 +8399,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://long.events",
+        "Category": "Events"
+    },
+    {
+        "API": "NY Latin Dance Directory",
+        "Description": "Upcoming salsa and bachata socials, classes, live-music nights and venues across NYC and Long Island as free JSON, CSV and ICS feeds (CC BY 4.0)",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://dance-directory.com/scene-report",
         "Category": "Events"
     },
     {
