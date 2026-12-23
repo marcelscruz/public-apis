@@ -1,5 +1,5 @@
 {
-"count": 2572,
+"count": 2573,
 "entries": [
     {
         "API": "11book",
@@ -8727,6 +8727,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://app.dataquant.trade",
+        "Category": "Finance"
+    },
+    {
+        "API": "DepthFeed",
+        "Description": "Historical and live order-book depth for Polymarket and Kalshi prediction markets, with a free plan",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://depthfeed.com",
         "Category": "Finance"
     },
     {
