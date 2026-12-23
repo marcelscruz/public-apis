@@ -1,5 +1,5 @@
 {
-"count": 2570,
+"count": 2571,
 "entries": [
     {
         "API": "11book",
@@ -9039,6 +9039,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://kronos.seshat.markets",
+        "Category": "Finance"
+    },
+    {
+        "API": "LeadChange",
+        "Description": "US minimum wages by state and city, payroll tax rates, SUTA wage bases and paid-leave rates, each row with its official source and check date",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://leadchangegroup.com/data/api/",
         "Category": "Finance"
     },
     {
