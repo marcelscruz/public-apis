@@ -501,7 +501,6 @@
 | [Privatus Analytics](https://privatusanalytics.com) | Cookieless website analytics. Read visitors, pages, sources, goals and funnels for your sites | `apiKey` | Yes |
 | [Project Cost Estimator](https://projectcostestimator.com/api-docs) | Cost, timeline and complexity estimates for website, ecommerce and app projects | `apiKey` | Yes |
 | [Public Adjusters Directory](https://publicadjusters.fyi) | Public adjusters, so you can check a licence before you hire one | No | Yes |
-| [QuestionPunk](https://www.questionpunk.com) | Survey and AI interview platform: create, edit and publish surveys, read and export responses as JSON or CSV, and manage webhooks | `apiKey` | No |
 | [Real Data](https://realdatahq.com) | Technologies any website runs, with email provider, SPF and DMARC, plus CSV lists of every site that uses a given tool. REST API and MCP server | `apiKey` | Yes |
 | [Redash](https://redash.io/help/user-guide/integrations-and-api/api) | Access your queries and dashboards on Redash | `apiKey` | Yes |
 | [Renidly](https://renidly.com) | Resolve any B2B identityin milliseconds | `apiKey` | Yes |
@@ -2421,6 +2420,7 @@
 | [eBay](https://developer.ebay.com/) | Sell and Buy on eBay | `OAuth` | Unknown |
 | [Etsy](https://www.etsy.com/developers/documentation/getting_started/api_basics) | Manage shop and interact with listings | `OAuth` | Unknown |
 | [EZ Catalog](https://huggian.com/ez-catalog/) | Barcode lookup API (EAN-13, UPC-12, ISBN) across 87 product sources with normalized retail metadata | `apiKey` | Unknown |
+| [FindCheaperUAE](https://findcheaperuae.com) | Price comparison for the UAE: the same product across 94 online stores, with each price, condition, availability and check time | No | Yes |
 | [Flipkart Marketplace](https://seller.flipkart.com/api-docs/FMSAPI.html) | Product listing management, Order Fulfilment in the Flipkart Marketplace | `OAuth` | Yes |
 | [Fordeal](https://fordeal.ai) | Where a product is cheapest today in Czech and Slovak shops: product price, shipping, total, capture time and shop rating | No | No |
 | [InStockFetch](https://instockfetch.com/) | Target US store stock by ZIP, product search, prices, reviews and store data through REST and MCP | `apiKey` | No |
