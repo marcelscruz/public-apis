@@ -1,5 +1,5 @@
 {
-"count": 2579,
+"count": 2580,
 "entries": [
     {
         "API": "11book",
@@ -18183,6 +18183,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://sportsdataplatform.me/docs",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "SportsAPI",
+        "Description": "Live scores, lineups, statistics and history for 26 sports over REST and WebSocket; paid, with a 3-day trial of 100 requests",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://sportsapi.app",
         "Category": "Sports & Fitness"
     },
     {
