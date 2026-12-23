@@ -2810,6 +2810,7 @@
 | [transport.rest](https://transport.rest) | Community maintained, developer-friendly public transport API | No | Yes |
 | [Tripadvisor](https://developer-tripadvisor.com/home/) | Rating content for a hotel, restaurant, attraction or destination | `apiKey` | Unknown |
 | [Uber](https://developer.uber.com/products) | Uber ride requests and price estimation | `OAuth` | Yes |
+| [UYO eSIM](https://www.uyosim.com/en/tools/exit-ip-matrix) | Real-time 5G travel eSIM plans, local carriers, and international exit-IP routing across 180+ countries | No | Yes |
 | [Velib metropolis, Paris, France](https://www.velib-metropole.fr/donnees-open-data-gbfs-du-service-velib-metropole) | Velib Open Data API | No | No |
 | [Whentofly](https://whentofly.io) | Cheapest flight fares by month, weekend or trip length from any airport, with booking links, no key needed | No | Yes |
 
