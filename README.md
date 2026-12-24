@@ -351,7 +351,7 @@
 | [Picsart](https://picsart.io) | Image & video editing, generative AI, 100+ AI models via unified API | `apiKey` | Yes |
 | [Pika](https://pika.style/image-generation-api) | Image Generation API | `apiKey` | Yes |
 | [Sticker Shop](https://api.tasta.space/stickers) | Pop art on demand: comic bursts, speech balloons, rubber stamps and retro error windows with your own text, as SVG or PNG | No | Yes |
-| [Taste Engine](https://engine.tastelabs.com) | Extract a brand's colors, type and layout from its website, and search curated design references | `apiKey` | Yes |
+| [Taste Search](https://tastelabs.com/search) | Search curated websites, graphic design, slide decks and web app flows for design references | `apiKey` | Yes |
 | [The Color](https://www.thecolorapi.com/) | Swiss army knife for color | No | Unknown |
 | [Word Cloud](https://wordcloudapi.com/) | Easily create word clouds | `apiKey` | Unknown |
 | [xColors](https://github.com/cheatsnake/xColors-api) | Generate & convert colors | No | Yes |
