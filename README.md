@@ -1121,6 +1121,7 @@
 | [PDFBolt](https://pdfbolt.com/docs) | High-quality HTML to PDF conversion with templates and AI generation | `apiKey` | Yes |
 | [PDFCraft](https://pdfcraft.ai) | Layout-aware OCR API to convert scanned PDFs into Markdown or EPUB and translate PDF/EPUB books across 22 languages | `apiKey` | Unknown |
 | [PDFEndpoint](https://pdfendpoint.com) | HTML and URL to PDF API | `apiKey` | No |
+| [PDF Gate](https://pdf-gate.quynguyenbac.workers.dev) | Generate invoice, receipt, quote and certificate PDFs from JSON on Cloudflare Workers with pdf-lib; free watermarked preview | No | No |
 | [PDFGate](https://pdfgate.com/html-to-pdf-api) | HTML to PDF API with support for custom headers, footers, fillable form fields, and encryption | `apiKey` | Yes |
 | [PDFGeny](https://pdfgeny.com) | Generate PDFs from HTML, a URL or 40 document templates such as invoices and receipts; batches of 100, signed webhooks, 100 free documents | `apiKey` | No |
 | [PDFMint](https://pdf.mintapis.com) | HTML, Markdown or a URL to PDF, PNG or JPEG, plus PDF merging. The file comes back in the same response. Free for 10 documents/month | `apiKey` | No |
