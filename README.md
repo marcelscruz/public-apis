@@ -350,6 +350,7 @@
 | [Pic2svg](https://pic2svg.com/) | Trace raster images into SVG filled paths with a keyless JSON HTTP API; daily usage limits apply | No | No |
 | [Picsart](https://picsart.io) | Image & video editing, generative AI, 100+ AI models via unified API | `apiKey` | Yes |
 | [Pika](https://pika.style/image-generation-api) | Image Generation API | `apiKey` | Yes |
+| [Sketch Card Archive](https://sketch.cards) | Scans, artists and checklists of Topps Star Wars, Lord of the Rings and Indiana Jones sketch cards | No | Yes |
 | [Sticker Shop](https://api.tasta.space/stickers) | Pop art on demand: comic bursts, speech balloons, rubber stamps and retro error windows with your own text, as SVG or PNG | No | Yes |
 | [Taste Engine](https://engine.tastelabs.com) | Extract a brand's colors, type and layout from its website, and search curated design references | `apiKey` | Yes |
 | [The Color](https://www.thecolorapi.com/) | Swiss army knife for color | No | Unknown |
