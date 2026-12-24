@@ -1213,6 +1213,7 @@
 | [TempMailo](https://tempmailo.co/api/) | Create temporary receive-only email addresses and read the mail they get as JSON, for sign-up and end-to-end tests. Free tier, signed webhooks included | `apiKey` | No |
 | [Temporary and Disposable emails API](https://apyhub.com/utility/boomlify-temp-mail) | This API provides temporary & disposable email addresses | `apiKey` | Yes |
 | [Trueguard](https://trueguard.io) | Trueguard offers API for detecting temporary emails, free-tier abusers and automated bots | `apiKey` | No |
+| [ValidEmail](https://validemail.net) | Email verification API: checks if an address can receive mail and flags disposable and role addresses | `apiKey` | No |
 | [VeriBulk](https://veribulk.com) | Verify single emails or bulk lists (CSV, TSV, TXT, XLSX) with mailbox, MX, disposable, role and catch-all checks, filtered CSV results and signed webhooks | `apiKey` | No |
 | [Zyntra](https://docs.zyntra.app/) | Unlimited e-mail inboxes with API access. Catch OTPs, reset links, and sign-up emails in test flows | `apiKey` | Unknown |
 
