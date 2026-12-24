@@ -2925,6 +2925,7 @@
 | [ShortDramaKit](https://shortdramakit.com) | Short-drama metadata with quoted tasks and saved CSV/JSON exports. API key and prepaid credits required; coverage varies. | `apiKey` | No |
 | [Shotstack](https://shotstack.io/) | Cloud-based video editing API | `apiKey` | Unknown |
 | [Simkl](https://simkl.docs.apiary.io) | Movie, TV and Anime data | `apiKey` | Unknown |
+| [Snipri](https://www.snipri.com/features/video-clipping-api) | Turn long videos into captioned vertical clips, each with five scores and a written reason. Credit-based, free credits on signup | `apiKey` | No |
 | [South Park Quotes](https://github.com/Thatskat/southpark-quotes-api) | Get some quotes from South Park, mmkay! | No | Unknown |
 | [STAPI](https://stapi.co) | Information on all things Star Trek | No | Yes |
 | [Star Wars Databank](https://starwars-databank.vercel.app/) | Info and data from the Star Wars databank in the form of an API | No | Yes |
