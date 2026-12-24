@@ -843,6 +843,7 @@
 | [Citability](https://citability.ai) | AI visibility scoring for domains: ADP, llms.txt, Schema.org, MCP endpoints | No | Yes |
 | [Citrel Reader](https://reader.citrel.ai) | Turns any public web page, PDF or JavaScript app into clean Markdown with one GET. 20 free reads a day without a key, then prepaid credits | No | Yes |
 | [CleanMD](https://rapidapi.com/Swaraj--Gx_iIxN-/api/cleanmd-website-to-llm-markdown) | Extract clean LLM-ready Markdown, OpenGraph, JSON-LD, and llms.txt AI-readiness audits from any URL (100 free req/mo) | `apiKey` | Yes |
+| [CleanPage Edge API](https://cleanpage-landing.pages.dev) | Web-to-clean-Markdown, OpenGraph/JSON-LD metadata, tech-stack and contact-signal extraction on Cloudflare Workers with free sandbox and MCP server | `apiKey` | Yes |
 | [cloro](https://cloro.dev) | Google and Bing results with the AI Overview, and ChatGPT, Google AI Mode, Bing AI Mode, Gemini and Meta AI answers with their cited sources, by country | `apiKey` | Yes |
 | [Cloudflare Trace](https://github.com/fawazahmed0/cloudflare-trace-api) | Get IP Address, Timestamp, User Agent, Country Code, IATA, HTTP Version, TLS/SSL Version & More | No | Yes |
 | [Cohesivity](https://cohesivity.ai) | Headless infra for agents: Postgres, hosting, email, storage, LLMs and third-party APIs through one API, with no signup to start | `apiKey` | Yes |
