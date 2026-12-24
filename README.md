@@ -1819,6 +1819,7 @@
 | [Represent by Open North](https://represent.opennorth.ca/) | Find Canadian Government Representatives | No | Unknown |
 | [Site Plan Feed](https://siteplanfeed.com) | Daily US pre-permit commercial site plans, rezonings, planning board filings & construction stormwater NOIs across 20+ states via REST/OpenAPI and MCP | `apiKey` | No |
 | [SovSales Radar](https://sovereignsalesswarm.de) | German public procurement MCP server: 3 open tender matches without sign-in (/mcp/public) and full OAuth connector (/mcp) | No | Yes |
+| [Tenderline.uk](https://tenderline.uk/ai-assistant) | UK public procurement intelligence MCP server for Find a Tender and Contracts Finder notices | `OAuth` | Unknown |
 | [Travel Risk](https://travelriskapi.com) | Government travel advisories, disaster and conflict alerts and country risk scores, plus flights, airports and in-flight Wi-Fi | `apiKey` | Yes |
 | [UK Companies House](https://developer.company-information.service.gov.uk/) | UK Companies House Data from the UK government | `OAuth` | Unknown |
 | [USAspending.gov](https://api.usaspending.gov/) | US federal spending data | No | Unknown |
