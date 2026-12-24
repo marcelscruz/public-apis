@@ -1855,6 +1855,7 @@
 | [LAPIS](https://cov-spectrum.ethz.ch/public) | SARS-CoV-2 genomic sequences from public sources | No | Yes |
 | [Lexigram](https://docs.lexigram.io/) | NLP that extracts mentions of clinical concepts from text, gives access to clinical ontology | `apiKey` | Unknown |
 | [Longevity World Cup](https://longevityworldcup.com/swagger/index.html) | Public longevity athlete data, biological age calculators and rankings | No | Yes |
+| [Magent](https://magentlab.com) | 842 cited clinical calculators and ICD-10-CM, RxNorm & LOINC code lookup via REST/OpenAPI, MCP, and x402 ($0.005 USDC/call on Base) | No | Yes |
 | [Makeup](https://makeup-api.herokuapp.com/) | Makeup Information | No | Unknown |
 | [MemoryCareHomes](https://memorycarehomes.fyi) | Memory care homes, checkable against the public register | No | Yes |
 | [MyVaccination](https://documenter.getpostman.com/view/16605343/Tzm8GG7u) | Vaccination data for Malaysia | No | Unknown |
