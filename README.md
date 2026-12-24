@@ -227,6 +227,7 @@
 | [WaveSpeedAI](https://wavespeed.ai) | Generate images, video and audio from 900+ open and commercial models (FLUX, Seedream, Kling, Wan) through one async REST API | `apiKey` | Yes |
 | [WolframAlpha](https://products.wolframalpha.com/api/) | Provides specific answers to questions using data and algorithms | `apiKey` | Unknown |
 | [XiuRouter](https://router.xiu.ai/) | Route requests to leading AI models through one API with native OpenAI, Anthropic, and Gemini protocols | `apiKey` | Yes |
+| [ZoneIA](https://zoneia.fr) | Search a French-language directory of AI tools, prompts, articles and glossary terms as read-only JSON, 60 requests per minute | No | No |
 
 **[⬆ Back to Index](#index)**
 | [_done](https://underscoredone.com/) | Actions for AI. Real-world tasks your agent can't do alone. | No | Unknown |
