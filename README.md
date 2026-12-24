@@ -2757,6 +2757,7 @@
 | [Community Transit](https://github.com/transitland/transitland-datastore/blob/master/README.md#api-endpoints) | Transitland API | No | Unknown |
 | [CTS](https://api.cts-strasbourg.eu/) | CTS Realtime API | `apiKey` | Yes |
 | [DOT Verdict](https://dotverdict.com) | US FMCSA USDOT and MC carrier authority, active BMC-91X insurance filings, OSHA citations and USCG vessel lookups | No | Yes |
+| [EVStationData](https://evstationdata.com) | Public EV charging stations in Europe, North America and beyond, with plugs, power, prices and live availability where reported | `apiKey` | Yes |
 | [facha](https://docs.api.facha.dev/) | Aircraft Tracking, AIS Ship Tracking, Temporary Email Detection, IP GeoLocation, Package Tracking | No | Unknown |
 | [Flight Fare Search](https://rapidapi.com/farish978/api/flight-fare-search) | Search for realtime flight fares across destinations | `apiKey` | Yes |
 | [FlightByte](https://flightbyte.dev) | Flight status by flight number and date, with signed webhooks for delays, gate changes, departures, arrivals and cancellations | `apiKey` | Yes |
