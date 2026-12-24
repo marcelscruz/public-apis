@@ -2655,7 +2655,7 @@
 | [Table Tennis API](https://tabletennis-api.com) | The best table tennis API, including stats, predictions, rankings (also ELO), odds, live scores, point by point. Table Tennis websocket also available | `apiKey` | Yes |
 | [Table Tennis Data](https://tabletennisdata.dev) | Table tennis results since 2020, live scores, points, player stats, head to head and bookmaker odds for six leagues, with a free key for today's matches | `apiKey` | No |
 | [Tennis API](https://tennis-api.com) | Premium tennis API with free plan also available. Tennis stats, predictions, odds, live scores, point by point. Tennis websocket also available. | `apiKey` | Yes |
-| [TheRundown](https://therundown.io) | Sports data API: odds from 25+ books, scores, stats and play-by-play, free plan with no card | `apiKey` | Yes |
+| [TheRundown](https://therundown.io) | Sports data API: odds from 30+ books, scores, stats and play-by-play, free plan with no card | `apiKey` | Yes |
 | [TheSportsDB](https://www.thesportsdb.com/api.php) | Crowd-Sourced Sports Data and Artwork | `apiKey` | Yes |
 | [TipsAudit](https://tipsaudit.com/api) | Football fair odds (bookmaker margin removed) and bookmaker margin index | No | Yes |
 | [Tredict](https://www.tredict.com/blog/oauth_docs/) | Get and set activities, health data and more | `OAuth` | Unknown |
