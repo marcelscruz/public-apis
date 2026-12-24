@@ -1,5 +1,5 @@
 {
-"count": 2590,
+"count": 2591,
 "entries": [
     {
         "API": "11book",
@@ -15871,6 +15871,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://breach.house",
+        "Category": "Security"
+    },
+    {
+        "API": "BreachRate",
+        "Description": "Passive external cyber-risk rating API scoring public domains across TLS, headers, and email auth",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://breachrate.com/openapi.json",
         "Category": "Security"
     },
     {
