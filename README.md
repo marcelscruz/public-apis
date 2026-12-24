@@ -1386,6 +1386,7 @@
 | [Operating Raise Feed](https://operatingraisefeed.com) | Daily US SEC EDGAR Form D operating-company equity & debt raises with pooled funds, hedge funds, and SPVs stripped via REST/OpenAPI and MCP | `apiKey` | No |
 | [outcometick](https://outcometick.com) | Historical tick data for Polymarket, Predict.fun and Kalshi crypto Up/Down markets: settlement feeds, order books, strikes and outcomes | `apiKey` | No |
 | [ParityVend](https://www.ambeteco.com/ParityVend/) | Globalize your business by auto-adapting pricing for each visitor with Purchasing Power Parity | `apiKey` | Yes |
+| [Payzum](https://payzum.com) | Non-custodial, crypto-only payment gateway REST API: payments, invoices, hosted checkout, signed webhooks (IPN), mass payouts, accounting export and x402 pay-per-call | `apiKey` | Yes |
 | [pdata](https://pdata.world) | Prediction-market prices, 24h volume, price history and resolved results from Polymarket, Kalshi and 12 more venues in one schema | No | Yes |
 | [Plaid](https://plaid.com/) | Connect with user's bank accounts and access transaction data | `apiKey` | Unknown |
 | [Polygon](https://polygon.io/) | Historical stock market data | `apiKey` | Unknown |
