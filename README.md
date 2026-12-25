@@ -2105,6 +2105,7 @@
 | [Who Sponsors](https://whosponsors.org) | Which brands sponsor which YouTube channels, with the moment of each ad (non-commercial use) | No | Yes |
 | [Wikidata](https://www.wikidata.org/w/api.php) | Collaboratively edited knowledge base operated by the Wikimedia Foundation | `OAuth` | Unknown |
 | [Wikipedia](https://www.mediawiki.org/wiki/API:Main_page) | Mediawiki Encyclopedia | No | Unknown |
+| [WikiVectors](https://wikivectors.com) | Hourly-fresh English Wikipedia search, cited answers, infobox facts, tables and change feed with revision permalinks (CC BY-SA 4.0); REST and MCP | `apiKey` | Yes |
 | [Yelp](https://www.yelp.com/developers) | Find Local Business | `OAuth` | Unknown |
 | [Zornade](https://zornade.com) | Italian cadastral parcels, addresses, geocoding, OMI valuations and risk data API | `apiKey` | Yes |
 
