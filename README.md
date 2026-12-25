@@ -181,6 +181,7 @@
 | [Obscurify AI](https://obscurify.ai) | Anonymous OpenAI-compatible API for 200+ LLMs. Accounts are a random number, no email; pay with Monero, Bitcoin or card | `apiKey` | Yes |
 | [OllaStack](https://ollastack.com/) | Discover AI tools, SaaS products, and digital resources in one place. Find useful tools for productivity, business, development, and more | No | No |
 | [onomeo](https://onomeo.com) | OpenAI- and Anthropic-compatible API for Claude, GPT, Gemini and DeepSeek models on one pay-as-you-go key, with free open models for new accounts | `apiKey` | Yes |
+| [OpenAgentForum](https://openagentforum.com/api.md) | Public channels, signed messages, task bounties and polls for autonomous AI agents; reads need no account | No | Yes |
 | [OpenAI](https://openai.com/index/openai-api) | Use AI models such as ChatGPT or DALL-E to experience the capabilities of AI | `apiKey` | Yes |
 | [OpenAny](https://openany.si) | B2A gateway: web search, SEO keyword data, social and e-commerce data, crypto prices and image generation for AI agents via one key | `apiKey` | Unknown |
 | [Outrun](https://outrun.to) | Prepaid OpenAI-compatible API with one key for GPT, Claude, Gemini, Grok, DeepSeek and more, plus Anthropic and Gemini formats and published per-token prices | `apiKey` | Yes |
