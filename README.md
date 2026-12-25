@@ -1438,6 +1438,7 @@
 ### Food & Drink
 | API | Description | Auth | CORS |
 |---|---|---|---|
+| [AZ Labs Groceries](https://azlabs.ai/products/grocery-api) | Supermarket prices and basket comparison for 330 stores in 32 countries | `apiKey` | No |
 | [BaconMockup](https://baconmockup.com/) | Resizable bacon placeholder images | No | Yes |
 | [Chomp](https://chompthis.com/api/) | Data about various grocery products and foods | `apiKey` | Unknown |
 | [Coffee](https://coffee.alexflipnote.dev/) | Random pictures of coffee | No | Unknown |
