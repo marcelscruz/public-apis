@@ -2053,6 +2053,7 @@
 | [Edgepedia](https://www.edgepedia.org/) | Search and read Edgepedia, a free and growing encyclopedia with citations. No key. | No | Yes |
 | [ek litre](https://eklitre.pk/data/#h-api) | Pakistan's petrol, diesel and kerosene prices since 2006, with OGRA's line-by-line price build-up | No | Yes |
 | [Enigma Public](https://developers.enigma.com/docs) | Broadest collection of public data | `apiKey` | Yes |
+| [Every Program](https://everyprogram.com) | Study programmes in 22 countries: fees, deadlines and entry requirements, each with its official source page and check date | No | Yes |
 | [FAIR Appraisers](https://fairappraisers.org) | Read-only directory of 6,400+ U.S. art, antique and personal-property appraiser profiles, plus CC BY 4.0 fee benchmarks | No | No |
 | [FarOut](https://farout.now) | Verified 2027 multi-day expedition prices, permit cutoffs, operator comparisons and evacuation rules (CC BY 4.0 REST + MCP) | No | Yes |
 | [French Address Search](https://geo.api.gouv.fr/adresse) | Address search via the French Government | No | Unknown |
