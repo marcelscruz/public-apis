@@ -1923,6 +1923,7 @@
 | [Openpath](https://openpath.sh) | Live jobs from employers' own job boards in Austin, TX and remote, with pay and Apply links | `apiKey` | No |
 | [openradar](https://openradar.fun/docs) | Open feed of job vacancies and freelance orders; documented no-key REST API (endpoints, parameters, responses), OpenAPI 3.1, RSS and MCP | No | Yes |
 | [Parlel](https://parlel.com/search.md) | Open jobs, hiring companies and public profiles from an AI-native professional network | No | Yes |
+| [Plainsheaf Europe Jobs](https://plainsheaf.com/jobs-api/) | Open jobs from career sites of employers hiring in Europe, on 13 hiring systems (Personio, Teamtailor, d.vinci...). Paid: $2 per 1,000 jobs | `apiKey` | Yes |
 | [Reed](https://www.reed.co.uk/developers) | Job board aggregator | `apiKey` | Unknown |
 | [Reqbeat](https://reqbeat.com) | Hiring signals: search job postings by role and geo, subscribe to companies, and receive new reqs via webhook | `apiKey` | Unknown |
 | [SignalBeam Careers Directory](https://hiring.signalbeam.dev/) | Find public employer careers pages by company domain and identify the job board provider | No | Yes |
