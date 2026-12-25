@@ -2563,6 +2563,7 @@
 | [xdataapi.io](https://xdataapi.io) | Read-only public X (Twitter) data: profiles, tweets, threads, followers and search with x.com operators, plus a hosted MCP server. Not affiliated with X Corp | `apiKey` | No |
 | [XFeed](https://xfeedapi.com/) | Search public X (Twitter) posts and read list timelines via REST or hosted MCP. Fetch thread context and Spaces metadata via REST | `apiKey` | Yes |
 | [Xquik API](https://xquik.com) | Search X posts, profiles, followers, trends, and communities through 128 REST operations, MCP, webhooks, SDKs, and exports. Not affiliated with X Corp | `apiKey` | Unknown |
+| [XTikAPI](https://xtikapi.com) | Read-only public posts, comments, profiles, creator metrics and daily trends across 21 Chinese and global social platforms, pay per call | `apiKey` | No |
 | [Zernio](https://zernio.com) | One API to post on 11 social networks, answer DMs and comments, run ads on 12 networks, send WhatsApp and SMS, and read analytics | `apiKey` | Yes |
 | [Zoom](https://developers.zoom.us/docs/api) | Video communication, web conferencing, chat, and webinars | `OAuth` | Unknown |
 | [Zumpo](https://zumpo.io) | Schedule social posts, read inbox replies and check delivery results per connected account | `apiKey` | No |
