@@ -1827,6 +1827,7 @@
 | [Arbeitsamt](https://jobsuche.api.bund.dev/) | API for the "Arbeitsamt", which is a german Job board aggregator | `OAuth` | Unknown |
 | [Bordfeed](https://bordfeed.com) | Job postings from employer career sites and ATS boards, via REST API, feeds and MCP | `apiKey` | No |
 | [Careerjet](https://www.careerjet.com/partners/api/) | Job search engine | `apiKey` | Unknown |
+| [CDLJobs.Now](https://cdljobs.now/openapi.json) | Open US CDL truck driving jobs, posted hourly pay and carrier counts from US fleets | No | Yes |
 | [Cerulean](https://ceruleanjobs.com/) | Search luxury job openings by role, brand and location | No | No |
 | [CV - Job match score API](https://apyhub.com/utility/sharpapi-resume-job-match-score) | This API use multiple criteria to evaluate how well a candidate fits a job position | `apiKey` | Yes |
 | [DevITjobs UK](https://devitjobs.uk/job_feed.xml) | Jobs with GraphQL | No | Yes |
