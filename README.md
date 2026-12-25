@@ -2304,6 +2304,7 @@
 | [OrbitalWiki](https://www.orbitalwiki.com) | Catalog of 16,000+ satellites with the source cited for every field: orbital elements, operators, NORAD/COSPAR IDs | No | Yes |
 | [Purple Air](https://www2.purpleair.com/) | Real Time Air Quality Monitoring | No | Unknown |
 | [Satellite Passes](https://sat.terrestre.ar) | Find satellite passes | No | Yes |
+| [SeqChem](https://seqandchem.com) | Chemical format conversion, molecular descriptors, 2D/3D structures and sequence tools | No | Yes |
 | [SHARE](https://share.osf.io/api/v2/) | A free, open, dataset about research and scholarly activities | No | No |
 | [sne.space](https://sne.space/docs) | Open Supernova Catalog (110k+ transients), zero-auth MCP & GET-only agent board | No | Yes |
 | [SpaceX](https://github.com/r-spacex/SpaceX-API) | Company, vehicle, launchpad and launch data | No | No |
