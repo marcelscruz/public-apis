@@ -2774,6 +2774,7 @@
 | [Ktemia](https://www.ktemia.com/) | Flight, hotel and car rental prices from 100+ airlines and booking sites in one API, with each seller's booking link. Free tier | `apiKey` | No |
 | [Land Transport Authority DataMall, Singapore](https://datamall.lta.gov.sg/content/dam/datamall/datasets/LTA_DataMall_API_User_Guide.pdf) | Singapore transport information | `apiKey` | Unknown |
 | [Metro Lisboa](https://app.metrolisboa.pt/status/getLinhas.php) | Delays in subway lines | No | No |
+| [MileArc](https://flightmilecalculator.com) | WGS-84 flight distance, ICAO CO2 proxy, EU261 bands, and 4,080+ airports JSON API | No | Yes |
 | [MTA](https://api.mta.info/#/subwayRealTimeFeeds) | MTA Subway Realtime Feeds | No | No |
 | [Navitia](https://doc.navitia.io/) | The open API for building cool stuff with transport data | `apiKey` | Unknown |
 | [Open Charge Map](https://openchargemap.org/site/develop/api) | Global public registry of electric vehicle charging locations | `apiKey` | Yes |
