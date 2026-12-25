@@ -946,6 +946,7 @@
 | [NoctHost](https://nocthost.com) | Create and manage hourly-billed cloud servers on Hetzner, Vultr, DigitalOcean, Linode and OVHcloud from one prepaid balance | `apiKey` | No |
 | [NoneCap](https://nonecap.com) | hCaptcha solver API: submit a sitekey and page URL, get back a valid hCaptcha token. Supports regular, invisible and enterprise sitekeys | `apiKey` | Yes |
 | [npm Registry](https://github.com/npm/registry/blob/master/docs/REGISTRY-API.md) | Query information about your favorite Node.js libraries programmatically | No | Unknown |
+| [Observatory](https://observatory.md) | Daily download history since October 2020, versions and categories for every Obsidian community plugin, as JSON and Markdown files | No | Yes |
 | [Olostep](https://www.olostep.com) | AI-native web search, scraping, and crawling API that delivers clean, structured, real-time web data. Used by top AI companies | `apiKey` | Yes |
 | [OneSignal](https://documentation.onesignal.com/reference/rest-api-overview) | Self-serve customer engagement solution for Push Notifications, Email, SMS & In-App | `apiKey` | Unknown |
 | [Open Page Rank](https://www.domcop.com/openpagerank/) | API for calculating and comparing metrics of different websites using Page Rank algorithm | `apiKey` | Unknown |
