@@ -1495,6 +1495,7 @@
 | [Comic Vine](https://comicvine.gamespot.com/api/documentation) | Comics | No | Unknown |
 | [Crafatar](https://crafatar.com) | API for Minecraft skins and faces | No | Yes |
 | [Cross Universe](https://crossuniverse.psychpsyo.com/apiDocs.html) | Cross Universe Card Data | No | Yes |
+| [CryptoPromos](https://cryptopromos.live) | Active promotions at crypto casinos, updated daily | No | Yes |
 | [CSGO](https://bymykel.github.io/CSGO-API/) | An unofficial JSON API for Counter-Strike: Global Offensive | No | No |
 | [Deck of Cards](https://deckofcardsapi.com/) | Deck of Cards | No | Unknown |
 | [Deckodex](https://deckodex.com/developers) | Free trading card game database, sets and tournament meta for Gundam Card Game, Cyberpunk TCG and Naruto Card Game (OpenAPI 3.1) | No | Yes |
