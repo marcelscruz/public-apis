@@ -2820,6 +2820,7 @@
 | [Transport for Vancouver, Canada](https://developer.translink.ca/) | TransLink | `OAuth` | Unknown |
 | [Transport for Washington, US](https://developer.wmata.com/) | Washington Metro transport API | `OAuth` | Unknown |
 | [transport.rest](https://transport.rest) | Community maintained, developer-friendly public transport API | No | Yes |
+| [TravelKit.dev](https://travelkit.dev) | Open travel API/MCP catalog (147 MCPs, 140 APIs) and 9 keyless stateful travel API mock sandboxes | No | Yes |
 | [Tripadvisor](https://developer-tripadvisor.com/home/) | Rating content for a hotel, restaurant, attraction or destination | `apiKey` | Unknown |
 | [Uber](https://developer.uber.com/products) | Uber ride requests and price estimation | `OAuth` | Yes |
 | [Velib metropolis, Paris, France](https://www.velib-metropole.fr/donnees-open-data-gbfs-du-service-velib-metropole) | Velib Open Data API | No | No |
