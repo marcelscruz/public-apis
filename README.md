@@ -1615,6 +1615,7 @@
 | [Country](https://country.is/) | Get your visitor's country from their IP | No | Yes |
 | [CountryStateCity](https://countrystatecity.in/) | World countries, states, regions, provinces, cities & towns in JSON, SQL, XML, YAML, & CSV format | `apiKey` | Yes |
 | [Ducks Unlimited](https://gis.ducks.org/datasets/du-university-chapters/api) | API explorer that gives a query URL with a JSON response of locations and cities | No | No |
+| [FloodCheck](https://floodcheck.us) | US FEMA flood zones, BFE freeboard, NOAA SLOSH storm surge, evacuation zones, and CRS discounts | `apiKey` | Yes |
 | [FreeGeoIP](https://freegeoip.app/) | Free geo ip information, no registration required. 15k/hour rate limit | No | Yes |
 | [G Maps Crawl](https://gmapscrawl.com/) | Search public Google Maps business listings by keyword and location. | `apiKey` | No |
 | [GeoApi](https://api.gouv.fr/api/geoapi.html) | French geographical data | No | Unknown |
