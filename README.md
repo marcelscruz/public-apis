@@ -657,6 +657,7 @@
 | [Gemini](https://docs.gemini.com/rest-api/) | Cryptocurrencies Exchange | No | Unknown |
 | [Huobi](https://huobiapi.github.io/docs/spot/v1/en/) | Seychelles based cryptocurrency exchange | `apiKey` | Unknown |
 | [Hydromancer](https://hydromancer.xyz/data-streaming) | Real-time Hyperliquid WebSocket, L2/L4 order book, liquidation, and historical S3 market data API | `apiKey` | No |
+| [Hyperdash Trading](https://hyperdash.com/products/trade/api) | Hyperliquid trading API that lets AI agents or your own code open and close positions, set take profits and stop losses, and run TWAP, Swarm and Iceberg orders | `apiKey` | No |
 | [Indodax](https://github.com/btcid/indodax-official-api-docs) | Trade your Bitcoin and other assets with rupiah | `apiKey` | Unknown |
 | [INFURA Ethereum](https://www.infura.io/product/ethereum) | Interaction with the Ethereum mainnet and several testnets | `apiKey` | Yes |
 | [Kraken](https://docs.kraken.com/rest/) | Cryptocurrencies Exchange | `apiKey` | Unknown |
