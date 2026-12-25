@@ -2623,6 +2623,7 @@
 | [NFLMeta](https://nflmeta.org) | Live NFL scores, play-by-play, historical player statistics, rosters and injury reports | `apiKey` | No |
 | [NHL Records and Stats](https://gitlab.com/dword4/nhlapi) | NHL historical data and statistics | No | Unknown |
 | [NovigAPI](https://novigapi.com) | Unofficial read-only Novig exchange prices with intraday line history and no-vig fair prices | `apiKey` | No |
+| [OddiseusWire](https://oddiwire.com) | Esports odds for League of Legends, CS2, Dota 2, Valorant and more, live and pre-match, with no-vig probabilities; free plan | `apiKey` | No |
 | [Odds-API.io](https://odds-api.io) | Pre-match and live betting odds from 500+ bookmakers across 37 sports over REST and WebSocket | `apiKey` | Yes |
 | [Oddsmagnet](https://oddsmagnet.com/oddsdata) | Odds history from multiple UK bookmakers | No | Yes |
 | [OddsRelay](https://oddsrelay.io) | Bookmaker odds for the UK & Ireland and more regions, with UK exchange lay prices | `apiKey` | No |
