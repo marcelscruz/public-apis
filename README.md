@@ -1698,6 +1698,7 @@
 | [US ZipCode](https://www.smarty.com/docs/cloud/us-zipcode-api) | Validate and append data for any US ZipCode | `apiKey` | Yes |
 | [Utah AGRC](https://api.mapserv.utah.gov) | Utah Web API for geocoding Utah addresses | `apiKey` | Unknown |
 | [ViaCep](https://viacep.com.br) | Brazil RESTful zip codes API | No | Unknown |
+| [VPN Proxy Checker IP Lookup](https://vpnproxychecker.com/ip-lookup-api) | Country, ASN, network type, cloud provider and Tor exit status for any IPv4 or IPv6 address, from open data | No | Yes |
 | [VPNDetection](https://vpndetection.io) | VPN, Tor and relay detection for any IP address, with country and ASN; proxy and hosting flags on paid plans | No | Yes |
 | [What Is My IP by RahaKit](https://rahakit.com/what-is-my-ip/) | Free IP geolocation API: public IPv4/IPv6, country, city, coordinates, timezone, ASN and ISP for the caller | No | Yes |
 | [What3Words](https://what3words.com) | Three words as rememberable and unique coordinates worldwide | `apiKey` | Unknown |
