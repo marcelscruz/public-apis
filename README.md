@@ -1015,6 +1015,7 @@
 | [SqueezyBridge](https://tools.intellifin.org/squeezy-bridge) | Drop-in Lemon Squeezy /v1/licenses/{activate,validate,deactivate} compatibility API backed by Stripe webhooks, with a keyless curl demo sandbox | `apiKey` | Yes |
 | [StackExchange](https://api.stackexchange.com/) | Q&A forum for developers | `OAuth` | Unknown |
 | [Statically](https://statically.io/) | A free CDN for developers | No | Yes |
+| [StaticBox](https://staticbox.co) | Real Chrome for AI agents and scripts on a US home IP, with REST, Playwright CDP and a remote MCP server. Keeps your logins. 7 days free, then $5 a month | `apiKey` | No |
 | [String Web Access](https://usestring.ai) | Search the web, fetch any URL and map a site as clean, LLM-ready Markdown. | `apiKey` | No |
 | [Supadata](https://supadata.ai) | Scrape YouTube, web, and files into text. Get AI-ready, clean data for your next project. | `apiKey` | Yes |
 | [Supportivekoala](https://developers.supportivekoala.com/) | Autogenerate images with template | `apiKey` | Yes |
