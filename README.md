@@ -940,6 +940,7 @@
 | [MY IP](https://www.myip.com/api-docs/) | Get IP address information | No | Unknown |
 | [MySQL Visual EXPLAIN](https://api.mysqlexplain.com/) | Transform MySQL EXPLAIN output to interactive graphs | No | Yes |
 | [Nationalize.io](https://nationalize.io) | Estimate the nationality of a first name | No | Yes |
+| [Neckrez](https://neckrez.tech) | Create and manage cloud VPS, GPU and bare metal servers billed hourly from a balance topped up with cryptocurrency | `apiKey` | No |
 | [Neon](https://neon.com) | Serverless PostgreSQL with a REST API to manage projects, branches and run SQL over HTTP | `apiKey` | Yes |
 | [Netlify](https://docs.netlify.com/api/get-started/) | Netlify is a hosting service for the programmable web | `OAuth` | Unknown |
 | [NetworkCalc](https://networkcalc.com/api/docs) | Network calculators, including subnets, DNS, binary, and security tools | No | Yes |
