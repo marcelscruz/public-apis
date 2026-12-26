@@ -1,5 +1,5 @@
 {
-"count": 2591,
+"count": 2592,
 "entries": [
     {
         "API": "11book",
@@ -2719,6 +2719,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.mailjet.com/",
+        "Category": "Business"
+    },
+    {
+        "API": "Mailman",
+        "Description": "Send US letters, Certified Mail and postcards from code or an AI agent over REST or MCP. Drafts need no key; a person approves and pays per piece",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://mailmanapi.com",
         "Category": "Business"
     },
     {
