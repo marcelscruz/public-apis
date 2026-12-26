@@ -2767,6 +2767,7 @@
 | [GraphHopper](https://docs.graphhopper.com/) | A-to-B routing with turn-by-turn instructions | `apiKey` | Unknown |
 | [Icelandic APIs](https://docs.apis.is/) | Open APIs that deliver services in or regarding Iceland | No | Unknown |
 | [Ignav](https://ignav.com) | Live one-way, round-trip, multi-city, and cheapest-date flight prices, airport lookup, and booking links | `apiKey` | No |
+| [Italy Fuel Prices](https://rapidapi.com/bianchiniluka/api/italy-fuel-prices-api) | Daily petrol, diesel, LPG and methane prices per gas station in Italy from official MIMIT open data, with nearby search. Free tier | `apiKey` | Unknown |
 | [Izi](https://api-docs.izi.travel/) | Audio guide for travellers | `apiKey` | Unknown |
 | [K-AgentPay](https://k-agentpay.com/) | Korea travel live data in English/Japanese/Korean: Seoul subway arrivals, Incheon Airport wait times, Seoul crowds and weather, K-pop concerts | `apiKey` | Yes |
 | [Kardinal](https://kardinal.ai/) | Route optimization API for delivery fleets: multi-vehicle routing with time windows and vehicle capacities, self-serve with a free tier | `apiKey` | Yes |
