@@ -2422,6 +2422,7 @@
 | [Comps](https://swanum.com/comps) | What items actually sold for on Vinted in 7 countries: sales count, price range, median and time to sell | `apiKey` | No |
 | [CompsAPI](https://compsapi.com) | Sold eBay listings with 3 years of price history, plus sold prices from 12 more marketplaces | `apiKey` | Yes |
 | [CosmeScan](https://cosmescan.com/api-docs/) | Decode cosmetic & perfume batch codes and search 2,375 beauty brands | No | Yes |
+| [Crossly](https://crossly.net) | List an item once to eBay, Poshmark, Mercari, Depop and Etsy; manage inventory, orders and offers | `apiKey` | Yes |
 | [DeX](https://dex.sy) | Syrian online store builder: manage products, variants, stock, categories and orders of a DeX store via REST API and webhooks | `apiKey` | No |
 | [Digi-Key](https://www.digikey.com/en/resources/api-solutions) | Retrieve price and inventory of electronic components as well as place orders | `OAuth` | Unknown |
 | [Dropify](https://dropify.cloud/) | Restocks, new drops and stock at official artist and brand merch stores | `apiKey` | No |
