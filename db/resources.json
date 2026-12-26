@@ -1,5 +1,5 @@
 {
-"count": 2606,
+"count": 2607,
 "entries": [
     {
         "API": "11book",
@@ -19095,6 +19095,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://dotverdict.com",
+        "Category": "Transportation"
+    },
+    {
+        "API": "EVStationData",
+        "Description": "Public EV charging stations in Europe, North America and beyond, with plugs, power, prices and live availability where reported",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://evstationdata.com",
         "Category": "Transportation"
     },
     {
