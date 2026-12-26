@@ -1,5 +1,5 @@
 {
-"count": 2595,
+"count": 2596,
 "entries": [
     {
         "API": "11book",
@@ -13871,6 +13871,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://rapidapi.com/machaao-inc-machaao-inc-default/api/newsx/",
+        "Category": "News"
+    },
+    {
+        "API": "PipFeed",
+        "Description": "Send an article URL, get title, full text, Markdown, summary and sentiment score as JSON",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://pipfeed.com",
         "Category": "News"
     },
     {
