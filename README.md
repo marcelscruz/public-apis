@@ -346,6 +346,7 @@
 | [Mockupanda](https://www.mockupanda.com/mockup-api) | Put artwork into realistic mockups: framed wall art and posters in rooms, tees, hoodies, mugs and tote bags. Your own templates work too | `apiKey` | No |
 | [Noun Project](https://api.thenounproject.com/index.html) | Icons | `OAuth` | Unknown |
 | [OG Stamp](https://ogstamp.com) | Open Graph and social card PNGs from a title or a page URL. One-time credits, no subscription | `apiKey` | Yes |
+| [Paint Color HQ](https://www.paintcolorhq.com) | Look up paint colors by name or number, or get the closest matches to any hex across 13 brands, ranked by CIEDE2000. No key | No | Yes |
 | [PHP-Noise](https://php-noise.com/) | Noise Background Image Generator | No | Yes |
 | [Pic2svg](https://pic2svg.com/) | Trace raster images into SVG filled paths with a keyless JSON HTTP API; daily usage limits apply | No | No |
 | [Picsart](https://picsart.io) | Image & video editing, generative AI, 100+ AI models via unified API | `apiKey` | Yes |
