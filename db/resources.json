@@ -1,5 +1,5 @@
 {
-"count": 2599,
+"count": 2600,
 "entries": [
     {
         "API": "11book",
@@ -9255,6 +9255,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.ambeteco.com/ParityVend/",
+        "Category": "Finance"
+    },
+    {
+        "API": "Payzum",
+        "Description": "Non-custodial, crypto-only payment gateway REST API: payments, invoices, hosted checkout, signed webhooks (IPN), mass payouts, accounting export and x402 pay-per-call",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://payzum.com",
         "Category": "Finance"
     },
     {
