@@ -2860,6 +2860,7 @@
 | [Census EV](https://censusev.com/api/v1) | Electric and plug-in hybrid cars for sale in the US, with price, mileage, range and price history | No | Yes |
 | [Evita Amenzi](https://github.com/gondas33/evita-amenzi-api) | Romanian vehicle data by license plate: VIN, make, model and engine, plus RCA insurance, ITP inspection and road vignette expiry dates | `apiKey` | Yes |
 | [GetFreeCarCheck](https://getfreecarcheck.co.uk/developers) | UK car reliability, MOT history, mileage, recalls, ULEZ and car tax | `apiKey` | Yes |
+| [HDASHER Filter Cross-Reference](https://www.dasherfilter.com/developers/) | Passenger-car cabin, air and oil filter OE numbers, dimensions and MANN/MAHLE/BOSCH cross-references | No | Yes |
 | [Helipaddy sites](https://helipaddy.com/api/) | Helicopter and passenger drone landing site directory, Helipaddy data and much more | `apiKey` | Unknown |
 | [Karoto](https://karoto.fr/data) | Used car valuations, de-duplicated listings, import costs and market data for France and Germany | `apiKey` | No |
 | [Kelley Blue Book](https://developer.kbb.com/#!/data/1-Default) | Vehicle info, pricing, configuration, plus much more | `apiKey` | No |
