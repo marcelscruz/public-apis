@@ -487,6 +487,7 @@
 | [Logo.dev](https://www.logo.dev) | Automated company logo API that updates daily. Transform any domain or company name into verified logos. | `apiKey` | Yes |
 | [logoapi.sh](https://logoapi.sh) | Company logo as SVG by domain, with name search and white, black, grey and dark variants. No key or signup. Free for 1M requests a month per site | No | Yes |
 | [LogoKit](https://docs.logokit.com) | Logo API for brands, stocks, and cryptocurrencies | `apiKey` | Unknown |
+| [Logiover](https://logiover.com/apis/) | 88 edge-cached JSON REST APIs across Central Banks (SOFR/ESTR/CORRA), European KYB registries (FR/NO/FI/CZ), EU VIES VAT, Solar PV, RDAP & LLM Markdown | `apiKey` | Yes |
 | [Mailchimp](https://mailchimp.com/developer/) | Send marketing campaigns and transactional mails | `apiKey` | Unknown |
 | [mailjet](https://www.mailjet.com/) | Marketing email can be sent and mail templates made in MJML or HTML can be sent using API | `apiKey` | Unknown |
 | [markerapi](https://markerapi.com) | Trademark Search | No | Unknown |
