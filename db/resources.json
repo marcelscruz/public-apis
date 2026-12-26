@@ -1,5 +1,5 @@
 {
-"count": 2596,
+"count": 2597,
 "entries": [
     {
         "API": "11book",
@@ -1975,6 +1975,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://bscscan.com/apis",
+        "Category": "Blockchain"
+    },
+    {
+        "API": "Carbium",
+        "Description": "Solana JSON-RPC, DAS, WebSocket and a quote API returning unsigned transactions, with a free key. Yellowstone gRPC and webhooks on paid plans",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://carbium.sh",
         "Category": "Blockchain"
     },
     {
