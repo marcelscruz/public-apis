@@ -1182,6 +1182,7 @@
 | [IndiePitcher](https://docs.indiepitcher.com/api-reference) | Everything email for your startup with markdown support | `apiKey` | Yes |
 | [KaijuVerifier](https://kaijuverifier.com/api-docs) | Verify email deliverability, resolve catch-all domains, block disposable domains and audit SPF/DMARC/MTA-STS | `apiKey` | Yes |
 | [Kickbox](https://open.kickbox.com/) | Email verification API | No | Yes |
+| [Lookproof](https://lookproof.dev) | Check a domain's SPF, DKIM, DMARC, MX and MTA-STS, plus DNS, TLS and HTTP headers. Each problem has a stable code and an explanation. Free key | `apiKey` | Yes |
 | [mail.gw](https://docs.mail.gw) | 10 Minute Mail | No | Yes |
 | [mail.tm](https://docs.mail.tm) | Temporary Email Service | No | Yes |
 | [MailboxValidator](https://www.mailboxvalidator.com/api-email-free) | Validate email address to improve deliverability | `apiKey` | Unknown |
