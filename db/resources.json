@@ -1,5 +1,5 @@
 {
-"count": 2594,
+"count": 2595,
 "entries": [
     {
         "API": "11book",
@@ -18247,6 +18247,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://soccer-api.com",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "Spain Odds",
+        "Description": "Pre-match odds from up to 11 Spanish-licensed bookmakers for LaLiga, Segunda, Liga ACB and EuroLeague, with odds history and a free 7-day key",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://spainodds.com",
         "Category": "Sports & Fitness"
     },
     {
