@@ -1,5 +1,5 @@
 {
-"count": 2598,
+"count": 2599,
 "entries": [
     {
         "API": "11book",
@@ -9599,6 +9599,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://dashboard.nbshare.io/apps/reddit/api/",
+        "Category": "Finance"
+    },
+    {
+        "API": "World Price Index",
+        "Description": "Exchange rates, inflation, GDP, interest rates and commodity prices from official sources, with Apple and subscription prices by country on paid plans",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://worldpriceindex.org",
         "Category": "Finance"
     },
     {
