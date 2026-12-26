@@ -2070,6 +2070,7 @@
 | [GENESIS](https://www.destatis.de/EN/Service/OpenData/api-webservice.html) | Federal Statistical Office Germany | `OAuth` | Unknown |
 | [GlobalVisions Agent Data](https://globalvisions.it/agent-data/) | Structured JSON feeds for SEC EDGAR, EU TED tenders, DeFiLlama, Polymarket, ECB FX, US Treasury, Federal Register, ClinicalTrials, openFDA & CISA KEV | `apiKey` | Yes |
 | [InfraNode](https://infranode.dev) | Unified German city open data: weather, air quality, EV chargers, transit, demographics | No | Yes |
+| [InstaBids](https://instabids.ai) | US building permit offices, state contractor deposit limits, 165 sizing calculators, and 38 CC BY 4.0 datasets | No | Yes |
 | [Joshua Project](https://api.joshuaproject.net/) | People groups of the world with the fewest followers of Christ | `apiKey` | Unknown |
 | [Kaggle](https://www.kaggle.com/docs/api) | Create and interact with Datasets, Notebooks, and connect with Kaggle | `apiKey` | Unknown |
 | [Künstlerfinanzen](https://kuenstlerfinanzen.de/entwickler.html) | Contribution rates of the German artists' social insurance (Künstlersozialkasse) per year and branch, each value with its source | No | No |
