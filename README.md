@@ -203,6 +203,7 @@
 | [ShopAIPro](https://shopaipro.tech/en/codex-ai) | Hosted API for Codex CLI with paid five-hour access and prepaid API credits | `apiKey` | No |
 | [SkyBiometry](https://skybiometry.com/documentation/) | Face Detection, Face Recognition and Face Grouping | `apiKey` | Unknown |
 | [Spam Hunter](https://spam-hunter.ru/) | Free service to classify text as spam using ML | `apiKey` | Yes |
+| [SparkRay](https://sparkray.ai) | Unified pay-as-you-go USD API for 190+ image, video, audio, and LLM models with free pre-run quotes, OpenAI/Anthropic chat endpoints, and hosted MCP | `apiKey` | Yes |
 | [Standard Compute](https://standardcompute.com) | OpenAI- and Anthropic-compatible LLM router for AI coding agents that sends each step to the cheapest capable model, on monthly plans from $19 | `apiKey` | Yes |
 | [Straitly](https://straitly.ai) | OpenAI- and Anthropic-compatible AI gateway with one API key for 100+ models including Claude, GPT, Gemini, Grok and DeepSeek | `apiKey` | No |
 | [Summarize Text with AI](https://apyhub.com/utility/ai-summarize) | This API generates customizable summaries of text and web pages using AI | `apiKey` | Yes |
