@@ -1,5 +1,5 @@
 {
-"count": 2593,
+"count": 2594,
 "entries": [
     {
         "API": "11book",
@@ -1767,6 +1767,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://ogstamp.com",
+        "Category": "Art & Design"
+    },
+    {
+        "API": "Paint Color HQ",
+        "Description": "Look up paint colors by name or number, or get the closest matches to any hex across 13 brands, ranked by CIEDE2000. No key",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://www.paintcolorhq.com",
         "Category": "Art & Design"
     },
     {
