@@ -154,6 +154,7 @@
 | [HumanShot GEO Probe](https://humanshot.dev/) | Regional ChatGPT web search with source links (South Korea, Japan, US). POST /v1/chat costs 0.06 USDC per call via x402 on Solana mainnet. | No | No |
 | [iKawn Mirror](https://platform.ikawn.com) | Live virtual try-on for camera video, plus photo try-on and video editing. An alternative to Decart and AnyWear.studio | `apiKey` | Yes |
 | [Imagera](https://imagera.ai/developers) | One API key for 328 image, video and audio models plus 320+ language models on an OpenAI-compatible endpoint, paid from a prepaid balance | `apiKey` | Yes |
+| [ImageTo3D](https://image-to-3d.app/docs) | Image-to-3D generation REST API: submit a photo or image URL, poll the job, and download an editable GLB mesh; credit-based with free trial credits, OpenAPI 3.1 spec published | `apiKey` | No |
 | [Imagga](https://imagga.com/) | Image Recognition Solutions like Tagging, Visual Search, NSFW moderation | `apiKey` | Unknown |
 | [Inferdo](https://rapidapi.com/user/inferdo) | Computer Vision services like Facial detection, Image labeling, NSFW classification | `apiKey` | Unknown |
 | [Inola](https://inola.ai) | Specialized AI models through one API, each trained for a task and returning structured outputs instead of free text. Low-cost inference, free plan. | `apiKey` | No |
