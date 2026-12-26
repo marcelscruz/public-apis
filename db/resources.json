@@ -1,5 +1,5 @@
 {
-"count": 2604,
+"count": 2605,
 "entries": [
     {
         "API": "11book",
@@ -14911,6 +14911,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://theysaidso.com/api/",
+        "Category": "Personality"
+    },
+    {
+        "API": "Titli Astro",
+        "Description": "Vedic astrology and panchang: kundli, 12 divisional charts, Vimshottari dasha, guna milan, manglik, sade sati, day panchang; English and Hindi names",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://videosdk.titliapp.com/astro-api",
         "Category": "Personality"
     },
     {
