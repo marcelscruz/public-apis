@@ -1,5 +1,5 @@
 {
-"count": 2592,
+"count": 2593,
 "entries": [
     {
         "API": "11book",
@@ -16559,6 +16559,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://www.digikey.com/en/resources/api-solutions",
+        "Category": "Shopping"
+    },
+    {
+        "API": "Dropify",
+        "Description": "Restocks, new drops and stock at official artist and brand merch stores",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://dropify.cloud/",
         "Category": "Shopping"
     },
     {
