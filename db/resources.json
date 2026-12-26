@@ -1,5 +1,5 @@
 {
-"count": 2600,
+"count": 2601,
 "entries": [
     {
         "API": "11book",
@@ -14751,6 +14751,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://akshaykumar-rest.vercel.app/",
+        "Category": "Personality"
+    },
+    {
+        "API": "Destiny Matrix",
+        "Description": "Destiny Matrix numerology charts, compatibility and 22 Arcana meanings from a date of birth",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://matrix-destinychart.com/docs",
         "Category": "Personality"
     },
     {
