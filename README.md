@@ -2447,6 +2447,7 @@
 | [Soldgraph](https://soldgraph.com) | Sold prices and live resale listings from eBay, Poshmark, Mercari and more via REST and MCP; not affiliated with the marketplaces | `apiKey` | No |
 | [SoldSignal](https://www.aiplannermail.com) | Weekly resale price index: sold prices for sneakers, consoles, collectibles, fashion and watches, with history and net payout after fees | No | Yes |
 | [Tokopedia](https://developer.tokopedia.com/openapi/guide/#/) | Tokopedia's Official API for integration of various services from Tokopedia | `OAuth` | Unknown |
+| [Trailpack Finder](https://trailpackfinder.com/api/) | Search and compare 450 hiking backpacks by maker specs, torso fit, weight and dated prices. Free, no key. | No | Yes |
 | [URL to Price](https://urltoprice.com) | Price, old price, currency, stock status and product details from any online store by a product page URL | `apiKey` | No |
 | [Waltrack](https://www.waltrack.dev) | Walmart product search and price history by item ID, with seller, stock, coupons and price-drop alerts | `apiKey` | No |
 | [Wasmou](https://wasmou.net) | Wholesale game top-ups by player ID, gift cards and digital subscriptions for resellers, with automatic delivery, sandbox and signed webhooks | `apiKey` | Yes |
