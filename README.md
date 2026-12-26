@@ -1376,6 +1376,7 @@
 | [Kronos Quant Signal API](https://kronos.seshat.markets) | Multi-asset financial intelligence API with ML-based price-path forecasts, trading signals, & calibration metrics for crypto, commodities, and equities | `apiKey` | Yes |
 | [LeadChange](https://leadchangegroup.com/data/api/) | US minimum wages by state and city, payroll tax rates, SUTA wage bases and paid-leave rates, each row with its official source and check date | `apiKey` | No |
 | [LiquiLens](https://liquilens.in) | Public-record bank and lender failure-risk evidence | No | Yes |
+| [MarketSince](https://marketsince.com/api/) | Free read-only MCP API & open CSVs for US economic history (1774–2026), SEC 10-K/13F financials & valuations, CFPB card APRs, and 1928–1961 NYSE stocks | No | Yes |
 | [MercadoPago](https://www.mercadopago.com.br/developers/es/reference) | Mercado Pago API reference - all the information you need to develop your integrations | `apiKey` | Unknown |
 | [Metal Sentinel](https://metal-sentinel.com) | Real-time precious and base metals prices. One API. Zero cost | `apiKey` | Unknown |
 | [MetalCharts](https://metalcharts.org/metals-api) | Live and historical gold, silver, platinum and base metal prices, COMEX inventory, CFTC positioning and Shanghai premiums | `apiKey` | No |
