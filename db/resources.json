@@ -1,5 +1,5 @@
 {
-"count": 2605,
+"count": 2606,
 "entries": [
     {
         "API": "11book",
@@ -8071,6 +8071,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://trueguard.io",
+        "Category": "Email"
+    },
+    {
+        "API": "ValidEmail",
+        "Description": "Email verification API: checks if an address can receive mail and flags disposable and role addresses",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://validemail.net",
         "Category": "Email"
     },
     {
