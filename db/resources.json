@@ -1,5 +1,5 @@
 {
-"count": 2602,
+"count": 2603,
 "entries": [
     {
         "API": "11book",
@@ -383,6 +383,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://hiapi.ai",
+        "Category": "AI"
+    },
+    {
+        "API": "HivemindOS SuperAgent",
+        "Description": "Shared agent memory, web search, hundreds of models, images and video through one key, over REST or a remote MCP server",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://hivemindos.app/superagent-api/",
         "Category": "AI"
     },
     {
