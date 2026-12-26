@@ -1,5 +1,5 @@
 {
-"count": 2603,
+"count": 2604,
 "entries": [
     {
         "API": "11book",
@@ -12551,6 +12551,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://sovereignsalesswarm.de",
+        "Category": "Government"
+    },
+    {
+        "API": "Tenderline.uk",
+        "Description": "UK public procurement intelligence MCP server for Find a Tender and Contracts Finder notices",
+        "Auth": "OAuth",
+        "Cors": "unknown",
+        "Link": "https://tenderline.uk/ai-assistant",
         "Category": "Government"
     },
     {
