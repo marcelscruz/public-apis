@@ -988,6 +988,7 @@
 | [ScrapingAnt](https://scrapingant.com) | Headless Chrome scraping with a simple API | `apiKey` | Unknown |
 | [ScrapingDog](https://www.scrapingdog.com/) | Proxy API for Web scraping | `apiKey` | Unknown |
 | [ScrapingRabbit](https://scrapingrabbit.com) | Web scraping API with 144 JSON endpoints for Google, Amazon, Walmart, YouTube, TikTok, Instagram and X data, plus an MCP server | `apiKey` | No |
+| [Screenmint](https://screenmint.dev/) | Capture a URL as a screenshot, PDF or scrolling video, or generate an Open Graph card. Cached results use no render credits | `apiKey` | No |
 | [Screenshot AR](https://screenshot.com.ar/en) | Screenshots, clean Markdown, PDFs and change alerts for public web pages, with an MCP server and 100 free captures a month | `apiKey` | Yes |
 | [Screenshot Scout](https://screenshotscout.com/) | Screenshot API for developers that captures any URL in one HTTP request with predictable output | `apiKey` | Unknown |
 | [ScreenshotAPI.net](https://screenshotapi.net/) | Create pixel-perfect website screenshots | `apiKey` | Yes |
