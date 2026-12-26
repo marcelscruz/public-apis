@@ -1,5 +1,5 @@
 {
-"count": 2597,
+"count": 2598,
 "entries": [
     {
         "API": "11book",
@@ -1007,6 +1007,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://products.wolframalpha.com/api/",
+        "Category": "AI"
+    },
+    {
+        "API": "WorldRouter",
+        "Description": "OpenAI-compatible chat completions with streaming and tool calling across multiple model providers, billed by usage",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://worldrouter.ai",
         "Category": "AI"
     },
     {
