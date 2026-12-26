@@ -1,5 +1,5 @@
 {
-"count": 2601,
+"count": 2602,
 "entries": [
     {
         "API": "11book",
@@ -14815,6 +14815,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://kanye.rest",
+        "Category": "Personality"
+    },
+    {
+        "API": "Karma Jyotisha",
+        "Description": "Vedic astrology calculations as JSON: birth charts D1 to D60, dashas, yogas, matching and panchang. 1,000 free calls a month",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://karmajyotisha.com/mcp-and-api-for-vedic-astrology",
         "Category": "Personality"
     },
     {
