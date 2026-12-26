@@ -2518,6 +2518,7 @@
 | [Product Hunt](https://api.producthunt.com/v2/docs) | The best new products in tech | `OAuth` | Unknown |
 | [Publora](https://publora.com) | Schedule and publish posts to 10 social networks through one REST API | `apiKey` | No |
 | [Qovia](https://qovia.ai) | Public posts, comments and creator data from Douyin, Xiaohongshu, Weibo, Bilibili, TikTok, YouTube and more as one JSON API | `apiKey` | No |
+| [RadarHit](https://radarhit.com/en) | Viral TikTok, Instagram Reels and YouTube Shorts by niche, country and period, with transcripts and a score against each creator's usual views | `apiKey` | Yes |
 | [Reddit](https://www.reddit.com/dev/api) | Homepage of the internet | `OAuth` | Unknown |
 | [Revolt](https://developers.revolt.chat) | Revolt open source Discord alternative | `apiKey` | Unknown |
 | [Rizamo](https://rizamo.com) | Publish and schedule social media posts, read their analytics and answer comments and messages through one REST API and a hosted MCP server | `apiKey` | No |
