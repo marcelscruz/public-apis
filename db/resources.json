@@ -1,5 +1,5 @@
 {
-"count": 2610,
+"count": 2611,
 "entries": [
     {
         "API": "11book",
@@ -20327,6 +20327,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://simkl.docs.apiary.io",
+        "Category": "Video"
+    },
+    {
+        "API": "Snipri",
+        "Description": "Turn long videos into captioned vertical clips, each with five scores and a written reason. Credit-based, free credits on signup",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.snipri.com/features/video-clipping-api",
         "Category": "Video"
     },
     {
