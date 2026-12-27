@@ -2432,6 +2432,7 @@
 | [Whoisfreaks](https://whoisfreaks.com/) | Domain and DNS related information that will equip organizaion with comprehensive threat intelligence and attack surface analysis capabilities for enhanced security | `apiKey` | No |
 
 | [Xcelcor](https://xcelcor.com/developers) | Security news and free checks: scam alerts, data breaches, exploited flaws, FTC-backed phone lookups, website checks and SPF/DKIM/DMARC email grading | No | Yes |
+| [Zeisec](https://zeisec.com) | Outside checks of a domain: email spoofing, security headers, exposed software versions, lookalike domains and expiry dates | No | Yes |
 
 **[⬆ Back to Index](#index)**
 
