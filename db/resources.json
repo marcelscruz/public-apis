@@ -1,5 +1,5 @@
 {
-"count": 2642,
+"count": 2643,
 "entries": [
     {
         "API": "11book",
@@ -15023,6 +15023,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://favqs.com/api",
+        "Category": "Personality"
+    },
+    {
+        "API": "Horóscopo Chino BaZi",
+        "Description": "Chinese Astrology (BaZi) Four Pillars, True Solar Time, synastry, and ZeRi date selection (REST OpenAPI 3.1 + remote MCP)",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://horoscopochino.com.ar/developers",
         "Category": "Personality"
     },
     {
