@@ -1,5 +1,5 @@
 {
-"count": 2614,
+"count": 2615,
 "entries": [
     {
         "API": "11book",
@@ -6111,6 +6111,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://github.com/npm/registry/blob/master/docs/REGISTRY-API.md",
+        "Category": "Development"
+    },
+    {
+        "API": "Observatory",
+        "Description": "Daily download history since October 2020, versions and categories for every Obsidian community plugin, as JSON and Markdown files",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://observatory.md",
         "Category": "Development"
     },
     {
