@@ -1,5 +1,5 @@
 {
-"count": 2627,
+"count": 2628,
 "entries": [
     {
         "API": "11book",
@@ -14215,6 +14215,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://baseray.ai",
+        "Category": "Open Data"
+    },
+    {
+        "API": "Baywick",
+        "Description": "UK sold house prices and area data by postcode district for England and Wales, paid per call with x402",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://www.baywick.co.uk/",
         "Category": "Open Data"
     },
     {
