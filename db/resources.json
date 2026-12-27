@@ -1,5 +1,5 @@
 {
-"count": 2643,
+"count": 2644,
 "entries": [
     {
         "API": "11book",
@@ -8519,6 +8519,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://docs.openaq.org/",
+        "Category": "Environment"
+    },
+    {
+        "API": "OpenFlux",
+        "Description": "Day-ahead electricity prices for 15 European bidding zones with the day's cheapest hours, generation, cross-border flows, and an AC/DC power flow solver",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://openflux.eu",
         "Category": "Environment"
     },
     {
