@@ -2209,6 +2209,7 @@
 | [Cloudmersive Validate](https://cloudmersive.com/phone-number-validation-API) | Validate international phone numbers | `apiKey` | Yes |
 | [DiOTP](https://diotp.diorbit.com) | Send and verify OTPs to Indian mobile numbers by SMS or WhatsApp in two REST calls, no DLT registration needed. 10 free test messages | `apiKey` | No |
 | [Fax for Agents](https://faxforagents.com) | Fax API, hosted MCP server and SDKs built so AI agents can send and receive faxes, with a free sandbox | `apiKey` | No |
+| [FirmwareIndex](https://firmwareindex.com/) | REST API and MCP server for Samsung Galaxy firmware: newest build per model and region, patch level and support end. No key for 100 requests a day | No | Yes |
 | [Hasos](https://hasos.com.br) | Make and receive WhatsApp voice calls from a business's existing WhatsApp number: number linking by QR code, browser dialer tokens, signed call webhooks, recordings and transcripts. REST API, OpenAPI spec and MCP server | `apiKey` | No |
 | [HumanCalls](https://humancalls.ai) | A trained person phones a US or Canadian business for your AI agent and returns typed answers, a summary, recording and transcript. REST API and MCP server | `apiKey` | No |
 | [LookupDock](https://lookupdock.com) | Check US phone numbers for covered state Do Not Call matches, known TCPA litigators, line type and carrier. Also validates emails and IPs | `apiKey` | No |
