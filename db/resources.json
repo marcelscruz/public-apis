@@ -1,5 +1,5 @@
 {
-"count": 2622,
+"count": 2623,
 "entries": [
     {
         "API": "11book",
@@ -287,6 +287,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://github.com/justadudewhohacks/face-api.js",
+        "Category": "AI"
+    },
+    {
+        "API": "Fileverity",
+        "Description": "Detect AI-generated text, images and voice, and check documents and photos for tampering, with async analyses, webhooks and test-mode keys",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://fileverity.com",
         "Category": "AI"
     },
     {
