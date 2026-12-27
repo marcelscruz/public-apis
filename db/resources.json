@@ -1,5 +1,5 @@
 {
-"count": 2609,
+"count": 2610,
 "entries": [
     {
         "API": "11book",
@@ -1823,6 +1823,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://pika.style/image-generation-api",
+        "Category": "Art & Design"
+    },
+    {
+        "API": "Sketch Card Archive",
+        "Description": "Scans, artists and checklists of Topps Star Wars, Lord of the Rings and Indiana Jones sketch cards",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://sketch.cards",
         "Category": "Art & Design"
     },
     {
