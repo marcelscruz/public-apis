@@ -1,5 +1,5 @@
 {
-"count": 2638,
+"count": 2639,
 "entries": [
     {
         "API": "11book",
@@ -20407,6 +20407,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://makeaivideo.ai",
+        "Category": "Video"
+    },
+    {
+        "API": "Marly Studio",
+        "Description": "Turn Twitch, Kick, Rumble, or uploaded videos into captioned 9:16 clips via REST API and hosted MCP server",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://marly.studio",
         "Category": "Video"
     },
     {
