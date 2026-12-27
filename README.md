@@ -2083,6 +2083,7 @@
 | [Künstlerfinanzen](https://kuenstlerfinanzen.de/entwickler.html) | Contribution rates of the German artists' social insurance (Künstlersozialkasse) per year and branch, each value with its source | No | No |
 | [La Grande Carte](https://lagrandecarte.fr) | French cadastral parcels, communes, départements and régions with property sales (DVF), energy ratings (DPE), natural risks, census and local statistics | `apiKey` | Yes |
 | [Lantern Works](https://thelanternworks.com) | GPU cloud rental prices, price changes and deals as keyless JSON feeds under CC BY 4.0, plus a read-only MCP server | No | Yes |
+| [Letruno](https://letruno.com) | Free IELTS Writing Task 2 practice questions and a ready-made teacher comment bank, read-only JSON | No | Yes |
 | [LinkPreview](https://www.linkpreview.net) | Get JSON formatted summary with title, description and preview image for any requested URL | `apiKey` | Yes |
 | [Lowy Asia Power Index](https://github.com/0x0is1/lowy-index-api-docs) | Get measure resources and influence to rank the relative power of states in Asia | No | Unknown |
 | [Microlink.io](https://microlink.io) | Extract structured data from any website | No | Yes |
