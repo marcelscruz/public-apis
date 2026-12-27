@@ -1,5 +1,5 @@
 {
-"count": 2607,
+"count": 2608,
 "entries": [
     {
         "API": "11book",
@@ -2631,6 +2631,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://rapidapi.com/librevlad/api/google-trends-explore",
+        "Category": "Business"
+    },
+    {
+        "API": "Grades.com",
+        "Description": "Read and reply to reviews from Google, Facebook, Trustpilot and 50+ sites, send review requests and get webhooks for new reviews",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://www.grades.com",
         "Category": "Business"
     },
     {
