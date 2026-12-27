@@ -1,5 +1,5 @@
 {
-"count": 2639,
+"count": 2640,
 "entries": [
     {
         "API": "11book",
@@ -14399,6 +14399,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://developers.enigma.com/docs",
+        "Category": "Open Data"
+    },
+    {
+        "API": "Every Program",
+        "Description": "Study programmes in 22 countries: fees, deadlines and entry requirements, each with its official source page and check date",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://everyprogram.com",
         "Category": "Open Data"
     },
     {
