@@ -1,5 +1,5 @@
 {
-"count": 2646,
+"count": 2647,
 "entries": [
     {
         "API": "11book",
@@ -20727,6 +20727,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.themoviedb.org/documentation/api",
+        "Category": "Video"
+    },
+    {
+        "API": "Top10Gap",
+        "Description": "YouTube Top-10 audits for buyer-intent keywords with a Hijack Score for stale or weak ranking videos",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://top10gap.com",
         "Category": "Video"
     },
     {
