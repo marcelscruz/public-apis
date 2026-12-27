@@ -16702,7 +16702,7 @@
         "Description": "Normalized, urgency-scored CISA KEV vulnerabilities enriched with OSV.dev fixed versions",
         "Auth": "apiKey",
         "Cors": "yes",
-        "Link": "https://verifeeds.com",
+        "Link": "https://verifeeds.com/docs.html",
         "Category": "Security"
     },
     {
