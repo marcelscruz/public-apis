@@ -1,5 +1,5 @@
 {
-"count": 2608,
+"count": 2609,
 "entries": [
     {
         "API": "11book",
@@ -4807,6 +4807,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://xrechnung-pro.de",
+        "Category": "Data Validation"
+    },
+    {
+        "API": "Zondex",
+        "Description": "Tech stack, mail provider and SaaS found in DNS TXT and SPF records of any domain, plus exact counts across 37M live websites. 3 free lookups a day",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://zondex.io",
         "Category": "Data Validation"
     },
     {
