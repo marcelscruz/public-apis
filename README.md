@@ -883,6 +883,7 @@
 | [EnrichedNow](https://enrichednow.com) | Web scraping API: 450+ ready-made scrapers across 200+ sites returning structured JSON records. 1,000 free units a month. | `apiKey` | No |
 | [EveryInfra](https://everyinfra.com) | Structured public data across 139 platforms (1,151 endpoints) and 17 real-time web search tools via REST or hosted MCP | `apiKey` | No |
 | [ExtendsClass JSON Storage](https://extendsclass.com/json-storage.html) | A simple JSON store API | No | Yes |
+| [Fileion](https://developers.fileion.com/api) | Software versions, official download sources and SHA-256 file hashes, plus free tools, Q&A and articles, as read-only JSON | No | Yes |
 | [FireDash Fire Hydrant Public API](https://developer.firedash.us/) | Live fire hydrant data: location, flow rate in GPM, and whether each hydrant is in or out of service. Sourced from the fire departments that maintain them | `apiKey` | Yes |
 | [FlashData](https://flashdata.dev) | YouTube video and audio downloads, YouTube search, metadata and captions, plus Google Search results. Free trial available. | `apiKey` | No |
 | [flypod](https://flypod.dev) | Publish a static site, Markdown or one HTML file at an HTTPS link with one POST and no signup; also a CLI and a remote MCP server | No | No |
