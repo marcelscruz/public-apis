@@ -168,6 +168,7 @@
 | [KPMR](https://kpmr.kaeso.app) | Prices, context and output limits, capabilities and shutdown dates of AI models from 50+ providers, as free JSON and a signed catalogue | No | Yes |
 | [Kunavo](https://kunavo.com) | Prepaid AI model API with client key groups, per-key usage reporting and CSV cost exports | `apiKey` | Yes |
 | [Latentide](https://latentide.com) | Multi-model LLM API gateway: one key for OpenAI Chat Completions, OpenAI Responses and Anthropic Messages, pay as you go with public per-model prices | `apiKey` | No |
+| [Leap](https://www.tryleap.ai) | Generate images, video, music, speech and 3D models with one API key | `apiKey` | No |
 | [LightCanvas AI](https://lightcanvasai.com/) | Generate PNG images from text or a reference image, poll jobs and download transparent assets | `apiKey` | No |
 | [LLMTR](https://llmtr.com) | OpenAI- and Anthropic-compatible LLM API gateway with one prepaid key for models from many vendors | `apiKey` | Unknown |
 | [Machinetutors](https://machinetutors.com/api/) | AI Solutions: Video/Image Classification & Tagging, NSFW, Icon/Image/Audio Search, NLP | `apiKey` | Yes |
