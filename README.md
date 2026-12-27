@@ -2470,6 +2470,7 @@
 | [Mercadolibre](https://developers.mercadolibre.cl/es_ar/api-docs-es) | Manage sales, ads, products, services and Shops | `apiKey` | Unknown |
 | [OLX Poland](https://developer.olx.pl/api/doc#section/) | Integrate with local sites by posting, managing adverts and communicating with OLX users | `apiKey` | Unknown |
 | [OpenAxia](https://openaxia.com) | Blind, shutter, awning and door motor specifications with source-linked certification records | No | Yes |
+| [Ovenindex](https://ovenindex.nl) | Find ovens and air fryers by brand and features and compare prices across Dutch shops | No | Yes |
 | [ParseShelf](https://parseshelf.com) | Amazon US Best Sellers history, price/BSR tracking, and structured product data via REST API and MCP; not affiliated with Amazon | `apiKey` | Unknown |
 | [Platzi Fake Store](https://fakeapi.platzi.com/) | A fake store API for your e-commerce or shopping website prototype. For testing and learning | `apiKey` | Unknown |
 | [PriceBell](https://www.pricebell.dev) | Google Shopping price tracking in 33 countries: product search, price history, sellers, cross-country comparison and price-drop alerts | `apiKey` | No |
