@@ -1,5 +1,5 @@
 {
-"count": 2623,
+"count": 2624,
 "entries": [
     {
         "API": "11book",
@@ -9639,6 +9639,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://twelvedata.com/",
+        "Category": "Finance"
+    },
+    {
+        "API": "Ultralayer",
+        "Description": "Realtime financial context for AI agents: news, events, guidance, filing changes, sentiment, stakeholders, and alerts. First-class evidence & PIT safety",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://ultralayer.ai",
         "Category": "Finance"
     },
     {
