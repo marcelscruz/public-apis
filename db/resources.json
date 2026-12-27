@@ -1,5 +1,5 @@
 {
-"count": 2631,
+"count": 2632,
 "entries": [
     {
         "API": "11book",
@@ -591,6 +591,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://messengerx.rtfd.io",
+        "Category": "AI"
+    },
+    {
+        "API": "ModSignal",
+        "Description": "Cross-modal pre-generation (prompt + up to 6 ref images/MP4) and 50-signal image/video content moderation with prompt-evasion detection",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://modsignal.dev",
         "Category": "AI"
     },
     {
