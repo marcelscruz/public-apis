@@ -2112,10 +2112,10 @@
 | [Pluraterra](https://www.pluraterra.com/) | Compare income, life expectancy and living conditions across 197 economies with dated observations in JSON or CSV | No | Yes |
 | [PolandRent](https://polandrent.com) | Dated Polish asking-rent medians, fitted quartiles and sample sizes by city, district and room count; keyless CC BY 4.0 | No | Yes |
 | [Propheus Digital Atlas](https://propheus.com/digital-atlas/api) | Live 2026 U.S. location intelligence: 269 metrics across 10 divisions, age-sex pyramids, H3 hex grids, catchments, rankings and area lookalikes | No | Yes |
+| [Propilot](https://propilot.ai) | Public records for Chile (housing, companies, health, finance) and macro data for 6 LatAm countries | No | No |
 | [RateDeed City Home Facts](https://www.ratedeed.com/developers/city-data) | Housing age, heating fuel, climate normals, trade wages, licensing boards and permit offices for 724 US cities from Census, NOAA and BLS under CC BY 4.0 | No | Yes |
 | [Recreation Information Database](https://ridb.recreation.gov/) | Recreational areas, federal lands, historic sites, museums, and other attractions/resources(US) | `apiKey` | Unknown |
 | [Reference Source](https://referencesource.org/api/) | Regulatory thresholds, statutory deadlines, end-of-support and AI model retirement dates, each value with its source URL and the sentence that states it | No | Yes |
-| [Rielx](https://rielx.ai/devs) | Verified public datasets for Chile and 6 LatAm countries (3.4M companies, fuel prices, wages, healthcare copays, macro) with source provenance | No | No |
 | [rytify](https://rytify.com) | Verified facts with source, date and trust level on companies (LEI, headquarters), universities, species, genes, airports and official codes | No | Yes |
 | [SaaS Facts](https://saasfacts.org/) | SaaS pricing, plan, security and AI facts, each with the vendor's own quote, source URL and check date. CC BY 4.0, REST and MCP | No | Yes |
 | [Salary Explorer](https://salarywiki.com) | Wages and employment for every US occupation by state and metro area, from Bureau of Labor Statistics survey data, with cost-of-living adjustment | No | Yes |
