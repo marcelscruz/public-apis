@@ -1,5 +1,5 @@
 {
-"count": 2637,
+"count": 2638,
 "entries": [
     {
         "API": "11book",
@@ -18431,6 +18431,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://novigapi.com",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "OddiseusWire",
+        "Description": "Esports odds for League of Legends, CS2, Dota 2, Valorant and more, live and pre-match, with no-vig probabilities; free plan",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://oddiwire.com",
         "Category": "Sports & Fitness"
     },
     {
