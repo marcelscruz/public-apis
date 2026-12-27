@@ -1,5 +1,5 @@
 {
-"count": 2648,
+"count": 2649,
 "entries": [
     {
         "API": "11book",
@@ -13151,6 +13151,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://seal.run/agents",
+        "Category": "Health"
+    },
+    {
+        "API": "Trama",
+        "Description": "Mental health in Uruguay: help lines, services, benefits, rights, psychiatrists, research and news, each with its official source",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://tramasalud.uy",
         "Category": "Health"
     },
     {
