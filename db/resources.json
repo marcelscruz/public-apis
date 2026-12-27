@@ -1,5 +1,5 @@
 {
-"count": 2644,
+"count": 2645,
 "entries": [
     {
         "API": "11book",
@@ -9816,6 +9816,14 @@
         "Cors": "unknown",
         "Link": "https://www.zoho.com/books/api/v3/",
         "Category": "Finance"
+    },
+    {
+        "API": "AZ Labs Groceries",
+        "Description": "Supermarket prices and basket comparison for 330 stores in 32 countries",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://azlabs.ai/products/grocery-api",
+        "Category": "Food & Drink"
     },
     {
         "API": "BaconMockup",
