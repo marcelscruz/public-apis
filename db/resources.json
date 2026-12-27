@@ -1,5 +1,5 @@
 {
-"count": 2620,
+"count": 2621,
 "entries": [
     {
         "API": "11book",
@@ -7503,6 +7503,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.printsocket.com",
+        "Category": "Documents & Productivity"
+    },
+    {
+        "API": "RapidAgree",
+        "Description": "Send PDFs for e-signature with signed webhooks, embedded signing and sealed PDFs. Needs the Pro plan, $14.99 a month flat",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://rapidagree.com",
         "Category": "Documents & Productivity"
     },
     {
