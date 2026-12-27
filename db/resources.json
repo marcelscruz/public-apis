@@ -1,5 +1,5 @@
 {
-"count": 2626,
+"count": 2627,
 "entries": [
     {
         "API": "11book",
@@ -11751,6 +11751,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://viacep.com.br",
+        "Category": "Geocoding"
+    },
+    {
+        "API": "VPN Proxy Checker IP Lookup",
+        "Description": "Country, ASN, network type, cloud provider and Tor exit status for any IPv4 or IPv6 address, from open data",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://vpnproxychecker.com/ip-lookup-api",
         "Category": "Geocoding"
     },
     {
