@@ -1,5 +1,5 @@
 {
-"count": 2618,
+"count": 2619,
 "entries": [
     {
         "API": "11book",
@@ -15927,6 +15927,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://sat.terrestre.ar",
+        "Category": "Science & Math"
+    },
+    {
+        "API": "SeqChem",
+        "Description": "Chemical format conversion, molecular descriptors, 2D/3D structures and sequence tools",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://seqandchem.com",
         "Category": "Science & Math"
     },
     {
