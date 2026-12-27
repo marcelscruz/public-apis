@@ -1959,7 +1959,7 @@
 | [Reqbeat](https://reqbeat.com) | Hiring signals: search job postings by role and geo, subscribe to companies, and receive new reqs via webhook | `apiKey` | Unknown |
 | [SignalBeam Careers Directory](https://hiring.signalbeam.dev/) | Find public employer careers pages by company domain and identify the job board provider | No | Yes |
 | [Signalkin](https://rapidapi.com/signalkin/api/career-site-jobs-api-dach-tech-jobs-hiring-companies) | Open jobs and hiring companies from company career sites in Germany, Austria and Switzerland, filterable by technology and seniority | `apiKey` | Unknown |
-| [SkillzDunya](https://skillzdunya.com) | Verified government and private job ads in Pakistan (organization, city, BPS pay scale, age limit, last date) as keyless JSON with an OpenAPI spec | No | Yes |
+| [SkillzDunya](https://skillzdunya.com) | Verified government and private job ads in Pakistan (organization, city, BPS pay scale, age limit, last date) as JSON with an OpenAPI spec | `apiKey` | Yes |
 | [Techmap's Job Postings](https://jobdatafeeds.com/job-api) | API for International Job postings | `apiKey` | Unknown |
 | [The Jobs](https://thejobsapi.com) | Search jobs in the US, Canada, the UK, Australia and Germany. Get full descriptions, application links and a feed of new, updated and expired jobs | `apiKey` | No |
 | [The Muse](https://www.themuse.com/developers/api/v2) | Job board and company profiles | `apiKey` | Unknown |
