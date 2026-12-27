@@ -1,5 +1,5 @@
 {
-"count": 2628,
+"count": 2629,
 "entries": [
     {
         "API": "11book",
@@ -19767,6 +19767,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://transport.rest",
+        "Category": "Transportation"
+    },
+    {
+        "API": "TravelKit.dev",
+        "Description": "Open travel API/MCP catalog (147 MCPs, 140 APIs) and 9 keyless stateful travel API mock sandboxes",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://travelkit.dev",
         "Category": "Transportation"
     },
     {
