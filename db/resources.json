@@ -1,5 +1,5 @@
 {
-"count": 2649,
+"count": 2650,
 "entries": [
     {
         "API": "11book",
@@ -447,6 +447,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://imagera.ai/developers",
+        "Category": "AI"
+    },
+    {
+        "API": "ImageTo3D",
+        "Description": "Image-to-3D generation REST API: submit a photo or image URL, poll the job, and download an editable GLB mesh; credit-based with free trial credits, OpenAPI 3.1 spec published",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://image-to-3d.app/docs",
         "Category": "AI"
     },
     {
