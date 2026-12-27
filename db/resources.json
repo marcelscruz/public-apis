@@ -7931,7 +7931,7 @@
     },
     {
         "API": "Hail",
-        "Description": "Add AI calls, SMS, and email to apps and AI agents through one API",
+        "Description": "Get an AI agent that answers calls, texts, and email. Run an AI receptionist, support agent, sales agent, or personal assistant. Or build on MCP and the API",
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://hail.so",
@@ -11515,7 +11515,7 @@
     },
     {
         "API": "IPWho IP Geolocation API",
-        "Description": "2,000 free API calls per day. Production grade IP intelligence at non-enterprise prices. Servers in 12+ regions for low latency.",
+        "Description": "IP geolocation for IPv4 and IPv6 with timezone, currency, ASN, ISP and VPN/Tor/threat flags, plus bulk lookup. Free plan: 2,000 lookups per day",
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.ipwho.org/",
