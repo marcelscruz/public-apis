@@ -1,5 +1,5 @@
 {
-"count": 2647,
+"count": 2648,
 "entries": [
     {
         "API": "11book",
@@ -5359,6 +5359,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://rapidapi.com/Swaraj--Gx_iIxN-/api/cleanmd-website-to-llm-markdown",
+        "Category": "Development"
+    },
+    {
+        "API": "CleanPage Edge API",
+        "Description": "Web-to-clean-Markdown, OpenGraph/JSON-LD metadata, tech-stack and contact-signal extraction on Cloudflare Workers with free sandbox and MCP server",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/jiratthapol/api/cleanpage-web-to-markdown-metadata-tech-stack",
         "Category": "Development"
     },
     {
