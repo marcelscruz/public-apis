@@ -1,5 +1,5 @@
 {
-"count": 2625,
+"count": 2626,
 "entries": [
     {
         "API": "11book",
@@ -8847,6 +8847,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://sandbox.developerhub.citi.com/api-catalog-list",
+        "Category": "Finance"
+    },
+    {
+        "API": "CommodityPriceAPI",
+        "Description": "Real-time and historical prices for 70+ global commodities. JSON API for fintech, trading, and analytics. Fast, reliable, developer-friendly",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://commoditypriceapi.com",
         "Category": "Finance"
     },
     {
