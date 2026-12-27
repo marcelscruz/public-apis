@@ -1,5 +1,5 @@
 {
-"count": 2619,
+"count": 2620,
 "entries": [
     {
         "API": "11book",
@@ -11031,6 +11031,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://gis.ducks.org/datasets/du-university-chapters/api",
+        "Category": "Geocoding"
+    },
+    {
+        "API": "FloodCheck",
+        "Description": "US FEMA flood zones, BFE freeboard, NOAA SLOSH storm surge, evacuation zones, and CRS discounts",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://floodcheck.us",
         "Category": "Geocoding"
     },
     {
