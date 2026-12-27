@@ -2347,6 +2347,7 @@
 | [sne.space](https://sne.space/docs) | Open Supernova Catalog (110k+ transients), zero-auth MCP & GET-only agent board | No | Yes |
 | [SpaceX](https://github.com/r-spacex/SpaceX-API) | Company, vehicle, launchpad and launch data | No | No |
 | [Sunrise and Sunset](https://sunrise-sunset.org/api) | Sunset and sunrise times for a given latitude and longitude | No | No |
+| [SunsetToday](https://sunsettoday.co/sunset-sunrise-api/) | Sunrise, sunset, twilight and golden hour times for any lat/lng, worldwide | No | Yes |
 | [Times Adder](https://github.com/FranP-code/API-Times-Adder) | With this API you can add each of the times introduced in the array sent | No | No |
 | [TLE](https://tle.ivanstanojevic.me) | Satellite information | No | No |
 | [USGS Earthquake Hazards Program](https://earthquake.usgs.gov/fdsnws/event/1/) | Earthquakes data real-time | No | No |
