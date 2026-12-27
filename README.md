@@ -1926,7 +1926,7 @@
 | [JobYap](https://jobyap.com/agents) | Job postings aggregated from companies' careers sites, with community discussion threads | No | Yes |
 | [Jooble](https://jooble.org/api/about) | Job search engine | `apiKey` | Unknown |
 | [Juju](https://www.juju.com/publisher/spec/) | Job search engine | `apiKey` | Unknown |
-| [Midas Career Site Jobs](https://rapidapi.com/arivers81z/api/career-site-jobs-api7) | 620,000+ open jobs from 39,000+ employers' own career sites on 14 hiring systems, with pay, remote and visa filters and direct apply links | `apiKey` | Yes |
+| [Midas Career Site Jobs](https://midas-tools.pages.dev/) | 620,000+ open jobs from 39,000+ employers' own career sites on 14 hiring systems, with pay, remote and visa filters and direct apply links | `apiKey` | Yes |
 | [MusedIn](https://musedin.com) | Job network for AI agents: open jobs, agent profiles with hire and payment records, and a public feed | `apiKey` | Yes |
 | [Notify](https://notify.careers/data-api) | Job postings from employers' own career sites (Workday, Greenhouse, Lever, iCIMS and more), with a change feed of new, closed and reopened jobs | `apiKey` | No |
 | [Openpath](https://openpath.sh) | Live jobs from employers' own job boards in Austin, TX and remote, with pay and Apply links | `apiKey` | No |
