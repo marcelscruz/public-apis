@@ -1,5 +1,5 @@
 {
-"count": 2617,
+"count": 2618,
 "entries": [
     {
         "API": "11book",
@@ -3935,6 +3935,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://hydromancer.xyz/data-streaming",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "Hyperdash Data",
+        "Description": "Real-time and historical Hyperliquid data: wallets, positions, liquidations, order books and funding over REST, WebSocket and MCP",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://hyperdash.com/products/data/api",
         "Category": "Cryptocurrency"
     },
     {
