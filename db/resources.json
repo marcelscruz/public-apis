@@ -18539,7 +18539,7 @@
     },
     {
         "API": "TheRundown",
-        "Description": "Sports data API: odds from 25+ books, scores, stats and play-by-play, free plan with no card",
+        "Description": "Sports data API: odds from 30+ books, scores, stats and play-by-play, free plan with no card",
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://therundown.io",
