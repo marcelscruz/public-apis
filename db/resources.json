@@ -1,5 +1,5 @@
 {
-"count": 2630,
+"count": 2631,
 "entries": [
     {
         "API": "11book",
@@ -12735,6 +12735,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://agingresearch.news/developers",
+        "Category": "Health"
+    },
+    {
+        "API": "AllThyroid",
+        "Description": "Evidence-based thyroid lab interpreter, levothyroxine dosing calculators, and PubMed thyroid research",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://allthyroid.com/api-docs",
         "Category": "Health"
     },
     {
