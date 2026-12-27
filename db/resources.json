@@ -1,5 +1,5 @@
 {
-"count": 2616,
+"count": 2617,
 "entries": [
     {
         "API": "11book",
@@ -17839,6 +17839,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://xquik.com",
+        "Category": "Social"
+    },
+    {
+        "API": "XTikAPI",
+        "Description": "Read-only public posts, comments, profiles, creator metrics and daily trends across 21 Chinese and global social platforms, pay per call",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://xtikapi.com",
         "Category": "Social"
     },
     {
