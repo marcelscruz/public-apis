@@ -1,5 +1,5 @@
 {
-"count": 2645,
+"count": 2646,
 "entries": [
     {
         "API": "11book",
@@ -1568,6 +1568,14 @@
         "Cors": "unknown",
         "Link": "https://support.mywot.com/hc/en-us/sections/360004477734-API-",
         "Category": "Anti-Malware"
+    },
+    {
+        "API": "Arch Calc",
+        "Description": "Area (sq ft, m², pyeong, tsubo, tatami), tile boxes, paint cans, architectural scale and wallpaper rolls as a deterministic JSON API",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/leeyeonghwan27/api/arch-calc-api",
+        "Category": "Art & Design"
     },
     {
         "API": "Art Institute of Chicago",
