@@ -1,5 +1,5 @@
 {
-"count": 2651,
+"count": 2652,
 "entries": [
     {
         "API": "11book",
@@ -9231,6 +9231,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://gloom.sh/news",
+        "Category": "Finance"
+    },
+    {
+        "API": "GoldPrice Earth",
+        "Description": "Live gold price in 199 countries in local currency, with import duty, VAT and dealer premium. JSON and CSV",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://goldprice.earth",
         "Category": "Finance"
     },
     {
