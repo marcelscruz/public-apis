@@ -1,5 +1,5 @@
 {
-"count": 2612,
+"count": 2613,
 "entries": [
     {
         "API": "11book",
@@ -12839,6 +12839,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://longevityworldcup.com/swagger/index.html",
+        "Category": "Health"
+    },
+    {
+        "API": "Magent",
+        "Description": "842 cited clinical calculators and ICD-10-CM, RxNorm & LOINC code lookup via REST/OpenAPI, MCP, and x402 ($0.005 USDC/call on Base)",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://magentlab.com",
         "Category": "Health"
     },
     {
