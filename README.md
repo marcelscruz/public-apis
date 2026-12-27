@@ -134,6 +134,7 @@
 | [DarkAPI Gateway](https://darkapi.ai) | OpenAI-compatible API for chat completions, embeddings and audio transcription with pay-as-you-go pricing | `apiKey` | Yes |
 | [Dialogflow](https://cloud.google.com/dialogflow/docs/) | Natural Language Processing | `apiKey` | Unknown |
 | [Eden](https://www.edenai.co/) | Get all AI models in one place, e.g. OpenAI, Google and lots more! | `apiKey` | Yes |
+| [EggAPI](https://eggapi.ai/) | REST API for asynchronous image and video generation | `apiKey` | No |
 | [EmpirioLabs AI](https://empiriolabs.ai) | Specialized AI model hosting and OpenAI-compatible API for text, image, video, audio, 3D, search, and GPU Cloud, with OAuth 2.1, API keys, and MCP | `apiKey` | Yes |
 | [Face-api.js](https://github.com/justadudewhohacks/face-api.js) | JavaScript API for face detection, recognition, and emotion analysis using TensorFlow.js | No | Unknown |
 | [Firecrawl Alexandria](https://alexandria.firecrawl.dev/) | Library of data providers for AI agents over REST API and MCP: company filings, financial data, court records, jobs, and research papers | `apiKey` | Yes |
