@@ -1,5 +1,5 @@
 {
-"count": 2622,
+"count": 2623,
 "entries": [
     {
         "API": "11book",
@@ -4231,6 +4231,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://swapscout.io",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "The Coin Analysis",
+        "Description": "Live and historical crypto prices for hundreds of tokens: paginated list, single token detail, and up to a year of history with volatility and drawdown",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://www.thecoinanalysis.com/developers",
         "Category": "Cryptocurrency"
     },
     {
