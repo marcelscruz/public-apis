@@ -1,5 +1,5 @@
 {
-"count": 2636,
+"count": 2637,
 "entries": [
     {
         "API": "11book",
@@ -14815,6 +14815,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://www.mediawiki.org/wiki/API:Main_page",
+        "Category": "Open Data"
+    },
+    {
+        "API": "WikiVectors",
+        "Description": "Hourly-fresh English Wikipedia search, cited answers, infobox facts, tables and change feed with revision permalinks (CC BY-SA 4.0); REST and MCP",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://wikivectors.com",
         "Category": "Open Data"
     },
     {
