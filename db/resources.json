@@ -1,5 +1,5 @@
 {
-"count": 2632,
+"count": 2633,
 "entries": [
     {
         "API": "11book",
@@ -831,6 +831,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://shopaipro.tech/en/codex-ai",
+        "Category": "AI"
+    },
+    {
+        "API": "Sidehop",
+        "Description": "OpenAI-compatible API for 35 open models, 13 of them uncensored, billed per token",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://sidehop.com",
         "Category": "AI"
     },
     {
