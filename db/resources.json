@@ -1,5 +1,5 @@
 {
-"count": 2635,
+"count": 2636,
 "entries": [
     {
         "API": "11book",
@@ -18175,6 +18175,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://f1api.dev",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "FanLine Wire",
+        "Description": "FanDuel odds over REST: live and pre-match moneyline, spread, totals and player props, with a free plan. Not affiliated with FanDuel",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://fanlinewire.com",
         "Category": "Sports & Fitness"
     },
     {
