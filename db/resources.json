@@ -1,5 +1,5 @@
 {
-"count": 2633,
+"count": 2632,
 "entries": [
     {
         "API": "11book",
@@ -10743,14 +10743,6 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://slot.report/api/",
-        "Category": "Games & Comics"
-    },
-    {
-        "API": "SlotAudit",
-        "Description": "Slot RTP as studios state it, counted demo rounds, and the RTP licensed casinos state",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://slotaudit.com",
         "Category": "Games & Comics"
     },
     {
