@@ -2008,6 +2008,7 @@
 | [MusicBrainz](https://musicbrainz.org/doc/Development/XML_Web_Service/Version_2) | Music | No | Unknown |
 | [MusicGPT](https://musicgpt.com/api) | AI Music Generator with text-to-speech, voice changer, remix & 20+ music features. | `apiKey` | Yes |
 | [Musixmatch](https://www.musixmatch.com/pro/api/) | Access lyrics, subtitles and music data | `apiKey` | Yes |
+| [Open Vinyl](https://openvinyl.dev) | Free CC0 catalog of 8.1M vinyl pressings and 3.94M albums via barcode, ISRC, or search | No | Yes |
 | [Openwhyd](https://openwhyd.github.io/openwhyd/API) | Download curated playlists of streaming tracks (YouTube, SoundCloud, etc...) | No | No |
 | [Phishin](https://phish.in/api-docs) | A web-based archive of legal live audio recordings of the improvisational rock band Phish | `apiKey` | No |
 | [PlayScan](https://developer.playscan.app) | Convert photos, scans and PDFs of printed sheet music to MusicXML, MXL and MIDI (optical music recognition) | `apiKey` | No |
