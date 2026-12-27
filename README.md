@@ -276,6 +276,7 @@
 | [Dattebayo API](https://api-dattebayo.vercel.app/) | Dattebayo: Your Ultimate Naruto Anime API | No | No |
 | [Dragon Ball](https://web.dragonball-api.com) | An easy to use Dragon Ball API | No | No |
 | [FillerLists](https://fillerlists.com/data#api) | Query anime filler, mixed and canon episodes by show, ID, type or range | No | Yes |
+| [Hoshika](https://hoshika.app/developers/api) | Anime and manga data, with Hoshika ids mapped to MyAnimeList, AniList, Kitsu, TMDB and IMDb | No | Yes |
 | [Jikan](https://jikan.moe) | Unofficial MyAnimeList API | No | Yes |
 | [Kitsu](https://kitsu.docs.apiary.io/) | Anime discovery platform | `OAuth` | Yes |
 | [MangaDex](https://api.mangadex.org/docs/) | Manga Database and Community | `apiKey` | Unknown |
