@@ -1,5 +1,5 @@
 {
-"count": 2640,
+"count": 2641,
 "entries": [
     {
         "API": "11book",
@@ -13239,6 +13239,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.careerjet.com/partners/api/",
+        "Category": "Jobs"
+    },
+    {
+        "API": "CDLJobs.Now",
+        "Description": "Open US CDL truck driving jobs, posted hourly pay and carrier counts from US fleets",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://cdljobs.now/openapi.json",
         "Category": "Jobs"
     },
     {
