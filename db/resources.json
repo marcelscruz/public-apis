@@ -1,5 +1,5 @@
 {
-"count": 2615,
+"count": 2616,
 "entries": [
     {
         "API": "11book",
@@ -13359,6 +13359,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://parlel.com/search.md",
+        "Category": "Jobs"
+    },
+    {
+        "API": "Plainsheaf Europe Jobs",
+        "Description": "Open jobs from career sites of employers hiring in Europe, on 13 hiring systems (Personio, Teamtailor, d.vinci...). Paid: $2 per 1,000 jobs",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://plainsheaf.com/jobs-api/",
         "Category": "Jobs"
     },
     {
