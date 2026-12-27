@@ -1,5 +1,5 @@
 {
-"count": 2633,
+"count": 2634,
 "entries": [
     {
         "API": "11book",
@@ -879,6 +879,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apyhub.com/utility/ai-summarize",
+        "Category": "AI"
+    },
+    {
+        "API": "SuperToken",
+        "Description": "OpenAI- and Anthropic-compatible prepaid AI API marketplace with 50+ models and permanent free tiers",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://supertoken.id/docs",
         "Category": "AI"
     },
     {
