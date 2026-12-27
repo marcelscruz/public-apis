@@ -199,6 +199,7 @@
 | [Rolenod](https://rolenod.com) | 15 pay-per-call x402 APIs and MCP tools for AI agents: web/SEO/GEO audits, dev security, finance, crypto, and leads | No | Yes |
 | [RouterBase API](https://routerbase.com) | One OpenAI-compatible API for accessing 200+ AI models from OpenAI, Anthropic, Google, Meta, xAI, DeepSeek, and more | `apiKey` | Unknown |
 | [Rubk](https://rubk.ai) | OpenAI-, Anthropic-, and Gemini-compatible LLM API gateway with permanent $0 free models (GPT-6.2, Claude 5.5, Gemini 4) and public per-model pricing | `apiKey` | Yes |
+| [RunAIAPI](https://runaiapi.com) | OpenAI- and Anthropic-compatible unified AI API gateway for 47 LLM, image, video, and TTS models with keyless public pricing JSON and Remote MCP | `apiKey` | Yes |
 | [Runro AI](https://ai.runro.io/) | One API key for 209 AI models — Claude, GPT, Gemini, DeepSeek, Suno, Veo — via OpenAI-compatible API; pay as you go, 200 credits = $1, no monthly fee, credits never expire, 5 free credits on signup | `apiKey` | Unknown |
 | [Scalekit](https://www.scalekit.com) | AI agent integrations platform and MCP gateway: agents call 55,000+ tools across 1,100+ apps with per-user credentials, scoped tool calls and audit logs | `OAuth` | No |
 | [Scrokroad](https://scrokroad.com) | OpenAI- and Anthropic-compatible API for open-weight models, including uncensored variants, for security and research work. Prepaid USD credits | `apiKey` | No |
