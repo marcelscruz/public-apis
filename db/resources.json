@@ -1,5 +1,5 @@
 {
-"count": 2624,
+"count": 2625,
 "entries": [
     {
         "API": "11book",
@@ -5055,6 +5055,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://apiflash.com/",
+        "Category": "Development"
+    },
+    {
+        "API": "APIFreaks",
+        "Description": "60+ production-ready APIs for geolocation, domain intelligence, DNS, email, finance, weather, and automation. Built for developers and enterprises",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://apifreaks.com",
         "Category": "Development"
     },
     {
