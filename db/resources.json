@@ -1,5 +1,5 @@
 {
-"count": 2632,
+"count": 2633,
 "entries": [
     {
         "API": "11book",
@@ -6215,6 +6215,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://pagebolt.dev/",
+        "Category": "Development"
+    },
+    {
+        "API": "Pagetag",
+        "Description": "Static QR code images (SVG, PNG, PDF) for links, Wi-Fi, vCard, WhatsApp and more. No key",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://pagetag.ai",
         "Category": "Development"
     },
     {
