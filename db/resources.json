@@ -1,5 +1,5 @@
 {
-"count": 2611,
+"count": 2612,
 "entries": [
     {
         "API": "11book",
@@ -1031,6 +1031,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://router.xiu.ai/",
+        "Category": "AI"
+    },
+    {
+        "API": "ZoneIA",
+        "Description": "Search a French-language directory of AI tools, prompts, articles and glossary terms as read-only JSON, 60 requests per minute",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://zoneia.fr",
         "Category": "AI"
     },
     {
