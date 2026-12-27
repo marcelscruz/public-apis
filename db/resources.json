@@ -1,5 +1,5 @@
 {
-"count": 2641,
+"count": 2642,
 "entries": [
     {
         "API": "11book",
@@ -6127,6 +6127,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://nationalize.io",
+        "Category": "Development"
+    },
+    {
+        "API": "Neckrez",
+        "Description": "Create and manage cloud VPS, GPU and bare metal servers billed hourly from a balance topped up with cryptocurrency",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://neckrez.tech",
         "Category": "Development"
     },
     {
