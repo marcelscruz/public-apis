@@ -1438,6 +1438,7 @@
 | [Trading Agent Data](https://www.tradingagentapp.com) | Company financial statements from official filings and registers in 14 markets, private companies included, for point-in-time queries. REST and MCP | `apiKey` | No |
 | [Trifecta Oscillator](https://github.com/trifectasignals/oscillator-feed) | Daily close-based market-breadth oscillator reading as free JSON, history back to 1999 | No | Yes |
 | [Twelve Data](https://twelvedata.com/) | Stock market data (real-time & historical) | `apiKey` | Unknown |
+| [Ultralayer](https://ultralayer.ai) | Realtime financial context for AI agents: news, events, guidance, filing changes, sentiment, stakeholders, and alerts. First-class evidence & PIT safety | `apiKey` | No |
 | [Undertow](https://liquilens-undertow.com) | Public market-depth and sized exit estimates, not executable quotes | No | Yes |
 | [Validate IBAN API ](https://apyhub.com/utility/finance-validator-iban) | This API lets you quickly validate IBAN bank codes | `apiKey` | Yes |
 | [Validate Swift/BIC ](https://apyhub.com/utility/finance-validator-bic) | Validates BIC/SWIFT code | `apiKey` | Yes |
