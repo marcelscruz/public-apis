@@ -1,5 +1,5 @@
 {
-"count": 2621,
+"count": 2622,
 "entries": [
     {
         "API": "11book",
@@ -6679,6 +6679,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://statically.io/",
+        "Category": "Development"
+    },
+    {
+        "API": "StaticBox",
+        "Description": "Real Chrome for AI agents and scripts on a US home IP, with REST, Playwright CDP and a remote MCP server. Keeps your logins. 7 days free, then $5 a month",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://staticbox.co",
         "Category": "Development"
     },
     {
