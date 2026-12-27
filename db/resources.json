@@ -1,5 +1,5 @@
 {
-"count": 2629,
+"count": 2630,
 "entries": [
     {
         "API": "11book",
@@ -2527,6 +2527,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://dievio.com",
+        "Category": "Business"
+    },
+    {
+        "API": "Domains Fun",
+        "Description": "Estimate domain resale ranges in USD, compare annual renewal costs and search verified listings by topic or extension",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://domains.fun",
         "Category": "Business"
     },
     {
