@@ -1,5 +1,5 @@
 {
-"count": 2668,
+"count": 2669,
 "entries": [
     {
         "API": "11book",
@@ -10287,6 +10287,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://codapi.dev/",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "CardDex",
+        "Description": "Pokémon TCG cards, sets and sealed products with daily Cardmarket (EUR) and TCGplayer (USD) prices, price history and a pokemontcg.io-compatible endpoint",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://carddex.dev",
         "Category": "Games & Comics"
     },
     {
