@@ -1,5 +1,5 @@
 {
-"count": 2677,
+"count": 2678,
 "entries": [
     {
         "API": "11book",
@@ -695,6 +695,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://nrouter.ai",
+        "Category": "AI"
+    },
+    {
+        "API": "OakLM",
+        "Description": "OpenAI- and Anthropic-compatible API for DeepSeek, GLM, Qwen, MiMo and other models, for coding and security work. Prepaid credit or 30-day plans",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://oaklm.com",
         "Category": "AI"
     },
     {
