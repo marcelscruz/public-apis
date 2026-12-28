@@ -1,5 +1,5 @@
 {
-"count": 2670,
+"count": 2668,
 "entries": [
     {
         "API": "11book",
@@ -14442,14 +14442,6 @@
         "Category": "Open Data"
     },
     {
-        "API": "Baywick",
-        "Description": "UK sold house prices and area data by postcode district for England and Wales, paid per call with x402",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://www.baywick.co.uk/",
-        "Category": "Open Data"
-    },
-    {
         "API": "Black History Facts",
         "Description": "Contribute or search one of the largest black history fact databases on the web",
         "Auth": "apiKey",
@@ -20463,14 +20455,6 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://developer.dailymotion.com/",
-        "Category": "Video"
-    },
-    {
-        "API": "Easydown",
-        "Description": "Parse public video and image post URLs from 11 social platforms via a documented, self-serve REST API",
-        "Auth": "apiKey",
-        "Cors": "yes",
-        "Link": "https://easydown.org/",
         "Category": "Video"
     },
     {
