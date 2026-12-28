@@ -1,5 +1,5 @@
 {
-"count": 2669,
+"count": 2670,
 "entries": [
     {
         "API": "11book",
@@ -9071,6 +9071,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://app.dataquant.trade",
+        "Category": "Finance"
+    },
+    {
+        "API": "DeedArc",
+        "Description": "Free guest endpoints for UK bridging quotes, contact details, and repayment scenarios; saved-case access requires authentication.",
+        "Auth": "",
+        "Cors": "unknown",
+        "Link": "https://deedarc.com/rest-api/",
         "Category": "Finance"
     },
     {
