@@ -1,5 +1,5 @@
 {
-"count": 2680,
+"count": 2681,
 "entries": [
     {
         "API": "11book",
@@ -14535,6 +14535,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://botsarchive.com/docs.html",
+        "Category": "Open Data"
+    },
+    {
+        "API": "Boutiqo",
+        "Description": "Boutique hotels in 60 European cities: mapped neighbourhoods with evening noise, 2027 city breaks, ski and spa weekends as JSON or CSV, plus MCP",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://boutiqo.co",
         "Category": "Open Data"
     },
     {
