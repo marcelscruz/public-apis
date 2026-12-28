@@ -1,5 +1,5 @@
 {
-"count": 2671,
+"count": 2672,
 "entries": [
     {
         "API": "11book",
@@ -17671,6 +17671,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://github.com/Phineas/lanyard",
+        "Category": "Social"
+    },
+    {
+        "API": "Limecrawl",
+        "Description": "Public data from TikTok, Instagram, YouTube, Reddit, X, Facebook, Threads and more as JSON: posts, comments, transcripts, ad libraries and TikTok Shop",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://limecrawl.com",
         "Category": "Social"
     },
     {
