@@ -1,5 +1,5 @@
 {
-"count": 2654,
+"count": 2655,
 "entries": [
     {
         "API": "11book",
@@ -15031,6 +15031,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://developers.epo.org/",
+        "Category": "Patent"
+    },
+    {
+        "API": "IPtorch",
+        "Description": "Prior-art search over US patents since 1976 and EP publications since 1978 in mechanical fields, and invalidity searches with claim charts",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://iptorch.com",
         "Category": "Patent"
     },
     {
