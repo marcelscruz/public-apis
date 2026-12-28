@@ -2655,6 +2655,7 @@
 | [DataSportsAPI](https://datasportsapi.com) | Live scores, fixtures, lineups, statistics and standings for 26 sports, with a 3-day free trial | `apiKey` | Yes |
 | [DunkAPI](https://dunkapi.com) | NBA, WNBA and NCAA basketball: play-by-play with shot locations, box scores, player props and sportsbook odds | `apiKey` | Yes |
 | [EndzoneAPI](https://endzoneapi.com) | NFL data since 1999: play-by-play with EPA, stats, schedules, injuries and sportsbook odds; also college football | `apiKey` | Yes |
+| [esports-odds](https://esports-odds.com) | Esports betting odds from bookmakers and prediction markets, matched across sources, with price history; free tier | `apiKey` | No |
 | [F1 API](https://f1api.dev) | Open F1 API with realtime data | No | Unknown |
 | [FanLine Wire](https://fanlinewire.com) | FanDuel odds over REST: live and pre-match moneyline, spread, totals and player props, with a free plan. Not affiliated with FanDuel | `apiKey` | Yes |
 | [Fantasy Premier League](https://github.com/flavnat/fpl-api) | Fantasy Premier League data, including fixtures, teams, and player stats | No | Unknown |
