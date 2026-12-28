@@ -1,5 +1,5 @@
 {
-"count": 2672,
+"count": 2673,
 "entries": [
     {
         "API": "11book",
@@ -17071,6 +17071,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://cosmescan.com/api-docs/",
+        "Category": "Shopping"
+    },
+    {
+        "API": "Crossly",
+        "Description": "List an item once to eBay, Poshmark, Mercari, Depop and Etsy; manage inventory, orders and offers",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://crossly.net",
         "Category": "Shopping"
     },
     {
