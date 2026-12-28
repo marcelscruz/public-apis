@@ -1,5 +1,5 @@
 {
-"count": 2655,
+"count": 2656,
 "entries": [
     {
         "API": "11book",
@@ -2167,6 +2167,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://thegraph.com",
+        "Category": "Blockchain"
+    },
+    {
+        "API": "Trengy",
+        "Description": "Buy TRON Energy for USDT (TRC-20) transfers, with price quotes, order status and account balance",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://trengy.io",
         "Category": "Blockchain"
     },
     {
