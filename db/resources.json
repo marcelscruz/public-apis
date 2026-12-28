@@ -1,5 +1,5 @@
 {
-"count": 2670,
+"count": 2671,
 "entries": [
     {
         "API": "11book",
@@ -9431,6 +9431,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://liquilens.in",
+        "Category": "Finance"
+    },
+    {
+        "API": "MarketSince",
+        "Description": "Free read-only MCP API & open CSVs for US economic history (1774–2026), SEC 10-K/13F financials & valuations, CFPB card APRs, and 1928–1961 NYSE stocks",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://marketsince.com/api/",
         "Category": "Finance"
     },
     {
