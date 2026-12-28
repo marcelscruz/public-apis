@@ -713,6 +713,7 @@
 | [SoChain](https://sochain.com) | Bitcoin, Litecoin, Dogecoin and Zcash balances, transactions and blocks | No | Yes |
 | [SODAX](https://sodax.com) | Cross-network swap quotes, intents, oracle prices and protocol stats | No | Yes |
 | [Solana JSON RPC](https://docs.solana.com/developing/clients/jsonrpc-api) | Provides various endpoints to interact with the Solana Blockchain | No | Unknown |
+| [StrictScore](https://strictscore.com) | Fundamental crypto ratings (0-100) across 6 pillars, market health, risk flags, and post-quantum readiness for 960+ coins via REST API and MCP | `apiKey` | No |
 | [SwapScout](https://swapscout.io) | Compare instant crypto swap rates across non-custodial exchanges: quotes, currencies, pairs, networks and address checks | No | No |
 | [The Coin Analysis](https://www.thecoinanalysis.com/developers) | Live and historical crypto prices for hundreds of tokens: paginated list, single token detail, and up to a year of history with volatility and drawdown | `apiKey` | Yes |
 | [Trading View](https://www.tradingview.com/rest-api-spec/) | Market price, data, graph for brokers and traders | `OAuth` | Unknown |
