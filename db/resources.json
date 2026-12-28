@@ -1,5 +1,5 @@
 {
-"count": 2676,
+"count": 2677,
 "entries": [
     {
         "API": "11book",
@@ -583,6 +583,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://latentide.com",
+        "Category": "AI"
+    },
+    {
+        "API": "Leap",
+        "Description": "Generate images, video, music, speech and 3D models with one API key",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.tryleap.ai",
         "Category": "AI"
     },
     {
