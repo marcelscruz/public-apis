@@ -1,5 +1,5 @@
 {
-"count": 2656,
+"count": 2657,
 "entries": [
     {
         "API": "11book",
@@ -13623,6 +13623,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://skillzdunya.com",
+        "Category": "Jobs"
+    },
+    {
+        "API": "SwipeJobs",
+        "Description": "Free read-only REST API and MCP server for live Russian job vacancies, RUB salary benchmarks across 50+ roles, and anti-scam job checks",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://swipejobs.ru/developers",
         "Category": "Jobs"
     },
     {
