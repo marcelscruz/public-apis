@@ -1,5 +1,5 @@
 {
-"count": 2673,
+"count": 2674,
 "entries": [
     {
         "API": "11book",
@@ -615,6 +615,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://messengerx.rtfd.io",
+        "Category": "AI"
+    },
+    {
+        "API": "Modelworks",
+        "Description": "Hosted text-to-speech and Whisper speech-to-text API on an OpenAI-compatible endpoint: $12 per million characters and $0.006 per audio minute, no retention",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://modelworks.dev",
         "Category": "AI"
     },
     {
