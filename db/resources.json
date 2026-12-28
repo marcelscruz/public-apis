@@ -1,5 +1,5 @@
 {
-"count": 2662,
+"count": 2663,
 "entries": [
     {
         "API": "11book",
@@ -17255,6 +17255,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://developer.tokopedia.com/openapi/guide/#/",
+        "Category": "Shopping"
+    },
+    {
+        "API": "Trailpack Finder",
+        "Description": "Search and compare 450 hiking backpacks by maker specs, torso fit, weight and dated prices. Free, no key.",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://trailpackfinder.com/api/",
         "Category": "Shopping"
     },
     {
