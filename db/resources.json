@@ -1,5 +1,5 @@
 {
-"count": 2681,
+"count": 2682,
 "entries": [
     {
         "API": "11book",
@@ -11327,6 +11327,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://gis.ducks.org/datasets/du-university-chapters/api",
+        "Category": "Geocoding"
+    },
+    {
+        "API": "FindMyIP",
+        "Description": "Look up your own or any IP's location, ASN and time zone as JSON, text or Markdown, no key",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://findmyip.lightyearlabs.io",
         "Category": "Geocoding"
     },
     {
