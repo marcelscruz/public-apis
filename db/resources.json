@@ -1,5 +1,5 @@
 {
-"count": 2666,
+"count": 2667,
 "entries": [
     {
         "API": "11book",
@@ -3575,6 +3575,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://docs.alchemy.com/alchemy/",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "AvalonQuant",
+        "Description": "Crypto futures data: funding rates, open interest, liquidations and daily reports for 100 perpetuals across up to 11 exchanges",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://avalonquant.com",
         "Category": "Cryptocurrency"
     },
     {
