@@ -177,6 +177,7 @@
 | [Machinetutors](https://machinetutors.com/api/) | AI Solutions: Video/Image Classification & Tagging, NSFW, Icon/Image/Audio Search, NLP | `apiKey` | Yes |
 | [Magic Hour](https://magichour.ai/api) | Generate and edit AI videos, images, and audio through a self-serve REST API | `apiKey` | Yes |
 | [MessengerX.io](https://messengerx.rtfd.io) | A FREE API for developers to build and monetize personalized ML based chat apps | `apiKey` | Yes |
+| [Modelworks](https://modelworks.dev) | Hosted text-to-speech and Whisper speech-to-text API on an OpenAI-compatible endpoint: $12 per million characters and $0.006 per audio minute, no retention | `apiKey` | Yes |
 | [ModSignal](https://modsignal.dev) | Cross-modal pre-generation (prompt + up to 6 ref images/MP4) and 50-signal image/video content moderation with prompt-evasion detection | `apiKey` | No |
 | [Morse](https://trymorse.ai/inference) | OpenAI- and Anthropic-compatible API for 80+ models, uncensored ones included. Pay-as-you-go, and Morse stores no prompt and no reply | `apiKey` | No |
 | [Neuronto](https://neuronto.com) | Free search over MCP servers, A2A agents, skills and APIs across Agentic Resource Discovery registries | No | Yes |
