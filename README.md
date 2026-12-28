@@ -1052,6 +1052,7 @@
 | [Tyk](https://tyk.io/open-source/) | Api and service management platform | `apiKey` | Yes |
 | [Uno](https://uno.place/) | Create Linux sandboxes, run commands, exchange files and manage persistent cloud computers | `apiKey` | Yes |
 | [Upstash](https://upstash.com) | Serverless Redis, Kafka and vector database with REST APIs | `apiKey` | Yes |
+| [Upwatchly](https://upwatchly.com/) | Manage uptime monitors, inspect incidents and schedule maintenance windows for websites and APIs. Requires a paid plan | `apiKey` | Yes |
 | [UrlChart](https://urlchart.com) | Legacy Google Image Charts compatible PNG chart and QR rendering API (1,000 free unique renders/month per IP, no key) | No | No |
 | [URLpipe](https://urlpipe.dev) | Markdown, rendered HTML, screenshots, metadata, console errors and Lighthouse audits for any URL, rendered in real Chrome | `apiKey` | No |
 | [UserAgent](https://useragent.app) | User agent parsing API is designed to help you better understand and interact with your users. By identifying browser, device, and OS data from user agent strings, this API empowers you with accurate, real-time insights into your audience. | `apiKey` | Yes |
