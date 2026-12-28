@@ -1,5 +1,5 @@
 {
-"count": 2652,
+"count": 2653,
 "entries": [
     {
         "API": "11book",
@@ -7983,6 +7983,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://open.kickbox.com/",
+        "Category": "Email"
+    },
+    {
+        "API": "Lookproof",
+        "Description": "Check a domain's SPF, DKIM, DMARC, MX and MTA-STS, plus DNS, TLS and HTTP headers. Each problem has a stable code and an explanation. Free key",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://lookproof.dev",
         "Category": "Email"
     },
     {
