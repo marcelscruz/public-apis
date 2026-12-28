@@ -1,5 +1,5 @@
 {
-"count": 2674,
+"count": 2675,
 "entries": [
     {
         "API": "11book",
@@ -775,6 +775,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://qcode.cc",
+        "Category": "AI"
+    },
+    {
+        "API": "ReadAloud",
+        "Description": "Streaming text to speech for voice agents and apps: about 250 ms to first audio, OpenAI-compatible endpoint, 25+ languages, batch speech to text",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://readaloudai.org",
         "Category": "AI"
     },
     {
