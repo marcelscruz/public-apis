@@ -1,5 +1,5 @@
 {
-"count": 2679,
+"count": 2680,
 "entries": [
     {
         "API": "11book",
@@ -14359,6 +14359,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://rapidapi.com/machaao-inc-machaao-inc-default/api/newsx/",
+        "Category": "News"
+    },
+    {
+        "API": "Noticias CapitalTorreon",
+        "Description": "World news and science papers in Spanish from 3,000+ outlets: top stories, topics, companies and a daily brief as JSON, RSS or remote MCP",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://noticias.capitaltorreon.com",
         "Category": "News"
     },
     {
