@@ -1,5 +1,5 @@
 {
-"count": 2675,
+"count": 2676,
 "entries": [
     {
         "API": "11book",
@@ -287,6 +287,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.edenai.co/",
+        "Category": "AI"
+    },
+    {
+        "API": "EggAPI",
+        "Description": "REST API for asynchronous image and video generation",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://eggapi.ai/",
         "Category": "AI"
     },
     {
