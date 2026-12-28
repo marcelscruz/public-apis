@@ -1,5 +1,5 @@
 {
-"count": 2665,
+"count": 2666,
 "entries": [
     {
         "API": "11book",
@@ -14775,6 +14775,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://referencesource.org/api/",
+        "Category": "Open Data"
+    },
+    {
+        "API": "Regional Price Index",
+        "Description": "Observed regional prices for subscriptions, apps, and Steam across 18 countries with PPP",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://regionalpriceindex.com",
         "Category": "Open Data"
     },
     {
