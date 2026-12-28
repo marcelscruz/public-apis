@@ -1,5 +1,5 @@
 {
-"count": 2658,
+"count": 2659,
 "entries": [
     {
         "API": "11book",
@@ -12775,6 +12775,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://procuredata.ca",
+        "Category": "Government"
+    },
+    {
+        "API": "RegistryHound",
+        "Description": "23 US government registries (FMCSA, OFAC, SAM.gov, OIG LEIE, FAA, SEC EDGAR, NPI) as JSON and Markdown; free keyless lookups, paid change feeds",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://registryhound.com",
         "Category": "Government"
     },
     {
