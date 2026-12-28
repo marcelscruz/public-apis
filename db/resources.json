@@ -7747,7 +7747,7 @@
     },
     {
         "API": "xtra-ocr",
-        "Description": "Hosted API that converts PDFs, scans and photos to Markdown for LLM and RAG pipelines. 200 free pages per month, then $1 per 1,000 pages",
+        "Description": "Hosted API that converts PDFs, scans and photos to Markdown for LLM and RAG pipelines. 1,000 free pages per month, then $1 per 1,000 pages",
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://xtraocr.com",
