@@ -1,5 +1,5 @@
 {
-"count": 2659,
+"count": 2660,
 "entries": [
     {
         "API": "11book",
@@ -19559,6 +19559,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://ignav.com",
+        "Category": "Transportation"
+    },
+    {
+        "API": "Italy Fuel Prices",
+        "Description": "Daily petrol, diesel, LPG and methane prices per gas station in Italy from official MIMIT open data, with nearby search. Free tier",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://rapidapi.com/bianchiniluka/api/italy-fuel-prices-api",
         "Category": "Transportation"
     },
     {
