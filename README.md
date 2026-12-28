@@ -603,6 +603,7 @@
 | [Buddy](https://buddy.works/docs/api/getting-started/overview) | The fastest continuous integration and continuous delivery platform | `OAuth` | Unknown |
 | [CircleCI](https://circleci.com/docs/api/v1-reference/) | Automate the software development process using continuous integration and continuous delivery | `apiKey` | Unknown |
 | [Codeship](https://docs.cloudbees.com/docs/cloudbees-codeship/latest/api-overview/) | Codeship is a Continuous Integration Platform in the cloud | `apiKey` | Unknown |
+| [Depot](https://depot.dev) | Manage container builds, dispatch and inspect CI workflows, and read job logs and usage data. Paid, with a 7-day free trial | `apiKey` | No |
 | [EC2.shop API](https://github.com/yeo/ec2.shop) | Get AWS service price right from your terminal | No | No |
 | [Travis CI](https://docs.travis-ci.com/api/) | Sync your GitHub projects with Travis CI to test your code in minutes | `apiKey` | Unknown |
 
