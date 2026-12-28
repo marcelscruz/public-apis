@@ -230,6 +230,7 @@
 | [UnoRouter](https://unorouter.com) | OpenAI compatible gateway with one key for every major model provider, automatic failover and a free tier | `apiKey` | Yes |
 | [Unplugg](https://unplu.gg/test_api.html) | Forecasting API for timeseries data | `apiKey` | Unknown |
 | [UpRes](https://upres.ai) | Image, video and speech restoration up to 8K through a self-serve REST API | `apiKey` | No |
+| [uragent](https://uragent.org) | Prices, free plans and dated price changes of 80 AI tools as JSON and CSV, read daily on each vendor's own page. No key needed | No | Yes |
 | [Veselo](https://veselo.ai) | OpenAI- and Anthropic-compatible API for 205 text, image, video, voice, STT, music and embedding models, with public /v1/models catalog and MCP | `apiKey` | Yes |
 | [Voicefinder](https://voicefinder.io) | Text to speech API with 800+ realistic voices in 55+ languages, emotion tags and streaming; watermarked 48 kHz audio | `apiKey` | No |
 | [Voxell Forge](https://voxell.ai/forge) | OpenAI-compatible text embeddings API. The turbo model is free forever with no credit card; pro and ultra are paid | `apiKey` | No |
