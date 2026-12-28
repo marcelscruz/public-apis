@@ -1367,6 +1367,7 @@
 | [CrowdWisdom Trading](https://www.crowdwisdomtrading.com) | Crowd sentiment score from -100 to +100 and the count of pro traders per ticker, daily and weekly. Free endpoints need no key; paid calls via x402 on Base | No | No |
 | [DataCedar](https://datacedar.com) | Historical daily and minute stock bars, dividends and splits for 48 exchanges, with a free plan | `apiKey` | No |
 | [DataQuant](https://app.dataquant.trade) | Historical market data API for A-shares, HK, US stocks, crypto, indices and ETFs, plus macro data, in one schema | `apiKey` | Unknown |
+| [DeedArc](https://deedarc.com/rest-api/) | Free guest endpoints for UK bridging quotes, contact details, and repayment scenarios; saved-case access requires authentication. | No | Unknown |
 | [DepthFeed](https://depthfeed.com) | Historical and live order-book depth for Polymarket and Kalshi prediction markets, with a free plan | `apiKey` | No |
 | [DolarAPI](https://dolarapi.com/docs/) | Real-time exchange rates for Latin American currencies | No | Yes |
 | [Drillr](https://drillr.ai) | Fundamentals, filings, filing full-text search, earnings, ownership, events and analyst data for US, China and Japan equities, linked to source filings | `apiKey` | No |
