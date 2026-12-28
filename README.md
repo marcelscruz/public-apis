@@ -1010,6 +1010,7 @@
 | [Rustyard](https://rustyard.store) | Search a catalog of open-source Rust apps and look up Rust alternatives to well-known programs | No | Yes |
 | [Scrape.ly](https://scrape.ly) | Run ready-made scrapers for sites like Google Maps, Amazon and LinkedIn in the cloud and fetch structured JSON results | `apiKey` | Yes |
 | [ScrapeBeaver](https://scrapebeaver.com) | Google Search, News, Images, Videos and AI Overview results as JSON for developers and AI agents, with an MCP server and 100 free credits a month | `apiKey` | No |
+| [ScrapeIt](https://www.scrapeit.io) | Extract public pages as HTML or Markdown and retrieve search results as JSON | `apiKey` | Unknown |
 | [ScrapeNinja](https://scrapeninja.net) | Scraping API with Chrome fingerprint and residential proxies | `apiKey` | Unknown |
 | [ScraperApi](https://www.scraperapi.com) | Easily build scalable web scrapers | `apiKey` | Unknown |
 | [scraperBox](https://scraperbox.com/) | Undetectable web scraping API | `apiKey` | Yes |
