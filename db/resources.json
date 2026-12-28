@@ -1,5 +1,5 @@
 {
-"count": 2683,
+"count": 2684,
 "entries": [
     {
         "API": "11book",
@@ -13831,6 +13831,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://tivrin.com/connector",
+        "Category": "Jobs"
+    },
+    {
+        "API": "TradesJobs.Now",
+        "Description": "US skilled-trades jobs, hourly pay, BLS wages, and state licensing data via REST API and MCP",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://tradesjobs.now",
         "Category": "Jobs"
     },
     {
