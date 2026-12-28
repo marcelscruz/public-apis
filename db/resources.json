@@ -1,5 +1,5 @@
 {
-"count": 2663,
+"count": 2664,
 "entries": [
     {
         "API": "11book",
@@ -871,6 +871,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://spam-hunter.ru/",
+        "Category": "AI"
+    },
+    {
+        "API": "SparkRay",
+        "Description": "Unified pay-as-you-go USD API for 190+ image, video, audio, and LLM models with free pre-run quotes, OpenAI/Anthropic chat endpoints, and hosted MCP",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://sparkray.ai",
         "Category": "AI"
     },
     {
