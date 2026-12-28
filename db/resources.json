@@ -1,5 +1,5 @@
 {
-"count": 2657,
+"count": 2658,
 "entries": [
     {
         "API": "11book",
@@ -17751,6 +17751,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://qovia.ai",
+        "Category": "Social"
+    },
+    {
+        "API": "RadarHit",
+        "Description": "Viral TikTok, Instagram Reels and YouTube Shorts by niche, country and period, with transcripts and a score against each creator's usual views",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://radarhit.com/en",
         "Category": "Social"
     },
     {
