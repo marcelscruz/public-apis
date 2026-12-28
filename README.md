@@ -409,6 +409,7 @@
 | [Nownodes](https://nownodes.io/) | Blockchain-as-a-service solution that provides high-quality connection via API | `apiKey` | Unknown |
 | [Steem](https://developers.steem.io/) | Blockchain-based blogging and social media website | No | No |
 | [The Graph](https://thegraph.com) | Indexing protocol for querying networks like Ethereum with GraphQL | `apiKey` | Unknown |
+| [Trengy](https://trengy.io) | Buy TRON Energy for USDT (TRC-20) transfers, with price quotes, order status and account balance | `apiKey` | No |
 | [TronixRent](https://tronix.rent/) | Read TRON Energy and Bandwidth package sizes and their total quoted prices in TRX | No | No |
 | [Watchdata](https://docs.watchdata.io) | Provide simple and reliable API access to Ethereum blockchain | `apiKey` | Unknown |
 | [WealthVille](https://wealthville.net) | Liquidity pool scores and Enter/Hold/Exit verdicts for Solana and EVM chains | No | Yes |
@@ -1012,6 +1013,7 @@
 | [ScrapingAnt](https://scrapingant.com) | Headless Chrome scraping with a simple API | `apiKey` | Unknown |
 | [ScrapingDog](https://www.scrapingdog.com/) | Proxy API for Web scraping | `apiKey` | Unknown |
 | [ScrapingRabbit](https://scrapingrabbit.com) | Web scraping API with 144 JSON endpoints for Google, Amazon, Walmart, YouTube, TikTok, Instagram and X data, plus an MCP server | `apiKey` | No |
+| [Screenmint](https://screenmint.dev/) | Capture a URL as a screenshot, PDF or scrolling video, or generate an Open Graph card. Cached results use no render credits | `apiKey` | No |
 | [Screenshot AR](https://screenshot.com.ar/en) | Screenshots, clean Markdown, PDFs and change alerts for public web pages, with an MCP server and 100 free captures a month | `apiKey` | Yes |
 | [Screenshot Scout](https://screenshotscout.com/) | Screenshot API for developers that captures any URL in one HTTP request with predictable output | `apiKey` | Unknown |
 | [ScreenshotAPI.net](https://screenshotapi.net/) | Create pixel-perfect website screenshots | `apiKey` | Yes |
@@ -1170,7 +1172,7 @@
 | [Vertopal](https://www.vertopal.com/en/developer/api/introduction) | Convert your files to a variety of formats using Vertopal API | `apiKey` | No |
 | [WakaTime](https://wakatime.com/developers) | Automated time tracking leaderboards for programmers | No | Unknown |
 | [WAV to MP3 API](https://apyhub.com/utility/audio-converter-wav-mp3) | This API lets you convert wav files to mp3 | `apiKey` | Yes |
-| [xtra-ocr](https://xtraocr.com) | Hosted API that converts PDFs, scans and photos to Markdown for LLM and RAG pipelines. 200 free pages per month, then $1 per 1,000 pages | `apiKey` | No |
+| [xtra-ocr](https://xtraocr.com) | Hosted API that converts PDFs, scans and photos to Markdown for LLM and RAG pipelines. 1,000 free pages per month, then $1 per 1,000 pages | `apiKey` | No |
 | [Yople](https://yople.org/) | Look up workflow templates, stage dependencies and practice cases for people and AI agents | No | Yes |
 | [Zube](https://zube.io/docs/api) | Full stack project management | `OAuth` | Unknown |
 
@@ -2178,6 +2180,7 @@
 |---|---|---|---|
 | [Drug Patent Expiration Tracker](https://cliffs.ghostreports.com) | US drug and biologic patent and exclusivity expiry dates, Paragraph IV challenges and cliff dates from FDA files | No | Yes |
 | [EPO](https://developers.epo.org/) | European patent search system api | `OAuth` | Unknown |
+| [IPtorch](https://iptorch.com) | Prior-art search over US patents since 1976 and EP publications since 1978 in mechanical fields, and invalidity searches with claim charts | `apiKey` | Yes |
 | [PatentsView ](https://patentsview.org/apis/purpose) | API is intended to explore and visualize trends/patterns across the US innovation landscape | No | Unknown |
 | [TIPO](https://tiponet.tipo.gov.tw/Gazette/OpenData/OD/OD05.aspx) | Taiwan patent search system api | `apiKey` | Unknown |
 | [USPTO](https://www.uspto.gov/learning-and-resources/open-data-and-mobility) | USA patent api services | No | Unknown |
