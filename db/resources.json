@@ -1,5 +1,5 @@
 {
-"count": 2678,
+"count": 2679,
 "entries": [
     {
         "API": "11book",
@@ -327,6 +327,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://alexandria.firecrawl.dev/",
+        "Category": "AI"
+    },
+    {
+        "API": "Flatkey",
+        "Description": "OpenAI-compatible API for DeepSeek, Kimi, Qwen, GLM and Gemini chat models, plus image and video generation with the same key, paid from a prepaid balance",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://flatkey.ai",
         "Category": "AI"
     },
     {
