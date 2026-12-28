@@ -2564,6 +2564,7 @@
 | [Instagram Posts Generator](https://instagram-posts-generator.vercel.app/) | Generate posts with templates from popular instagram pages. | No | Yes |
 | [Kakao](https://developers.kakao.com/) | Kakao Login, Share on KakaoTalk, Social Plugins and more | `OAuth` | Unknown |
 | [Lanyard](https://github.com/Phineas/lanyard) | Retrieve your presence on Discord through an HTTP REST API or WebSocket | No | Yes |
+| [Limecrawl](https://limecrawl.com) | Public data from TikTok, Instagram, YouTube, Reddit, X, Facebook, Threads and more as JSON: posts, comments, transcripts, ad libraries and TikTok Shop | `apiKey` | No |
 | [Line](https://developers.line.biz/) | Line Login, Share on Line, Social Plugins and more | `OAuth` | Unknown |
 | [LinkedIn](https://docs.microsoft.com/en-us/linkedin/) | The foundation of all digital integrations with LinkedIn | `OAuth` | Unknown |
 | [LurkAPI](https://lurkapi.com) | LurkAPI turns public pages on 16 social platforms into clean JSON. One GET request, about a second on average, most calls 1 credit. 100 free credits, no card | `apiKey` | Yes |
