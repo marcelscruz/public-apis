@@ -1488,6 +1488,7 @@
 | [Jelly Belly Wiki](https://jelly-belly-wiki.netlify.app/) | Data about Jelly Belly beans- flavores, facts, history and more endpoints | No | Yes |
 | [Kroger](https://developer.kroger.com/reference) | Supermarket Data | `apiKey` | Unknown |
 | [LCBO](https://lcbo.dev/) | Alcohol | No | Yes |
+| [MealPrepFinder](https://mealprepfinder.com) | Verified all-in US meal delivery pricing (shipping and fees in), local kitchens and meal planning apps as keyless JSON, CSV and MCP (CC BY 4.0) | No | Yes |
 | [NedosTavka](https://nedostavka.net/en/dev/api/overview) | Barcode-matched supermarket prices across 94 countries, weekly price history, 1,331-category tree, and nutrition facts ($1 free credit) | `apiKey` | No |
 | [Open Brewery DB](https://www.openbrewerydb.org) | Breweries, Cideries and Craft Beer Bottle Shops | No | Yes |
 | [Open Food Facts](https://world.openfoodfacts.org/data) | Food Products Database | No | Unknown |
