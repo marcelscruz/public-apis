@@ -1,5 +1,5 @@
 {
-"count": 2664,
+"count": 2665,
 "entries": [
     {
         "API": "11book",
@@ -11503,6 +11503,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://ipapi.is",
+        "Category": "Geocoding"
+    },
+    {
+        "API": "IPCheck",
+        "Description": "Caller IP with geolocation, ASN, RPKI and VPN, Tor and datacenter signals. JSON or plain text, no key",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://ip.syschecks.com",
         "Category": "Geocoding"
     },
     {
