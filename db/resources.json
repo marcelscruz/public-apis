@@ -1,5 +1,5 @@
 {
-"count": 2682,
+"count": 2683,
 "entries": [
     {
         "API": "11book",
@@ -783,6 +783,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://pictograph.io",
+        "Category": "AI"
+    },
+    {
+        "API": "PopNow",
+        "Description": "Unified REST and OpenAI-compatible API for 260+ AI chat, image, video, music, and speech models with per-run USD quotes and automatic failure refunds",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://popnow.ai",
         "Category": "AI"
     },
     {
