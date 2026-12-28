@@ -1,5 +1,5 @@
 {
-"count": 2660,
+"count": 2661,
 "entries": [
     {
         "API": "11book",
@@ -6887,6 +6887,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://upstash.com",
+        "Category": "Development"
+    },
+    {
+        "API": "Upwatchly",
+        "Description": "Manage uptime monitors, inspect incidents and schedule maintenance windows for websites and APIs. Requires a paid plan",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://upwatchly.com/",
         "Category": "Development"
     },
     {
