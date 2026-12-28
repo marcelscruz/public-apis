@@ -1,5 +1,5 @@
 {
-"count": 2669,
+"count": 2670,
 "entries": [
     {
         "API": "11book",
@@ -3063,6 +3063,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.stackscan.com",
+        "Category": "Business"
+    },
+    {
+        "API": "Stepthrough Maker Resources",
+        "Description": "Hand-checked lists for app makers: launch directories, grants, cloud credits, startup perks, accelerators, hackathons and more",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://ynteractive.com/tools",
         "Category": "Business"
     },
     {
