@@ -1397,6 +1397,7 @@
 | [FundedThisWeek](https://fundedthisweek.com/startup-funding-api/) | Daily U.S. SEC EDGAR Form D operating startup funding raises with 86% fund/SPV noise stripped, verified domains, summaries and live ATS hiring counts | No | Yes |
 | [FXMacroData](https://fxmacrodata.com/) | Real-time forex macroeconomic API for all major currency pairs sourced from central bank announcements | `apiKey` | Yes |
 | [German Tax Calculator](https://rechner-hub.de) | Tax calculations for Germany: income tax, crypto, commuter allowance, and more | `apiKey` | No |
+| [GlobalCostCalc](https://globalcostcalc.com/api-docs/) | Free 2026-2027 import duty, freelance tax (6 countries), S-Corp vs LLC & Amazon FBA margin API (JSON/CSV) | No | Yes |
 | [Gloom News](https://gloom.sh/news) | Clustered real-time financial news with ticker links, sentiment, and WebSocket streaming | `apiKey` | Yes |
 | [GoldPrice Earth](https://goldprice.earth) | Live gold price in 199 countries in local currency, with import duty, VAT and dealer premium. JSON and CSV | No | Yes |
 | [IBANforge](https://ibanforge.com) | IBAN and bank/BIC reference checks, with sourced results and a keyless validation trial | `apiKey` | No |
