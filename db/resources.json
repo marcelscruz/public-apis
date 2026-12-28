@@ -1,5 +1,5 @@
 {
-"count": 2653,
+"count": 2654,
 "entries": [
     {
         "API": "11book",
@@ -6559,6 +6559,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://scrapingrabbit.com",
+        "Category": "Development"
+    },
+    {
+        "API": "Screenmint",
+        "Description": "Capture a URL as a screenshot, PDF or scrolling video, or generate an Open Graph card. Cached results use no render credits",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://screenmint.dev/",
         "Category": "Development"
     },
     {
