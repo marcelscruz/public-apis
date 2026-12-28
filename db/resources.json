@@ -1,5 +1,5 @@
 {
-"count": 2667,
+"count": 2668,
 "entries": [
     {
         "API": "11book",
@@ -5551,6 +5551,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://api.domainsdb.info/",
+        "Category": "Development"
+    },
+    {
+        "API": "domscout",
+        "Description": "Capture web pages as screenshots, PDFs or Markdown, list the pages of a site and check pages for changes. Free tier",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://www.domscout.io",
         "Category": "Development"
     },
     {
