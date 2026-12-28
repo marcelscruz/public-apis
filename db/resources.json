@@ -1,5 +1,5 @@
 {
-"count": 2661,
+"count": 2662,
 "entries": [
     {
         "API": "11book",
@@ -263,6 +263,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://cloud.google.com/dialogflow/docs/",
+        "Category": "AI"
+    },
+    {
+        "API": "DropRouter",
+        "Description": "One API for GPT, Claude, Gemini and more text, image, video and embedding models, with OpenAI and Anthropic compatible endpoints",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://droprouter.com",
         "Category": "AI"
     },
     {
