@@ -1,5 +1,5 @@
 {
-"count": 2668,
+"count": 2669,
 "entries": [
     {
         "API": "11book",
@@ -95,6 +95,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://airub.ru",
+        "Category": "AI"
+    },
+    {
+        "API": "Anubis Router",
+        "Description": "OpenAI-compatible gateway: one API key for Claude, GPT, Gemini, Grok, DeepSeek and uncensored open-weight models",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://anubisrouter.com",
         "Category": "AI"
     },
     {
