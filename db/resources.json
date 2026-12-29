@@ -1,5 +1,5 @@
 {
-"count": 2691,
+"count": 2692,
 "entries": [
     {
         "API": "11book",
@@ -367,6 +367,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://genrelay.ai",
+        "Category": "AI"
+    },
+    {
+        "API": "GetAPI",
+        "Description": "Unified USD AI API gateway for Claude, GPT, Gemini, DeepSeek, video and image models with native Prompt Caching, 0% top-up fee, and per-request billing receipts",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://getapi.pro",
         "Category": "AI"
     },
     {
