@@ -1,5 +1,5 @@
 {
-"count": 2705,
+"count": 2706,
 "entries": [
     {
         "API": "11book",
@@ -5071,6 +5071,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://24pullrequests.com/api",
+        "Category": "Development"
+    },
+    {
+        "API": "4Dev",
+        "Description": "Convert and validate JSON, CSV, XML and YAML, merge, split or compress PDFs, and run developer tools. Key on the Premium plan, free until Feb 28, 2027",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://4dev.net/",
         "Category": "Development"
     },
     {
