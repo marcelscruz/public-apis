@@ -1,5 +1,5 @@
 {
-"count": 2689,
+"count": 2690,
 "entries": [
     {
         "API": "11book",
@@ -2559,6 +2559,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.arvancloud.ir/en/dev/sdk",
+        "Category": "Business"
+    },
+    {
+        "API": "BestEOR",
+        "Description": "2027 statutory employer payroll taxes across 60 countries and EOR pricing across 139 countries",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://besteor.co/openapi.json",
         "Category": "Business"
     },
     {
