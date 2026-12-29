@@ -1,5 +1,5 @@
 {
-"count": 2698,
+"count": 2699,
 "entries": [
     {
         "API": "11book",
@@ -15639,6 +15639,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://numlookupapi.com",
+        "Category": "Phone"
+    },
+    {
+        "API": "Phone Number Check, Format and Find",
+        "Description": "Validate phone numbers for any country, format to E.164, remove duplicates and find numbers inside text. Free tier: 500 requests a month",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/awalbawal/api/phone-number-check-format-and-find",
         "Category": "Phone"
     },
     {
