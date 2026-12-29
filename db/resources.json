@@ -1,5 +1,5 @@
 {
-"count": 2715,
+"count": 2716,
 "entries": [
     {
         "API": "11book",
@@ -23,6 +23,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://aethercomputee.com",
+        "Category": "AI"
+    },
+    {
+        "API": "Agent Parts",
+        "Description": "Search AI tools by interface and check documented MCP transport and authentication requirements",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://agentparts.dev/",
         "Category": "AI"
     },
     {
