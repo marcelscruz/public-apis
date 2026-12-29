@@ -1,5 +1,5 @@
 {
-"count": 2686,
+"count": 2687,
 "entries": [
     {
         "API": "11book",
@@ -16464,6 +16464,14 @@
         "Cors": "no",
         "Link": "https://datahelpdesk.worldbank.org/knowledgebase/topics/125589",
         "Category": "Science & Math"
+    },
+    {
+        "API": "Anti-Hacker-Alliance",
+        "Description": "Real-time IPv4 reputation scoring, proxy detection, and hourly firewall blocklists",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://anti-hacker-alliance.com/api/",
+        "Category": "Security"
     },
     {
         "API": "Application Environment Verification",
