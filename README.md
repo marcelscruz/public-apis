@@ -470,8 +470,8 @@
 | [Google Analytics](https://developers.google.com/analytics/) | Collect, configure and analyze your data to reach the right audience | `OAuth` | Unknown |
 | [Google Trends Explore](https://rapidapi.com/librevlad/api/google-trends-explore) | Unofficial Google Trends data as JSON: interest over time, interest by region and related queries for up to 5 compared terms, any country | `apiKey` | Yes |
 | [Highseat](https://highseat.com) | Cookieless web analytics. Read visitors, pages, sources, goals, funnels and revenue for your sites | `apiKey` | Yes |
-| [IČO, prosím](https://icoprosim.cz) | Czech company checks in ARES and the VAT payer register: unreliable payers and published bank accounts, up to 100 per call | `apiKey` | No |
 | [Instatus](https://instatus.com/help/api) | Post to and update maintenance and incidents on your status page through an HTTP REST API | `apiKey` | Unknown |
+| [IČO, prosím](https://icoprosim.cz) | Czech company checks in ARES and the VAT payer register: unreliable payers and published bank accounts, up to 100 per call | `apiKey` | No |
 | [Kausate](https://kausate.com) | Real-time company data from official registers worldwide: search, register reports, officers, shareholders and UBOs, filed financials and original documents | `apiKey` | No |
 | [KontragentPro](https://kontragentpro.ru) | Russian company data by INN from official registers: tax records, financial statements since 2011, bailiff cases, bankruptcies, contracts, sanctions | `apiKey` | Yes |
 | [Lead Scorer](https://lead-scorer.com/mcp-server) | Remote MCP for monitoring posts and comments, scheduling approved LinkedIn content, scoring prospects, and tracking sales opportunities | `OAuth` | Yes |
