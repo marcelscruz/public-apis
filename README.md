@@ -1997,7 +1997,6 @@
 | [Plainsheaf Europe Jobs](https://plainsheaf.com/jobs-api/) | Open jobs from career sites of employers hiring in Europe, on 13 hiring systems (Personio, Teamtailor, d.vinci...). Paid: $2 per 1,000 jobs | `apiKey` | Yes |
 | [Reed](https://www.reed.co.uk/developers) | Job board aggregator | `apiKey` | Unknown |
 | [Reqbeat](https://reqbeat.com) | Hiring signals: search job postings by role and geo, subscribe to companies, and receive new reqs via webhook | `apiKey` | Unknown |
-| [SalesJobs.Now](https://salesjobs.now/data) | Open sales roles and employer-stated base/OTE salary benchmarks across 5,000+ companies via keyless JSON API, CSV and MCP | No | Yes |
 | [SignalBeam Careers Directory](https://hiring.signalbeam.dev/) | Find public employer careers pages by company domain and identify the job board provider | No | Yes |
 | [Signalkin](https://rapidapi.com/signalkin/api/career-site-jobs-api-dach-tech-jobs-hiring-companies) | Open jobs and hiring companies from company career sites in Germany, Austria and Switzerland, filterable by technology and seniority | `apiKey` | Unknown |
 | [SkillzDunya](https://skillzdunya.com) | Verified government and private job ads in Pakistan (organization, city, BPS pay scale, age limit, last date) as keyless JSON with an OpenAPI spec | No | Yes |
