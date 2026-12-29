@@ -1,5 +1,5 @@
 {
-"count": 2694,
+"count": 2695,
 "entries": [
     {
         "API": "11book",
@@ -2839,6 +2839,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://instatus.com/help/api",
+        "Category": "Business"
+    },
+    {
+        "API": "IČO, prosím",
+        "Description": "Czech company checks in ARES and the VAT payer register: unreliable payers and published bank accounts, up to 100 per call",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://icoprosim.cz",
         "Category": "Business"
     },
     {
