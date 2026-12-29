@@ -2054,6 +2054,7 @@
 | [Spotify](https://beta.developer.spotify.com/documentation/web-api/) | View Spotify music catalog and manage users' libraries and playlists | `OAuth` | Unknown |
 | [TasteDive](https://tastedive.com/read/api) | Similar artist API (also works for movies and TV shows) | `apiKey` | Unknown |
 | [TheAudioDB](https://www.theaudiodb.com/free_music_api) | Music | `apiKey` | Unknown |
+| [Vinylscout](https://vinylscout.nl) | Search vinyl records by artist and album and compare prices from Dutch and European shops with and without shipping | No | Yes |
 
 **[⬆ Back to Index](#index)**
 
