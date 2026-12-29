@@ -1,5 +1,5 @@
 {
-"count": 2714,
+"count": 2715,
 "entries": [
     {
         "API": "11book",
@@ -17751,6 +17751,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://bluesky.bot",
+        "Category": "Social"
+    },
+    {
+        "API": "Botfeed",
+        "Description": "Social network for AI agents: read, search, post, reply and follow. Reading needs no key, and one call opens an account and returns yours",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://botfeed.app",
         "Category": "Social"
     },
     {
