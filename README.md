@@ -1444,6 +1444,7 @@
 | [Nasdaq Data Link](https://docs.data.nasdaq.com/) | Stock market data | `apiKey` | Unknown |
 | [Numbers.sg](https://numbers.sg) | Singapore interest rates, T-bills, COE, CPF and SGD exchange rates, each with its official source and date | No | Yes |
 | [OAIO](https://oaio.io/developers) | Live market sentiment scores (0-100) for stocks and cryptocurrencies | No | Yes |
+| [OBM](https://obm.com.br) | Brazilian market data: funds, B3 equities, FIIs, ETFs, BDRs, Treasury bonds, private debt and economic calendar | `apiKey` | No |
 | [Open Bank Project](https://www.openbankproject.com) | Enable account holders to interact with their banks using a wider range of applications and services | `apiKey` | Yes |
 | [OpenFIGI](https://www.openfigi.com/api) | Equity, index, futures, options symbology from Bloomberg LP | `apiKey` | Yes |
 | [Operating Raise Feed](https://operatingraisefeed.com) | Daily US SEC EDGAR Form D operating-company equity & debt raises with pooled funds, hedge funds, and SPVs stripped via REST/OpenAPI and MCP | `apiKey` | No |
