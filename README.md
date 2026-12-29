@@ -2528,6 +2528,7 @@
 | [Shopify](https://shopify.dev/docs/api) | Manage sales channels, customers, products, and discounts for a retail business | `OAuth` | Unknown |
 | [Shopify Products](https://rapidapi.com/luzivanlt/api/shopify-product-scraper3) | Product catalogue, variants, prices and stock for any Shopify storefront, up to 100 products a call | `apiKey` | Unknown |
 | [ShopSavvy](https://shopsavvy.com/data) | Product lookups by barcode/UPC/EAN/ASIN with real-time pricing and price history | `apiKey` | Yes |
+| [Shuka Planet](https://shukaplanet.com) | AI subscription prices across Chinese card shops, with warranty and payment-risk notes; free JSON and MCP, no key | No | Yes |
 | [SI5 Global](https://global.si5.com.br) | Product lookup by GTIN/EAN or name for ERP, POS and e-commerce, with brands, images and NCM/CEST when available | `apiKey` | Yes |
 | [SoldFetch](https://soldfetch.com) | eBay sold and active listings via REST and MCP; not affiliated with eBay | `apiKey` | Yes |
 | [Soldgraph](https://soldgraph.com) | Sold prices and live resale listings from eBay, Poshmark, Mercari and more via REST and MCP; not affiliated with the marketplaces | `apiKey` | No |
