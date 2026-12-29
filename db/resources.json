@@ -1,5 +1,5 @@
 {
-"count": 2707,
+"count": 2708,
 "entries": [
     {
         "API": "11book",
@@ -5655,6 +5655,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://status.digitalocean.com/api",
+        "Category": "Development"
+    },
+    {
+        "API": "DigMyName",
+        "Description": "Domain availability across 50+ TLDs, with registration, renewal and transfer prices compared at 6 registrars",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://digmyname.com",
         "Category": "Development"
     },
     {
