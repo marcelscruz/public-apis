@@ -1932,6 +1932,7 @@
 | [Peptide Library](https://peptidelibrary.app/developers) | Peptide research profiles, cited studies and regulatory status, plus a vendor directory and current prices (free key) | No | Yes |
 | [PharmaDB](https://pharmadb.com.br) | Brazilian medicines by name or barcode (EAN): leaflets, maximum prices, prescription rules and drug interactions, in Portuguese | `apiKey` | Yes |
 | [Psychologie et Sérénité](https://psychologieetserenite.com/api) | French psychology articles metadata and validated psychological tests catalog | No | Yes |
+| [PubBias](https://pubbias.com) | Keyless clinical trial publication bias, >24m unreported participant denominators, and 5-Tier PubMed DOI audit across 5,355 NIH studies | No | Yes |
 | [RRM Academy Research Library](https://rrmacademy.org/connect/) | Physician-curated restorative reproductive medicine research: endometriosis, PCOS, NaProTechnology, fertility awareness | `apiKey` | No |
 | [Seal GxP & FDA Regulatory API](https://seal.run/agents) | Free, keyless OpenAPI 3.1 and MCP server for FDA Form 483 citations, live FY2026 QMSR clauses, 1,608 warning letters, openFDA recalls, 503B sites and 116 GxP clauses | No | Yes |
 | [Trama](https://tramasalud.uy) | Mental health in Uruguay: help lines, services, benefits, rights, psychiatrists, research and news, each with its official source | No | Yes |
