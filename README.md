@@ -1624,6 +1624,7 @@
 | [Rick and Morty](https://rickandmortyapi.com) | All the Rick and Morty information, including images | No | Yes |
 | [Riot Games](https://developer.riotgames.com/) | League of Legends, Teamfight Tactics, Legends of Runetera and Valorant information | `apiKey` | Unknown |
 | [RuneScape](https://runescape.wiki/w/Application_programming_interface) | RuneScape and OSRS RPGs information | No | No |
+| [RustBuddy](https://rustbuddy.dev) | Rust (game) skin prices from Steam and third-party marketplaces, with offers and price history | `apiKey` | No |
 | [Sakura CardCaptor](https://github.com/JessVel/sakura-card-captor-api) | Sakura CardCaptor Cards Information | No | Unknown |
 | [Scryfall](https://scryfall.com/docs/api) | Magic: The Gathering database | No | Yes |
 | [ServerRoam](https://serverroam.com) | Live player counts, votes and tags of Minecraft, FiveM and RedM servers. Free, no key needed | No | Yes |
