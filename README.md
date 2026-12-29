@@ -1571,6 +1571,7 @@
 | [FreeToGame](https://www.freetogame.com/api-doc) | Free-To-Play Games Database | No | Yes |
 | [FunTranslations](https://api.funtranslations.com/) | Translate Text into funny languages | No | Yes |
 | [Game Brain](https://gamebrain.co/api) | Search and discover video games with AI | `apiKey` | Yes |
+| [Gameprijs](https://gameprijs.nl) | Prices of games, consoles and gift cards in the Netherlands, checkout fees included | No | Yes |
 | [GamerPower](https://www.gamerpower.com/api-read) | Game Giveaways Tracker | No | Yes |
 | [Geek-Jokes](https://github.com/sameerkumar18/geek-joke-api) | Fetch a random geeky/programming related joke for use in all sorts of applications | No | Yes |
 | [Genshin Impact](https://genshin.dev) | Genshin Impact game data | No | Yes |
