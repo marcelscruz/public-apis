@@ -1,5 +1,5 @@
 {
-"count": 2690,
+"count": 2691,
 "entries": [
     {
         "API": "11book",
@@ -871,6 +871,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://rubk.ai",
+        "Category": "AI"
+    },
+    {
+        "API": "RunAIAPI",
+        "Description": "OpenAI- and Anthropic-compatible unified AI API gateway for 47 LLM, image, video, and TTS models with keyless public pricing JSON and Remote MCP",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://runaiapi.com",
         "Category": "AI"
     },
     {
