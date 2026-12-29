@@ -1,5 +1,5 @@
 {
-"count": 2710,
+"count": 2711,
 "entries": [
     {
         "API": "11book",
@@ -1407,6 +1407,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://fillerlists.com/data#api",
+        "Category": "Anime"
+    },
+    {
+        "API": "Hoshika",
+        "Description": "Anime and manga data, with Hoshika ids mapped to MyAnimeList, AniList, Kitsu, TMDB and IMDb",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://hoshika.app/developers/api",
         "Category": "Anime"
     },
     {
