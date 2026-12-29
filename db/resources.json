@@ -1,5 +1,5 @@
 {
-"count": 2692,
+"count": 2693,
 "entries": [
     {
         "API": "11book",
@@ -5695,6 +5695,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://extendsclass.com/json-storage.html",
+        "Category": "Development"
+    },
+    {
+        "API": "Fileion",
+        "Description": "Software versions, official download sources and SHA-256 file hashes, plus free tools, Q&A and articles, as read-only JSON",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://developers.fileion.com/api",
         "Category": "Development"
     },
     {
