@@ -1,5 +1,5 @@
 {
-"count": 2701,
+"count": 2702,
 "entries": [
     {
         "API": "11book",
@@ -14231,6 +14231,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.theaudiodb.com/free_music_api",
+        "Category": "Music"
+    },
+    {
+        "API": "Vinylscout",
+        "Description": "Search vinyl records by artist and album and compare prices from Dutch and European shops with and without shipping",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://vinylscout.nl",
         "Category": "Music"
     },
     {
