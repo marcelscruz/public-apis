@@ -1,5 +1,5 @@
 {
-"count": 2695,
+"count": 2696,
 "entries": [
     {
         "API": "11book",
@@ -19503,6 +19503,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://libretranslate.com/docs",
+        "Category": "Text Analysis"
+    },
+    {
+        "API": "Pane Nováku",
+        "Description": "Czech name declension: vocative, ready greeting, all seven cases, gender and a confidence level, up to 1,000 names per call",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://panenovaku.cz",
         "Category": "Text Analysis"
     },
     {
