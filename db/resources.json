@@ -1,5 +1,5 @@
 {
-"count": 2684,
+"count": 2685,
 "entries": [
     {
         "API": "11book",
@@ -15599,6 +15599,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://proweblook.com/whatsapp-number-checker",
+        "Category": "Phone"
+    },
+    {
+        "API": "RynoSMS",
+        "Description": "Receive SMS codes on one-time virtual numbers by country and app",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://rynosms.com",
         "Category": "Phone"
     },
     {
