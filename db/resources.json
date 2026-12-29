@@ -1,5 +1,5 @@
 {
-"count": 2709,
+"count": 2710,
 "entries": [
     {
         "API": "11book",
@@ -18423,6 +18423,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.upload-post.com",
+        "Category": "Social"
+    },
+    {
+        "API": "UpvotePulse",
+        "Description": "Read-only public Reddit posts, comments, search, profiles, webhooks, and hosted MCP. Unaffiliated with Reddit, Inc",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://upvotepulse.com/",
         "Category": "Social"
     },
     {
