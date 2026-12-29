@@ -1,5 +1,5 @@
 {
-"count": 2712,
+"count": 2713,
 "entries": [
     {
         "API": "11book",
@@ -3655,6 +3655,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://docs.cloudbees.com/docs/cloudbees-codeship/latest/api-overview/",
+        "Category": "Continuous Integration"
+    },
+    {
+        "API": "Depot",
+        "Description": "Manage container builds, dispatch and inspect CI workflows, and read job logs and usage data. Paid, with a 7-day free trial",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://depot.dev",
         "Category": "Continuous Integration"
     },
     {
