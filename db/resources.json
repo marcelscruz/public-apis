@@ -1,5 +1,5 @@
 {
-"count": 2708,
+"count": 2709,
 "entries": [
     {
         "API": "11book",
@@ -21247,6 +21247,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://transcriptapi.com",
+        "Category": "Video"
+    },
+    {
+        "API": "TranscriptFeed",
+        "Description": "YouTube transcripts as JSON, Markdown, SRT, text, and RAG chunks via REST and 9-tool Streamable HTTP MCP. Non-expiring PAYG from $0.90/1K",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://transcriptfeed.com",
         "Category": "Video"
     },
     {
