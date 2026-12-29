@@ -1,5 +1,5 @@
 {
-"count": 2706,
+"count": 2707,
 "entries": [
     {
         "API": "11book",
@@ -5735,6 +5735,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://developers.fileion.com/api",
+        "Category": "Development"
+    },
+    {
+        "API": "Findadomain",
+        "Description": "Free business names with an open .com, five-year domain prices by registrar, and name availability by extension, as JSON and MCP",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://findadomain.name",
         "Category": "Development"
     },
     {
