@@ -1,5 +1,5 @@
 {
-"count": 2693,
+"count": 2694,
 "entries": [
     {
         "API": "11book",
@@ -17007,6 +17007,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://secuveri.com",
+        "Category": "Security"
+    },
+    {
+        "API": "ShieldLabs",
+        "Description": "Fraud detection API: visitor ID, VPN/proxy/Tor and bot detection, risk scores, multi-accounting and account takeover detection",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://shieldlabs.ai",
         "Category": "Security"
     },
     {
