@@ -1,5 +1,5 @@
 {
-"count": 2699,
+"count": 2700,
 "entries": [
     {
         "API": "11book",
@@ -3127,6 +3127,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://api.skael.de/en/",
+        "Category": "Business"
+    },
+    {
+        "API": "Skip The Rest",
+        "Description": "Find software for small teams and what it costs for your headcount, with the source of each price",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://skiptherest.com",
         "Category": "Business"
     },
     {
