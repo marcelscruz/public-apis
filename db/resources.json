@@ -1,5 +1,5 @@
 {
-"count": 2697,
+"count": 2698,
 "entries": [
     {
         "API": "11book",
@@ -2639,6 +2639,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://companyenrich.com",
+        "Category": "Business"
+    },
+    {
+        "API": "Competitor Ads Analyzer",
+        "Description": "Find long-running ads, selling angles and gaps in Meta Ad Library data you send. Free tier: 20 requests a month",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/awalbawal/api/competitor-ads-analyzer-winners-angles-gaps",
         "Category": "Business"
     },
     {
