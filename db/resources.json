@@ -1,5 +1,5 @@
 {
-"count": 2688,
+"count": 2689,
 "entries": [
     {
         "API": "11book",
@@ -8751,6 +8751,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://the-waterline.com",
+        "Category": "Environment"
+    },
+    {
+        "API": "TossMap",
+        "Description": "Verified US household drop-off data (source URL and last-checked date on every record). Free sample; agents pay per call via x402, no account",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://tossmap.com/data/",
         "Category": "Environment"
     },
     {
