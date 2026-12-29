@@ -2399,6 +2399,7 @@
 ### Security
 | API | Description | Auth | CORS |
 |---|---|---|---|
+| [Anti-Hacker-Alliance](https://anti-hacker-alliance.com/api/) | Real-time IPv4 reputation scoring, proxy detection, and hourly firewall blocklists | `apiKey` | Unknown |
 | [Application Environment Verification](https://github.com/fingerprintjs/aev) | Android library and API to verify the safety of user devices, detect rooted devices and other risks | `apiKey` | Yes |
 | [ArkForge Trust Layer](https://arkforge.fr/trust) | Cryptographic proof API for HTTP exchanges — Ed25519, RFC 3161, and Sigstore Rekor attestation | `apiKey` | Yes |
 | [BinaryEdge](https://docs.binaryedge.io/api-v2.html) | Provide access to BinaryEdge 40fy scanning platform | `apiKey` | Yes |
