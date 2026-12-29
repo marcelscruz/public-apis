@@ -1,5 +1,5 @@
 {
-"count": 2687,
+"count": 2688,
 "entries": [
     {
         "API": "11book",
@@ -15535,6 +15535,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://faxforagents.com",
+        "Category": "Phone"
+    },
+    {
+        "API": "FirmwareIndex",
+        "Description": "REST API and MCP server for Samsung Galaxy firmware: newest build per model and region, patch level and support end. No key for 100 requests a day",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://firmwareindex.com/",
         "Category": "Phone"
     },
     {
