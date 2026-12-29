@@ -2599,6 +2599,7 @@
 | [HeyReagent](https://heyreagent.com) | Independent API for your own LinkedIn account: read your inbox, send messages and invitations, search people, and work with posts, over REST or MCP | `apiKey` | No |
 | [Instagram](https://www.instagram.com/developer/) | Instagram Login, Share on Instagram, Social Plugins and more | `OAuth` | Unknown |
 | [Instagram Posts Generator](https://instagram-posts-generator.vercel.app/) | Generate posts with templates from popular instagram pages. | No | Yes |
+| [Instagram Scraper](https://rapidapi.com/benthepythondev0/api/instagram-scraper-api-profiles-posts-reels-comments) | Public Instagram profiles, posts, reels and comments as JSON, up to 20 per request. Free BASIC 10 calls/mo; PRO $4.99/mo. | `apiKey` | Yes |
 | [Kakao](https://developers.kakao.com/) | Kakao Login, Share on KakaoTalk, Social Plugins and more | `OAuth` | Unknown |
 | [Lanyard](https://github.com/Phineas/lanyard) | Retrieve your presence on Discord through an HTTP REST API or WebSocket | No | Yes |
 | [Limecrawl](https://limecrawl.com) | Public data from TikTok, Instagram, YouTube, Reddit, X, Facebook, Threads and more as JSON: posts, comments, transcripts, ad libraries and TikTok Shop | `apiKey` | No |
