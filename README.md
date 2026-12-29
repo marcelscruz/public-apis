@@ -2850,6 +2850,7 @@
 ### Transportation
 | API | Description | Auth | CORS |
 |---|---|---|---|
+| [3TA](https://3ta.info/ai/) | Live Sabre GDS luxury hotel rates across 2,408 hotels (EN/ZH/JA/KO), VIP privileges, and global private jet charters & empty legs via OAuth 2.0 | `OAuth` | Unknown |
 | [ADS-B Exchange](https://www.adsbexchange.com/data/) | Access real-time and historical data of any and all airborne aircraft | `apiKey` | Unknown |
 | [adsbdb](https://www.adsbdb.com) | Open access to aircraft, airline, and flight route data | No | Yes |
 | [airportsapi](https://airport-web.appspot.com/api/docs/) | Get name and website-URL for airports by ICAO code | No | Unknown |
