@@ -1,5 +1,5 @@
 {
-"count": 2717,
+"count": 2718,
 "entries": [
     {
         "API": "11book",
@@ -10895,6 +10895,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://www.moogleapi.com/",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "MTG Deck With",
+        "Description": "Competitive Magic: The Gathering decks by card, format metagames and tournament decklists",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://mtg.deck-with.com/developers",
         "Category": "Games & Comics"
     },
     {
