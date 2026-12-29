@@ -1,5 +1,5 @@
 {
-"count": 2704,
+"count": 2705,
 "entries": [
     {
         "API": "11book",
@@ -10063,6 +10063,14 @@
         "Auth": "OAuth",
         "Cors": "yes",
         "Link": "https://api.youneedabudget.com/",
+        "Category": "Finance"
+    },
+    {
+        "API": "ZeroTerm",
+        "Description": "Official SEC EDGAR XBRL, Form 8-K/4, US Treasury yield curves, FRED macro, and global market snapshots via OpenAPI, Markdown, and 24-tool MCP",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://www.zeroterm.com",
         "Category": "Finance"
     },
     {
