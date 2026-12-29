@@ -1,5 +1,5 @@
 {
-"count": 2713,
+"count": 2714,
 "entries": [
     {
         "API": "11book",
@@ -13375,6 +13375,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://newclinicfeed.com",
+        "Category": "Health"
+    },
+    {
+        "API": "NewScience",
+        "Description": "FDA decision dates, expected and posted drug trial results, biotech cash runway, patents and deals, each entry with its source",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://newscience.ac/biotech-data-api",
         "Category": "Health"
     },
     {
