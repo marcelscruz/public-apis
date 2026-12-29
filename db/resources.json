@@ -1,5 +1,5 @@
 {
-"count": 2701,
+"count": 2700,
 "entries": [
     {
         "API": "11book",
@@ -13823,14 +13823,6 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://reqbeat.com",
-        "Category": "Jobs"
-    },
-    {
-        "API": "SalesJobs.Now",
-        "Description": "Open sales roles and employer-stated base/OTE salary benchmarks across 5,000+ companies via keyless JSON API, CSV and MCP",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://salesjobs.now/data",
         "Category": "Jobs"
     },
     {
