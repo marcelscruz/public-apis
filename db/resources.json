@@ -1,5 +1,5 @@
 {
-"count": 2716,
+"count": 2717,
 "entries": [
     {
         "API": "11book",
@@ -9687,6 +9687,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://oaio.io/developers",
+        "Category": "Finance"
+    },
+    {
+        "API": "OBM",
+        "Description": "Brazilian market data: funds, B3 equities, FIIs, ETFs, BDRs, Treasury bonds, private debt and economic calendar",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://obm.com.br",
         "Category": "Finance"
     },
     {
