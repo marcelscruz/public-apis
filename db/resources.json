@@ -1,5 +1,5 @@
 {
-"count": 2702,
+"count": 2703,
 "entries": [
     {
         "API": "11book",
@@ -7135,6 +7135,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://webscraping.ai/",
+        "Category": "Development"
+    },
+    {
+        "API": "What Can I Host",
+        "Description": "Look up CPU, memory and storage estimates for self-hosted apps and size a stack of services",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://whatcanihost.com",
         "Category": "Development"
     },
     {
