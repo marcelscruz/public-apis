@@ -1,5 +1,5 @@
 {
-"count": 2700,
+"count": 2701,
 "entries": [
     {
         "API": "11book",
@@ -17535,6 +17535,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://www.aiplannermail.com",
+        "Category": "Shopping"
+    },
+    {
+        "API": "Stofscout",
+        "Description": "Compare robot and stick vacuums by specifications and current prices at Dutch retailers",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://stofscout.nl",
         "Category": "Shopping"
     },
     {
