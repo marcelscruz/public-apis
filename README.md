@@ -2957,6 +2957,7 @@
 | API | Description | Auth | CORS |
 |---|---|---|---|
 | [Auto.dev](https://docs.auto.dev/v2/cli-mcp-sdk) | Automotive data APIs for VIN decoding, vehicle listings, payments, recalls, and specs | `apiKey` | Unknown |
+| [BMWAIR](https://airbmw.ru) | BMW, MINI, Rolls-Royce, and BMW Motorrad 17-char VIN decoder (WMI, model, chassis, plant, EU/US/Korea/China LBV) and S-codes; not affiliated with BMW AG | No | Yes |
 | [Brazilian Vehicles and Prices](https://deividfortuna.github.io/fipe/) | Vehicles information from Fundação Instituto de Pesquisas Econômicas - Fipe | No | No |
 | [Car List API](https://carlistapi.com/) | Vehicle data API for year, make, model, trim, engine specs, powersports, make logos and VIN decoding, built for developers and automotive apps | `apiKey` | Yes |
 | [CarAPI](https://carapi.app) | The developer friendly vehicle API. Make, model, trims and more via a RESTFul API | `apiKey` | No |
