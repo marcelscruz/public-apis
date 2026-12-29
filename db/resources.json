@@ -1,5 +1,5 @@
 {
-"count": 2703,
+"count": 2704,
 "entries": [
     {
         "API": "11book",
@@ -14719,6 +14719,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://github.com/datastreamapp/api-docs",
+        "Category": "Open Data"
+    },
+    {
+        "API": "DEEP Data",
+        "Description": "Live, cited weather, Atlantic storms, earthquakes, FX, freight corridors, World Bank, and commodity alerts via REST and MCP",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://data.wearedeepworks.com",
         "Category": "Open Data"
     },
     {
