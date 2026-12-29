@@ -1,5 +1,5 @@
 {
-"count": 2711,
+"count": 2712,
 "entries": [
     {
         "API": "11book",
@@ -14191,6 +14191,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.musixmatch.com/pro/api/",
+        "Category": "Music"
+    },
+    {
+        "API": "Open Vinyl",
+        "Description": "Free CC0 catalog of 8.1M vinyl pressings and 3.94M albums via barcode, ISRC, or search",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://openvinyl.dev",
         "Category": "Music"
     },
     {
