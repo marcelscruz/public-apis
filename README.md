@@ -1566,6 +1566,7 @@
 | [Comic Vine](https://comicvine.gamespot.com/api/documentation) | Comics | No | Unknown |
 | [Crafatar](https://crafatar.com) | API for Minecraft skins and faces | No | Yes |
 | [Cross Universe](https://crossuniverse.psychpsyo.com/apiDocs.html) | Cross Universe Card Data | No | Yes |
+| [cs2.sh](https://cs2.sh/) | The price API for Counter-Strike 2. Live listings, bid and ask every ~5 minutes, OHLC history from 5m to 1d, and sale history back to 2013. | `apiKey` | No |
 | [CSGO](https://bymykel.github.io/CSGO-API/) | An unofficial JSON API for Counter-Strike: Global Offensive | No | No |
 | [Deck of Cards](https://deckofcardsapi.com/) | Deck of Cards | No | Unknown |
 | [Deckodex](https://deckodex.com/developers) | Free trading card game database, sets and tournament meta for Gundam Card Game, Cyberpunk TCG and Naruto Card Game (OpenAPI 3.1) | No | Yes |
