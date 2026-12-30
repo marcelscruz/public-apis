@@ -1,5 +1,5 @@
 {
-"count": 2730,
+"count": 2731,
 "entries": [
     {
         "API": "11book",
@@ -18959,6 +18959,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://goalprior.com",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "GPX Toys",
+        "Description": "Analyze, repair and merge GPX tracks for hiking, running and cycling, or convert them to FIT courses",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://gpx.toys/",
         "Category": "Sports & Fitness"
     },
     {
