@@ -1,5 +1,5 @@
 {
-"count": 2743,
+"count": 2744,
 "entries": [
     {
         "API": "11book",
@@ -6831,6 +6831,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://scrapfly.io",
+        "Category": "Development"
+    },
+    {
+        "API": "Scrapia",
+        "Description": "Web scraping API returning structured JSON for Zillow, Rightmove, Airbnb, Google Maps, Amazon and jobs",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://scrapia.tech",
         "Category": "Development"
     },
     {
