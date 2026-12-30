@@ -1,5 +1,5 @@
 {
-"count": 2727,
+"count": 2728,
 "entries": [
     {
         "API": "11book",
@@ -18839,6 +18839,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://endzoneapi.com",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "esports-odds",
+        "Description": "Esports betting odds from bookmakers and prediction markets, matched across sources, with price history; free tier",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://esports-odds.com",
         "Category": "Sports & Fitness"
     },
     {
