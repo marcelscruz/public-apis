@@ -1,5 +1,5 @@
 {
-"count": 2738,
+"count": 2739,
 "entries": [
     {
         "API": "11book",
@@ -16927,6 +16927,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://defend.network",
+        "Category": "Security"
+    },
+    {
+        "API": "DomainIntel",
+        "Description": "RDAP/WHOIS, domain age, DNS records, email security and HTTP security-header grade",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/elnekaveapis/api/domainintel-api",
         "Category": "Security"
     },
     {
