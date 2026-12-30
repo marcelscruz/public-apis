@@ -123,6 +123,7 @@
 | [AtmoRouter](https://atmorouter.dev) | OpenAI- and Anthropic-compatible LLM API: one key for chat completions, streaming and tools, billed per token from a prepaid balance | `apiKey` | No |
 | [Audo](https://audo.ai) | Audio/video toolkit: speech generation, voice cloning, cleanup, transcription and editing | No | No |
 | [Azurade](https://azurade.com) | Image and video generation with 30+ models (Veo, Seedance, Nano Banana) over one REST API, paid per generation from credits that never expire | `apiKey` | Yes |
+| [BenchGecko](https://benchgecko.ai) | AI model prices per provider with the seller named, benchmark scores with their sources, price history as CSV and BenchGecko's own model tests | No | Yes |
 | [BF16](https://bf16.ai) | OpenAI- and Anthropic-compatible LLM API for long-context open-weight models, with auto-routing aliases, prepaid per-token billing and zero data retention | `apiKey` | Yes |
 | [BoxTrack](https://box-track.com/developers) | Turn a photo or short video into a counted item list: names, quantities, brands, condition, value | `apiKey` | No |
 | [BullModel](https://www.bullmodel.com) | OpenAI- and Anthropic-compatible LLM gateway for 240+ live-priced models (Claude, GPT, Gemini, DeepSeek, Qwen) with USD pay-as-you-go billing | `apiKey` | No |
@@ -206,6 +207,7 @@
 | [Prismix Status API](https://prismix.dev) | Real-time uptime and incident status for 75+ AI services (OpenAI, Anthropic, Cursor, Gemini) | No | Yes |
 | [PrivateByte Inference](https://privatebyte.com/inference) | OpenAI- and Anthropic-compatible multi-model LLM inference gateway with zero data retention and pay-as-you-go billing | `apiKey` | Yes |
 | [QCode](https://qcode.cc) | Independent API service for AI coding tools: one key, Anthropic Messages, OpenAI and Gemini protocols. Plans from $9 / 30 days | `apiKey` | Yes |
+| [QuAlpha](https://qualpha.cv) | OpenAI-compatible gateway for 548 AI models, one key, pay per token with crypto top-ups from $5 | `apiKey` | No |
 | [ReadAloud](https://readaloudai.org) | Streaming text to speech for voice agents and apps: about 250 ms to first audio, OpenAI-compatible endpoint, 25+ languages, batch speech to text | `apiKey` | No |
 | [RepoForAI](https://repoforai.com/developers) | Free public REST API, Streamable HTTP MCP (/mcp), and dynamic SVG badges for live open-source AI GitHub trends, health scores, and SPDX license checks | No | Yes |
 | [Requesty](https://www.requesty.ai) | OpenAI-compatible gateway that routes requests to 600+ models from 30+ providers, with fallbacks, caching and spend tracking | `apiKey` | Yes |
@@ -225,6 +227,7 @@
 | [SparkRay](https://sparkray.ai) | Unified pay-as-you-go USD API for 190+ image, video, audio, and LLM models with free pre-run quotes, OpenAI/Anthropic chat endpoints, and hosted MCP | `apiKey` | Yes |
 | [Standard Compute](https://standardcompute.com) | OpenAI- and Anthropic-compatible LLM router for AI coding agents that sends each step to the cheapest capable model, on monthly plans from $19 | `apiKey` | Yes |
 | [Straitly](https://straitly.ai) | OpenAI- and Anthropic-compatible AI gateway with one API key for 100+ models including Claude, GPT, Gemini, Grok and DeepSeek | `apiKey` | No |
+| [Studio Router](https://studiorouter.com) | Generate and edit video, images and audio (Seedance, Muse, Wan, GPT Image, Nano Banana) from multiple providers through one REST API or MCP, pay as you go | `apiKey` | Yes |
 | [Summarize Text with AI](https://apyhub.com/utility/ai-summarize) | This API generates customizable summaries of text and web pages using AI | `apiKey` | Yes |
 | [SuperToken](https://supertoken.id/docs) | OpenAI- and Anthropic-compatible prepaid AI API marketplace with 50+ models and permanent free tiers | `apiKey` | Unknown |
 | [Suprsonic](https://suprsonic.ai) | One API key for AI agents: web search, scraping, company and people data, speech, images and research. 200 free credits, no card needed | `apiKey` | No |
@@ -728,6 +731,7 @@
 | [PunkPrice](https://punkprice.com) | CryptoPunks floor price since 2017 replayed from the marketplace contract, daily floors per trait and a valuation per punk | No | Yes |
 | [RealCryptoCap](https://realcryptocap.com/api) | Real crypto market cap without stables, wrapped or tokenized assets: native Top 500, coin lookup and market briefs (paid Pro/Ultra) | `apiKey` | Yes |
 | [ReserveWatch](https://thereservewatch.com) | Public-ledger supply, holders, liquidity and issuer controls for gold, silver and other commodity tokens on XRPL, Solana, Stellar and Ethereum, per ledger | No | No |
+| [RWA LP](https://rwalp.app) | Live on-chain tokenized stock & ETF liquidity pool TVL, net LP fees, active-liquidity dilution and MCP across ETH, SOL, Base, BSC and Robinhood | No | Yes |
 | [send21](https://send21.io) | Crypto pay links and API for people and AI agents: non-custodial BTC, Lightning, USDC, USDT, EURC, SOL and ETH payment requests | `apiKey` | No |
 | [Sharpe](https://sharpe.ai) | Crypto market data for funding, futures, options, arbitrage, narratives, and news | No | No |
 | [SoChain](https://sochain.com) | Bitcoin, Litecoin, Dogecoin and Zcash balances, transactions and blocks | No | Yes |
@@ -869,6 +873,7 @@
 | [Autom](https://www.autom.dev) | Our SERP API delivers lightning-fast Google search results at unbeatable prices. Built for developers who need reliable, scalable access to search data without the complexity of web scraping or CAPTCHA challenges. | `apiKey` | Yes |
 | [AutoWP](https://autowp.cloud) | WordPress content automation: AI writes, illustrates and publishes SEO-ready posts on a schedule, plus hosted sites and a remote MCP server | `apiKey` | No |
 | [Azure DevOps](https://docs.microsoft.com/en-us/rest/api/azure/devops) | The Azure DevOps basic components of a REST API request/response pair | `apiKey` | Unknown |
+| [Beamfar Website Check](https://beamfar.com) | Check if a website is down, and its SSL certificate, DNS records and domain expiry, without a key | No | Yes |
 | [Beeceptor](https://beeceptor.com/) | Build a mock Rest API endpoint in seconds | No | Yes |
 | [Bitbucket](https://developer.atlassian.com/bitbucket/api/2/reference/) | Bitbucket API | `OAuth` | Unknown |
 | [BlenderAPI](https://blenderapi.com/docs) | Remote Streamable HTTP MCP and REST API for Blender Cycles rendering with upfront estimates and capped per-frame billing | `apiKey` | Unknown |
@@ -908,6 +913,7 @@
 | [DigitalOcean Status](https://status.digitalocean.com/api) | Status of all DigitalOcean services | No | Unknown |
 | [DigMyName](https://digmyname.com) | Domain availability across 50+ TLDs, with registration, renewal and transfer prices compared at 6 registrars | No | Yes |
 | [Discord Timestamp Generator](https://discordtimestampgen.com) | Turns an ISO 8601 datetime or a Unix time into Discord timestamp codes in all 7 styles, with a format list endpoint and an OpenAPI 3.1 spec | No | Yes |
+| [DNS.Tools](https://dns.tools) | DNS, WHOIS/RDAP, DNSSEC, SSL and email security lookups. Free tier | `apiKey` | Yes |
 | [Docker Hub](https://docs.docker.com/docker-hub/api/latest/) | Interact with Docker Hub | `apiKey` | Yes |
 | [DomainDb Info](https://api.domainsdb.info/) | Domain name search to find all domains containing particular words/phrases/etc | No | Unknown |
 | [domscout](https://www.domscout.io) | Capture web pages as screenshots, PDFs or Markdown, list the pages of a site and check pages for changes. Free tier | `apiKey` | No |
@@ -1041,6 +1047,7 @@
 | [scraperBox](https://scraperbox.com/) | Undetectable web scraping API | `apiKey` | Yes |
 | [ScrapeUnblocker](https://www.scrapeunblocker.com) | Web scraping API that renders every page in a real browser, gets past Cloudflare, DataDome, PerimeterX and Akamai, and returns HTML or parsed JSON | `apiKey` | No |
 | [Scrapfly](https://scrapfly.io) | Scrapfly is an enterprise-grade solution providing Web Scraping API that aims to simplify the scraping process by managing everything: real browser rendering, rotating proxies, and fingerprints (TLS, HTTP, browser) to bypass all major anti-bots. | `apiKey` | No |
+| [Scrapia](https://scrapia.tech) | Web scraping API returning structured JSON for Zillow, Rightmove, Airbnb, Google Maps, Amazon and jobs | `apiKey` | No |
 | [ScrapingAnt](https://scrapingant.com) | Headless Chrome scraping with a simple API | `apiKey` | Unknown |
 | [ScrapingDog](https://www.scrapingdog.com/) | Proxy API for Web scraping | `apiKey` | Unknown |
 | [ScrapingRabbit](https://scrapingrabbit.com) | Web scraping API with 144 JSON endpoints for Google, Amazon, Walmart, YouTube, TikTok, Instagram and X data, plus an MCP server | `apiKey` | No |
@@ -1664,6 +1671,7 @@
 | [Vice City](https://vice-city.app) | Sourced GTA 6 data: characters, places, vehicles, missions and the Leonida map in 14 languages | `apiKey` | Yes |
 | [Warface (non-official)](https://api.wfstats.cf) | Official API proxy with better data structure and more features | No | No |
 | [Wargaming.net](https://developers.wargaming.net/) | Wargaming.net info and stats | `apiKey` | No |
+| [WhatTrack](https://whattrack.io/api/) | UK Pokémon card prices in pounds, from real UK sales including live shows. Estimates are marked. 100 free requests a day | `apiKey` | No |
 | [When is next MCU film](https://github.com/DiljotSG/MCU-Countdown/blob/develop/docs/API.md) | Upcoming MCU film information | No | Unknown |
 | [WOK](https://woksteamapi.com) | Steam inventories and item prices for eight games, plus public player profiles and bans | `apiKey` | No |
 | [Wordle Hints Today Api](https://wordlehintstoday.org/wordle-api) | Returns the most recent NYT Wordle answer in a single clean JSON object. Ideal for daily widgets and status bots | No | Yes |
@@ -2457,6 +2465,7 @@
 | [CompliAPI](https://compliapi.com) | Sanctions screening: crypto addresses, emails, websites, IDs and countries against OFAC, EU, UK and 10+ lists | `apiKey` | Yes |
 | [cve.day](https://cve.day) | Public vulnerability records merged from the CVE List, NVD, GitHub Advisories, OSV, CISA KEV and EPSS, with semantic search | No | Yes |
 | [Defend Network](https://defend.network) | Free no-auth JSON feed of exploited CVEs with CVSS, EPSS and CISA KEV status | No | Yes |
+| [DomainIntel](https://rapidapi.com/elnekaveapis/api/domainintel-api) | RDAP/WHOIS, domain age, DNS records, email security and HTTP security-header grade | `apiKey` | Yes |
 | [DomScan](https://domscan.net) | Domain, DNS, WHOIS/RDAP, TLS, email, brand and web intelligence | `apiKey` | Yes |
 | [Duckity](https://duckity.com) | Don't let AI simplify abusing your system. Protect your auth forms and other features with Duckity. Cross-platform, developer-first, made for UX | `OAuth` | Yes |
 | [EmailRep](https://docs.emailrep.io/) | Email address threat and risk prediction | No | Unknown |
