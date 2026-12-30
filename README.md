@@ -1581,8 +1581,8 @@
 | [PalBreeder](https://palbreeder.org) | Palworld breeding data as JSON: 299 Pals, parent combos and passive skills | No | Yes |
 | [PandaScore](https://developers.pandascore.co/) | E-sports games and results | `apiKey` | Unknown |
 | [Path of Exile](https://www.pathofexile.com/developer/docs) | Path of Exile Game Information | `OAuth` | Unknown |
-| [PlayerDB](https://playerdb.co/) | Query Minecraft, Steam and XBox Accounts | No | Unknown |
 | [PlayDailyNow](https://playdailynow.com) | 24 free daily browser puzzle, trivia, and benchmark games with deterministic UTC seeds | No | Yes |
+| [PlayerDB](https://playerdb.co/) | Query Minecraft, Steam and XBox Accounts | No | Unknown |
 | [PokeInvest](https://www.pokeinvest.io/data-api) | Pokémon card prices from real sales by grade, PSA populations and a card scanner | `apiKey` | Yes |
 | [Poker Odds Equity EV Calculator & Advice](https://rapidapi.com/vintarok-vintarok-default/api/poker-odds-equity-ev-calculator-advice-api) | Poker odds, equity & EV calculator with hand/decision advice | `apiKey` | Yes |
 | [Pokéapi](https://pokeapi.co) | Pokémon Information | No | Unknown |
