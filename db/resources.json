@@ -1,5 +1,5 @@
 {
-"count": 2729,
+"count": 2730,
 "entries": [
     {
         "API": "11book",
@@ -4455,6 +4455,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://docs.solana.com/developing/clients/jsonrpc-api",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "StrictScore",
+        "Description": "Fundamental crypto ratings (0-100) across 6 pillars, market health, risk flags, and post-quantum readiness for 960+ coins via REST API and MCP",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://strictscore.com",
         "Category": "Cryptocurrency"
     },
     {
