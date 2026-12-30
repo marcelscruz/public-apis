@@ -1,5 +1,5 @@
 {
-"count": 2734,
+"count": 2735,
 "entries": [
     {
         "API": "11book",
@@ -11999,6 +11999,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://mapricot.com/",
+        "Category": "Geocoding"
+    },
+    {
+        "API": "Masonic Atlas",
+        "Description": "Locations, profiles and meeting schedules for 14,390 Masonic lodges and places worldwide",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://masonicatlas.org",
         "Category": "Geocoding"
     },
     {
