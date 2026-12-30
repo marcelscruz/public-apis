@@ -1,5 +1,5 @@
 {
-"count": 2731,
+"count": 2732,
 "entries": [
     {
         "API": "11book",
@@ -2999,6 +2999,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://markerapi.com",
+        "Category": "Business"
+    },
+    {
+        "API": "MessageBot",
+        "Description": "MessageBot is an enterprise communication platform that helps businesses across India automate customer communication",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://messagebot.in/",
         "Category": "Business"
     },
     {
