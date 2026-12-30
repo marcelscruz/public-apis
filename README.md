@@ -2525,6 +2525,7 @@
 | [Crossly](https://crossly.net) | List an item once to eBay, Poshmark, Mercari, Depop and Etsy; manage inventory, orders and offers | `apiKey` | Yes |
 | [DeX](https://dex.sy) | Syrian online store builder: manage products, variants, stock, categories and orders of a DeX store via REST API and webhooks | `apiKey` | No |
 | [Digi-Key](https://www.digikey.com/en/resources/api-solutions) | Retrieve price and inventory of electronic components as well as place orders | `OAuth` | Unknown |
+| [Does It Take Bitcoin?](https://data.bitcoinionaire.com/api.html) | Whether luxury brands and sellers accept cryptocurrency, with the date checked and a source for each | No | Yes |
 | [Dropify](https://dropify.cloud/) | Restocks, new drops and stock at official artist and brand merch stores | `apiKey` | No |
 | [E-Commerce APIs](https://apyhub.com/catalog/commerce-quick-tools) | All around e-commerce APIs. Generate QR codes, product categories and thumbnails, barcodes and many more. | `apiKey` | Yes |
 | [eBay](https://developer.ebay.com/) | Sell and Buy on eBay | `OAuth` | Unknown |
