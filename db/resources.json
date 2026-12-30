@@ -1,5 +1,5 @@
 {
-"count": 2733,
+"count": 2734,
 "entries": [
     {
         "API": "11book",
@@ -9855,6 +9855,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://portfoliooptimizer.io/",
+        "Category": "Finance"
+    },
+    {
+        "API": "PredSpread (Diaphano Data)",
+        "Description": "Live Polymarket and Kalshi prediction market odds, spreads, and 24h movers",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://diaphano.us/markets/",
         "Category": "Finance"
     },
     {
