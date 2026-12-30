@@ -1616,6 +1616,7 @@
 | [Multilingual Truth or Dare Game ](https://rapidapi.com/vintarok-vintarok-default/api/multilingual-truth-or-dare-party-date-game-api) | Truth or Dare party/date game with multilingual support and random challenges | `apiKey` | Yes |
 | [Nookipedia](https://api.nookipedia.com/) | Animal Crossing game data including villagers, items, and events | `apiKey` | Unknown |
 | [Open Trivia](https://opentdb.com/api_config.php) | Trivia Questions | No | Unknown |
+| [OttersPlay](https://ottersplay.com/mcp-server/) | Public read-only Streamable HTTP MCP API to search 160+ free casual browser games and daily puzzles by genre and controls | No | Yes |
 | [PalBreeder](https://palbreeder.org) | Palworld breeding data as JSON: 299 Pals, parent combos and passive skills | No | Yes |
 | [PandaScore](https://developers.pandascore.co/) | E-sports games and results | `apiKey` | Unknown |
 | [Path of Exile](https://www.pathofexile.com/developer/docs) | Path of Exile Game Information | `OAuth` | Unknown |
