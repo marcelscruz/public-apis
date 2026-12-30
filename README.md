@@ -1051,6 +1051,7 @@
 | [ScreenshotOne.com](https://screenshotone.com/) | Convert URLs, HTML, or Markdown into PNG, JPEG, WebP, or PDF with a simple screenshot API | `apiKey` | Yes |
 | [Scrnify](https://scrnify.com/docs) | Screenshot and video capture API to transform any URL into high-quality images and recordings | `apiKey` | Yes |
 | [SearchApi](https://www.searchapi.io/) | Real-Time Google SERP API | `apiKey` | No |
+| [Searlo](https://searlo.tech) | Live data API: search results pages with the AI Overview, news, maps, shopping, and ChatGPT, Gemini and Copilot answers with their sources, as JSON | `apiKey` | No |
 | [SearXNG](https://docs.searxng.org/dev/search_api.html) | Open-source meta-search engine aggregating results from multiple sources | No | Yes |
 | [Sent.dm](https://sent.dm) | Sent is a unified API for messaging across SMS and apps like WhatsApp | `apiKey` | Yes |
 | [SEO Score](https://seoscoreapi.com) | Comprehensive SEO audit with 28 checks, scoring, and prioritized recommendations | `apiKey` | Yes |
