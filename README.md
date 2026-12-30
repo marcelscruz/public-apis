@@ -2803,6 +2803,7 @@
 | [Tredict](https://www.tredict.com/blog/oauth_docs/) | Get and set activities, health data and more | `OAuth` | Unknown |
 | [UFCalendar Fight Data](https://www.ufcalendar.com/developers) | UFC, PFL, OKTAGON, BKFC and RIZIN events, results, round stats, rankings history | `apiKey` | Yes |
 | [Wger](https://wger.de/en/software/api) | Workout manager data as exercises, muscles or equipment | `apiKey` | Unknown |
+| [WorldSkiMap](https://worldskimap.com/open-data) | Open data for 5,783 ski resorts worldwide: OSM longest runs, 7-day snow, ERA5 history, Epic/Ikon/Indy passes and pass calculator; REST + remote MCP | No | Yes |
 | [YorkerAPI](https://yorkerapi.com) | Cricket ball by ball in every format, men's and women's, with players, ratings and match odds | `apiKey` | Yes |
 | [Your Move - Exercise API](https://ymove.app/exercise-api) | Exercise API with 2,200+ real HD exercise videos filmed with trainers. Muscle, equipment and difficulty filters, workout and program generation. | `apiKey` | Yes |
 
