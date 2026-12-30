@@ -1,5 +1,5 @@
 {
-"count": 2724,
+"count": 2725,
 "entries": [
     {
         "API": "11book",
@@ -13719,6 +13719,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://freehire.me/jobs-api",
+        "Category": "Jobs"
+    },
+    {
+        "API": "Frontrunner Jobs",
+        "Description": "Open jobs worldwide as keyless JSON: search by role, place, pay, level and visa sponsorship, plus a remote MCP server",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://jobsfrontrunner.com/developers",
         "Category": "Jobs"
     },
     {
