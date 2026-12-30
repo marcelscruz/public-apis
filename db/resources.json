@@ -1,5 +1,5 @@
 {
-"count": 2719,
+"count": 2720,
 "entries": [
     {
         "API": "11book",
@@ -8271,6 +8271,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://mailcheck.moersbergerit.de",
+        "Category": "Email"
+    },
+    {
+        "API": "MailCheck Edge API",
+        "Description": "Email deliverability and disposable-provider blocker (200+ domains), typo detection, batch validation, and MX/SPF/DMARC/BIMI/MTA-STS audit (500 free/mo)",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/jiratthapol/api/mailcheck-email-disposable-mx-spf-dmarc-validator",
         "Category": "Email"
     },
     {
