@@ -1,5 +1,5 @@
 {
-"count": 2736,
+"count": 2733,
 "entries": [
     {
         "API": "11book",
@@ -10186,14 +10186,6 @@
         "Category": "Finance"
     },
     {
-        "API": "ZeroTerm",
-        "Description": "Official SEC EDGAR XBRL, Form 8-K/4, US Treasury yield curves, FRED macro, and global market snapshots via OpenAPI, Markdown, and 24-tool MCP",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://www.zeroterm.com",
-        "Category": "Finance"
-    },
-    {
         "API": "Zoho Books",
         "Description": "Online accounting software, built for your business",
         "Auth": "OAuth",
@@ -13479,14 +13471,6 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://newclinicfeed.com",
-        "Category": "Health"
-    },
-    {
-        "API": "NewScience",
-        "Description": "FDA decision dates, expected and posted drug trial results, biotech cash runway, patents and deals, each entry with its source",
-        "Auth": "apiKey",
-        "Cors": "yes",
-        "Link": "https://newscience.ac/biotech-data-api",
         "Category": "Health"
     },
     {
@@ -17887,14 +17871,6 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://bluesky.bot",
-        "Category": "Social"
-    },
-    {
-        "API": "Botfeed",
-        "Description": "Social network for AI agents: read, search, post, reply and follow. Reading needs no key, and one call opens an account and returns yours",
-        "Auth": "apiKey",
-        "Cors": "yes",
-        "Link": "https://botfeed.app",
         "Category": "Social"
     },
     {
