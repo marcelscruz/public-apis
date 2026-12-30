@@ -225,6 +225,7 @@
 | [SparkRay](https://sparkray.ai) | Unified pay-as-you-go USD API for 190+ image, video, audio, and LLM models with free pre-run quotes, OpenAI/Anthropic chat endpoints, and hosted MCP | `apiKey` | Yes |
 | [Standard Compute](https://standardcompute.com) | OpenAI- and Anthropic-compatible LLM router for AI coding agents that sends each step to the cheapest capable model, on monthly plans from $19 | `apiKey` | Yes |
 | [Straitly](https://straitly.ai) | OpenAI- and Anthropic-compatible AI gateway with one API key for 100+ models including Claude, GPT, Gemini, Grok and DeepSeek | `apiKey` | No |
+| [Studio Router](https://studiorouter.com) | Generate and edit video, images and audio (Seedance, Muse, Wan, GPT Image, Nano Banana) from multiple providers through one REST API or MCP, pay as you go | `apiKey` | Yes |
 | [Summarize Text with AI](https://apyhub.com/utility/ai-summarize) | This API generates customizable summaries of text and web pages using AI | `apiKey` | Yes |
 | [SuperToken](https://supertoken.id/docs) | OpenAI- and Anthropic-compatible prepaid AI API marketplace with 50+ models and permanent free tiers | `apiKey` | Unknown |
 | [Suprsonic](https://suprsonic.ai) | One API key for AI agents: web search, scraping, company and people data, speech, images and research. 200 free credits, no card needed | `apiKey` | No |
@@ -729,6 +730,7 @@
 | [PunkPrice](https://punkprice.com) | CryptoPunks floor price since 2017 replayed from the marketplace contract, daily floors per trait and a valuation per punk | No | Yes |
 | [RealCryptoCap](https://realcryptocap.com/api) | Real crypto market cap without stables, wrapped or tokenized assets: native Top 500, coin lookup and market briefs (paid Pro/Ultra) | `apiKey` | Yes |
 | [ReserveWatch](https://thereservewatch.com) | Public-ledger supply, holders, liquidity and issuer controls for gold, silver and other commodity tokens on XRPL, Solana, Stellar and Ethereum, per ledger | No | No |
+| [RWA LP](https://rwalp.app) | Live on-chain tokenized stock & ETF liquidity pool TVL, net LP fees, active-liquidity dilution and MCP across ETH, SOL, Base, BSC and Robinhood | No | Yes |
 | [send21](https://send21.io) | Crypto pay links and API for people and AI agents: non-custodial BTC, Lightning, USDC, USDT, EURC, SOL and ETH payment requests | `apiKey` | No |
 | [Sharpe](https://sharpe.ai) | Crypto market data for funding, futures, options, arbitrage, narratives, and news | No | No |
 | [SoChain](https://sochain.com) | Bitcoin, Litecoin, Dogecoin and Zcash balances, transactions and blocks | No | Yes |
@@ -909,6 +911,7 @@
 | [DigitalOcean Status](https://status.digitalocean.com/api) | Status of all DigitalOcean services | No | Unknown |
 | [DigMyName](https://digmyname.com) | Domain availability across 50+ TLDs, with registration, renewal and transfer prices compared at 6 registrars | No | Yes |
 | [Discord Timestamp Generator](https://discordtimestampgen.com) | Turns an ISO 8601 datetime or a Unix time into Discord timestamp codes in all 7 styles, with a format list endpoint and an OpenAPI 3.1 spec | No | Yes |
+| [DNS.Tools](https://dns.tools) | DNS, WHOIS/RDAP, DNSSEC, SSL and email security lookups. Free tier | `apiKey` | Yes |
 | [Docker Hub](https://docs.docker.com/docker-hub/api/latest/) | Interact with Docker Hub | `apiKey` | Yes |
 | [DomainDb Info](https://api.domainsdb.info/) | Domain name search to find all domains containing particular words/phrases/etc | No | Unknown |
 | [domscout](https://www.domscout.io) | Capture web pages as screenshots, PDFs or Markdown, list the pages of a site and check pages for changes. Free tier | `apiKey` | No |
@@ -1036,6 +1039,7 @@
 | [Rustyard](https://rustyard.store) | Search a catalog of open-source Rust apps and look up Rust alternatives to well-known programs | No | Yes |
 | [Scrape.ly](https://scrape.ly) | Run ready-made scrapers for sites like Google Maps, Amazon and LinkedIn in the cloud and fetch structured JSON results | `apiKey` | Yes |
 | [ScrapeBeaver](https://scrapebeaver.com) | Google Search, News, Images, Videos and AI Overview results as JSON for developers and AI agents, with an MCP server and 100 free credits a month | `apiKey` | No |
+| [ScrapeIt](https://www.scrapeit.io) | Extract public pages as HTML or Markdown and retrieve search results as JSON | `apiKey` | Unknown |
 | [ScrapeNinja](https://scrapeninja.net) | Scraping API with Chrome fingerprint and residential proxies | `apiKey` | Unknown |
 | [ScraperApi](https://www.scraperapi.com) | Easily build scalable web scrapers | `apiKey` | Unknown |
 | [scraperBox](https://scraperbox.com/) | Undetectable web scraping API | `apiKey` | Yes |
@@ -1427,6 +1431,7 @@
 | [FundedThisWeek](https://fundedthisweek.com/startup-funding-api/) | Daily U.S. SEC EDGAR Form D operating startup funding raises with 86% fund/SPV noise stripped, verified domains, summaries and live ATS hiring counts | No | Yes |
 | [FXMacroData](https://fxmacrodata.com/) | Real-time forex macroeconomic API for all major currency pairs sourced from central bank announcements | `apiKey` | Yes |
 | [German Tax Calculator](https://rechner-hub.de) | Tax calculations for Germany: income tax, crypto, commuter allowance, and more | `apiKey` | No |
+| [GlobalCostCalc](https://globalcostcalc.com/api-docs/) | Free 2026-2027 import duty, freelance tax (6 countries), S-Corp vs LLC & Amazon FBA margin API (JSON/CSV) | No | Yes |
 | [Gloom News](https://gloom.sh/news) | Clustered real-time financial news with ticker links, sentiment, and WebSocket streaming | `apiKey` | Yes |
 | [GoldPrice Earth](https://goldprice.earth) | Live gold price in 199 countries in local currency, with import duty, VAT and dealer premium. JSON and CSV | No | Yes |
 | [IBANforge](https://ibanforge.com) | IBAN and bank/BIC reference checks, with sourced results and a keyless validation trial | `apiKey` | No |
@@ -1465,6 +1470,7 @@
 | [Polymarket](https://docs.polymarket.com) | Prediction market data including markets, prices, and order book | `apiKey` | Yes |
 | [PolyOdds AI](https://www.polyoddsai.com) | Prediction market data and AI probability estimates API with public grading, MCP server, SDKs and a free tier. | `apiKey` | Yes |
 | [Portfolio Optimizer](https://portfoliooptimizer.io/) | Portfolio analysis and optimization | No | Yes |
+| [PredSpread (Diaphano Data)](https://diaphano.us/markets/) | Live Polymarket and Kalshi prediction market odds, spreads, and 24h movers | No | Yes |
 | [Priorcase](https://priorcase.com) | Precedent search for markets: past moments that look like a given one, with what followed each | `apiKey` | No |
 | [Quotelinks](https://www.quotelinks.com/api/) | Free SEC EDGAR financial statements, filings and company profiles by ticker or CIK, plus ECB exchange rates since 1999 | No | Yes |
 | [Razorpay IFSC](https://razorpay.com/docs/) | Indian Financial Systems Code (Bank Branch Codes) | No | Unknown |
@@ -1661,6 +1667,7 @@
 | [Vice City](https://vice-city.app) | Sourced GTA 6 data: characters, places, vehicles, missions and the Leonida map in 14 languages | `apiKey` | Yes |
 | [Warface (non-official)](https://api.wfstats.cf) | Official API proxy with better data structure and more features | No | No |
 | [Wargaming.net](https://developers.wargaming.net/) | Wargaming.net info and stats | `apiKey` | No |
+| [WhatTrack](https://whattrack.io/api/) | UK Pokémon card prices in pounds, from real UK sales including live shows. Estimates are marked. 100 free requests a day | `apiKey` | No |
 | [When is next MCU film](https://github.com/DiljotSG/MCU-Countdown/blob/develop/docs/API.md) | Upcoming MCU film information | No | Unknown |
 | [WOK](https://woksteamapi.com) | Steam inventories and item prices for eight games, plus public player profiles and bans | `apiKey` | No |
 | [Wordle Hints Today Api](https://wordlehintstoday.org/wordle-api) | Returns the most recent NYT Wordle answer in a single clean JSON object. Ideal for daily widgets and status bots | No | Yes |
@@ -1750,6 +1757,7 @@
 | [Mapmira](https://mapmira.com) | Geocoding, reverse geocoding, autocomplete, car routing, distance matrix, isochrones and GPS map matching with speed limits, with a free monthly allowance | `apiKey` | Yes |
 | [MapQuest](https://developer.mapquest.com/) | To access tools and resources to map the world | `apiKey` | No |
 | [Mapricot](https://mapricot.com/) | Geocoding, places, routing, and IP geolocation, with 250,000 free requests every 30 days | `apiKey` | Yes |
+| [Masonic Atlas](https://masonicatlas.org) | Locations, profiles and meeting schedules for 14,390 Masonic lodges and places worldwide | `apiKey` | Unknown |
 | [Metadapi Zip Code](https://www.metadapi.com/API-Products/Zip-Code-API) | Enhanced United States zip code information. Census, IRS, demographics, radius, distances and more | `apiKey` | Yes |
 | [Mexico](https://github.com/IcaliaLabs/sepomex) | Mexico RESTful zip codes API | No | Unknown |
 | [Network Data Labs](https://www.networkdatalabs.com/) | IP geolocation with ASN, timezone and risk flags | `apiKey` | No |
@@ -2173,6 +2181,7 @@
 | [Open Data Minneapolis](https://opendata.minneapolismn.gov/) | Spatial (GIS) and non-spatial city data for Minneapolis | No | No |
 | [openAFRICA](https://africaopendata.org/) | Large datasets repository of African open data | No | Unknown |
 | [OpenCorporates](https://api.opencorporates.com/documentation/API-Reference) | Data on corporate entities and directors in many countries | `apiKey` | Unknown |
+| [OpenPageScore](https://openpagescore.com) | Domain authority, referring domains, link gap and history for 211M domains from the Common Crawl web graph. No key, bulk checks of 200 domains | No | No |
 | [OpenSanctions](https://www.opensanctions.org/docs/api/) | Data on international sanctions, crime and politically exposed persons | No | Yes |
 | [OrnitoRank](https://ornitorank.me/docs/api) | Open AI search and SDK HTTP agent-readability benchmark data across 10,344 domains and 50 API docs | No | Yes |
 | [ParcelPermit](https://parcelpermit.com/openapi.json) | US municipal building permit lookups, contractor filing histories, and zoning summaries across 20 US metros | No | Unknown |
@@ -2452,6 +2461,7 @@
 | [CompliAPI](https://compliapi.com) | Sanctions screening: crypto addresses, emails, websites, IDs and countries against OFAC, EU, UK and 10+ lists | `apiKey` | Yes |
 | [cve.day](https://cve.day) | Public vulnerability records merged from the CVE List, NVD, GitHub Advisories, OSV, CISA KEV and EPSS, with semantic search | No | Yes |
 | [Defend Network](https://defend.network) | Free no-auth JSON feed of exploited CVEs with CVSS, EPSS and CISA KEV status | No | Yes |
+| [DomainIntel](https://rapidapi.com/elnekaveapis/api/domainintel-api) | RDAP/WHOIS, domain age, DNS records, email security and HTTP security-header grade | `apiKey` | Yes |
 | [DomScan](https://domscan.net) | Domain, DNS, WHOIS/RDAP, TLS, email, brand and web intelligence | `apiKey` | Yes |
 | [Duckity](https://duckity.com) | Don't let AI simplify abusing your system. Protect your auth forms and other features with Duckity. Cross-platform, developer-first, made for UX | `OAuth` | Yes |
 | [EmailRep](https://docs.emailrep.io/) | Email address threat and risk prediction | No | Unknown |
