@@ -643,6 +643,7 @@
 | [Alchemy Ethereum](https://docs.alchemy.com/alchemy/) | Ethereum Node-as-a-Service Provider | `apiKey` | Yes |
 | [AvalonQuant](https://avalonquant.com) | Crypto futures data: funding rates, open interest, liquidations and daily reports for 100 perpetuals across up to 11 exchanges | No | Yes |
 | [Binance](https://github.com/binance/binance-spot-api-docs) | Exchange for Trading Cryptocurrencies based in China | `apiKey` | Unknown |
+| [Birdeye Data](https://birdeye.so/data-api) | Token prices, OHLCV, DEX trades, liquidity, holders and wallet PnL on Solana and EVM chains, with a free plan | `apiKey` | Yes |
 | [Bitfinex](https://docs.bitfinex.com/docs) | Cryptocurrency Trading Platform | `apiKey` | Unknown |
 | [Bitmex](https://www.bitmex.com/app/apiOverview) | Real-Time Cryptocurrency derivatives trading platform based in Hong Kong | `apiKey` | Unknown |
 | [Bitpont](https://www.bitpont.com/) | Public DeFi data with bridge token addresses, decimals and native asset flags by chain ID | No | Yes |
