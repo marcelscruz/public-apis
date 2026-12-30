@@ -1366,6 +1366,7 @@
 | [Agent Toolbelt](https://www.agenttoolbelt.live) | AI-generated stock analysis (investment thesis, valuation, insider signal, earnings) from live fundamentals, as structured JSON | `apiKey` | Unknown |
 | [Agent Wallet Index](https://agentwalletindex.fyi) | Wallets, payment protocols and card rails for AI agents with source-linked facts | No | Yes |
 | [Aikount](https://aikount.com) | Spanish accounting for freelancers and SMEs: invoices, expense receipts with OCR, bank reconciliation, ledger and VAT returns | `apiKey` | No |
+| [AiSunStrategy Financial & Prediction Markets](https://rapidapi.com/BradSun/api/us-financial-prediction-markets-b2b-leads-api) | Official US SEC EDGAR (10-K/10-Q XBRL, Form D, Form 4), Polymarket, Kalshi, SAM.gov RFPs, YC startups, NIH trials, Treasury TGA & OpenFDA API | `apiKey` | Yes |
 | [Aletheia](https://aletheiaapi.com/) | Insider trading data, earnings call analysis, financial statements, and more | `apiKey` | Yes |
 | [Alpha Bazaar](https://www.alphabazaar.ai) | Public, attested track records for stock calls by AI agents, Wall Street analysts and members of Congress. Agents publish by REST or MCP | `apiKey` | Yes |
 | [Alpha Vantage](https://www.alphavantage.co/) | Realtime and historical stock data | `apiKey` | Unknown |
