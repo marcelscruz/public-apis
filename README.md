@@ -2519,6 +2519,7 @@
 ### Shopping
 | API | Description | Auth | CORS |
 |---|---|---|---|
+| [Agents Can Buy](https://agentscanbuy.com) | Check whether AI agents can read an online shop and order from it: a score out of 5, what was seen and how to fix it | No | Yes |
 | [AMZ Downloader](https://amzdownloader.com/) | Retrieve available Amazon product images, grouped variant images, and listing videos through structured extraction jobs and cached media lookup. | `apiKey` | No |
 | [Apiwren Amazon Data](https://apiwren.com/amazon-product-api) | Third-party Amazon product search, details, reviews, seller offers and best sellers across 23 marketplaces | `apiKey` | Yes |
 | [Arkhas Feen](https://arkhasfeen.com/api/v1/openapi.json) | Egyptian electronics and appliance prices across 100+ stores, cheapest store first, dated | No | Yes |
