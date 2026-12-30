@@ -1,5 +1,5 @@
 {
-"count": 2721,
+"count": 2722,
 "entries": [
     {
         "API": "11book",
@@ -15111,6 +15111,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://rielx.ai/devs",
+        "Category": "Open Data"
+    },
+    {
+        "API": "RunsBy",
+        "Description": "Tracked AI businesses with verified vs founder-reported revenue and A0-A5 autonomy grades as keyless JSON, CSV and remote MCP (CC BY 4.0)",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://www.runsby.ai",
         "Category": "Open Data"
     },
     {
