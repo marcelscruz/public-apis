@@ -2176,6 +2176,7 @@
 | [Open Data Minneapolis](https://opendata.minneapolismn.gov/) | Spatial (GIS) and non-spatial city data for Minneapolis | No | No |
 | [openAFRICA](https://africaopendata.org/) | Large datasets repository of African open data | No | Unknown |
 | [OpenCorporates](https://api.opencorporates.com/documentation/API-Reference) | Data on corporate entities and directors in many countries | `apiKey` | Unknown |
+| [OpenPageScore](https://openpagescore.com) | Domain authority, referring domains, link gap and history for 211M domains from the Common Crawl web graph. No key, bulk checks of 200 domains | No | No |
 | [OpenSanctions](https://www.opensanctions.org/docs/api/) | Data on international sanctions, crime and politically exposed persons | No | Yes |
 | [OrnitoRank](https://ornitorank.me/docs/api) | Open AI search and SDK HTTP agent-readability benchmark data across 10,344 domains and 50 API docs | No | Yes |
 | [ParcelPermit](https://parcelpermit.com/openapi.json) | US municipal building permit lookups, contractor filing histories, and zoning summaries across 20 US metros | No | Unknown |
