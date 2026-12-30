@@ -1,5 +1,5 @@
 {
-"count": 2745,
+"count": 2746,
 "entries": [
     {
         "API": "11book",
@@ -5455,6 +5455,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://docs.microsoft.com/en-us/rest/api/azure/devops",
+        "Category": "Development"
+    },
+    {
+        "API": "Beamfar Website Check",
+        "Description": "Check if a website is down, and its SSL certificate, DNS records and domain expiry, without a key",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://beamfar.com",
         "Category": "Development"
     },
     {
