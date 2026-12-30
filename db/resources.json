@@ -1,5 +1,5 @@
 {
-"count": 2741,
+"count": 2742,
 "entries": [
     {
         "API": "11book",
@@ -5751,6 +5751,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://discordtimestampgen.com",
+        "Category": "Development"
+    },
+    {
+        "API": "DNS.Tools",
+        "Description": "DNS, WHOIS/RDAP, DNSSEC, SSL and email security lookups. Free tier",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://dns.tools",
         "Category": "Development"
     },
     {
