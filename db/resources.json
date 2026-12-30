@@ -1,5 +1,5 @@
 {
-"count": 2737,
+"count": 2738,
 "entries": [
     {
         "API": "11book",
@@ -15119,6 +15119,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://api.opencorporates.com/documentation/API-Reference",
+        "Category": "Open Data"
+    },
+    {
+        "API": "OpenPageScore",
+        "Description": "Domain authority, referring domains, link gap and history for 211M domains from the Common Crawl web graph. No key, bulk checks of 200 domains",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://openpagescore.com",
         "Category": "Open Data"
     },
     {
