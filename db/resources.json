@@ -1,5 +1,5 @@
 {
-"count": 2744,
+"count": 2745,
 "entries": [
     {
         "API": "11book",
@@ -183,6 +183,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://azurade.com",
+        "Category": "AI"
+    },
+    {
+        "API": "BenchGecko",
+        "Description": "AI model prices per provider with the seller named, benchmark scores with their sources, price history as CSV and BenchGecko's own model tests",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://benchgecko.ai",
         "Category": "AI"
     },
     {
