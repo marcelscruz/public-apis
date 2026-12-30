@@ -1,5 +1,5 @@
 {
-"count": 2740,
+"count": 2741,
 "entries": [
     {
         "API": "11book",
@@ -11359,6 +11359,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://developers.wargaming.net/",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "WhatTrack",
+        "Description": "UK Pokémon card prices in pounds, from real UK sales including live shows. Estimates are marked. 100 free requests a day",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://whattrack.io/api/",
         "Category": "Games & Comics"
     },
     {
