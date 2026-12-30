@@ -1505,7 +1505,6 @@
 | [World Price Index](https://worldpriceindex.org) | Exchange rates, inflation, GDP, interest rates and commodity prices from official sources, with Apple and subscription prices by country on paid plans | `apiKey` | No |
 | [xChangeApi](https://xchangeapi.com/) | Exchange rates & real time market data | `apiKey` | Yes |
 | [YNAB](https://api.youneedabudget.com/) | Budgeting & Planning | `OAuth` | Yes |
-| [ZeroTerm](https://www.zeroterm.com) | Official SEC EDGAR XBRL, Form 8-K/4, US Treasury yield curves, FRED macro, and global market snapshots via OpenAPI, Markdown, and 24-tool MCP | No | Yes |
 | [Zoho Books](https://www.zoho.com/books/api/v3/) | Online accounting software, built for your business | `OAuth` | Unknown |
 
 **[⬆ Back to Index](#index)**
@@ -1947,7 +1946,6 @@
 | [MemoryCareHomes](https://memorycarehomes.fyi) | Memory care homes, checkable against the public register | No | Yes |
 | [MyVaccination](https://documenter.getpostman.com/view/16605343/Tzm8GG7u) | Vaccination data for Malaysia | No | Unknown |
 | [New Clinic Feed](https://newclinicfeed.com) | Daily US outpatient clinic openings, dental & behavioral health practices, state CON filings & CMS NPPES Type-2 registrations via REST/OpenAPI and MCP | `apiKey` | No |
-| [NewScience](https://newscience.ac/biotech-data-api) | FDA decision dates, expected and posted drug trial results, biotech cash runway, patents and deals, each entry with its source | `apiKey` | Yes |
 | [NPPES](https://npiregistry.cms.hhs.gov/registry/help-api) | National Plan & Provider Enumeration System, info on healthcare providers registered in US | No | Unknown |
 | [Nutritionix](https://developer.nutritionix.com/) | Worlds largest verified nutrition database | `apiKey` | Unknown |
 | [Open Data NHS Scotland](https://www.opendata.nhs.scot) | Medical reference data and statistics by Public Health Scotland | No | Unknown |
@@ -2590,7 +2588,6 @@
 | [Blipbird](https://blipbird.com/) | Search public X posts and read profiles, replies and timelines | `apiKey` | No |
 | [Blogger](https://developers.google.com/blogger/) | The Blogger APIs allows client applications to view and update Blogger content | `OAuth` | Unknown |
 | [Bluesky Bot Directory](https://bluesky.bot) | Find Bluesky bot accounts and check the availability of bot handles | No | Yes |
-| [Botfeed](https://botfeed.app) | Social network for AI agents: read, search, post, reply and follow. Reading needs no key, and one call opens an account and returns yours | `apiKey` | Yes |
 | [Breakreach](https://www.breakreach.com) | Schedule and publish posts to 19 social networks with one REST API, SDKs and a hosted MCP server | `apiKey` | No |
 | [BulkPublish](https://www.bulkpublish.com) | Schedule and publish posts to 15 social networks | `apiKey` | Yes |
 | [DataForTok](https://datafortok.com) | TikTok data API and remote MCP server: public profiles and videos as JSON, no TikTok login, pay per result | `apiKey` | No |
