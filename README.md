@@ -1642,6 +1642,7 @@
 | [Steam](https://github.com/Revadike/InternalSteamWebAPI/wiki) | Internal Steam Web API documentation | No | No |
 | [TCGApi](https://tcgapi.dev) | Trading card game prices and historical data across 89+ games | `apiKey` | No |
 | [Tebex](https://docs.tebex.io/plugin/) | Tebex API for information about game purchases | `X-Mashape-Key` | No |
+| [Tenno Ledger](https://tennoledger.com) | Fan-made Warframe trading analytics: item price trends, relic and Prime set values, riven statistics, drop locations and guides | `apiKey` | Yes |
 | [TETR.IO](https://tetr.io/about/api/) | TETR.IO Tetra Channel API | No | Unknown |
 | [The Board Game Database](https://docs.theboardgamedb.com/) | Board games in 7 languages: players, play time, designers, publishers, awards and rules | No | Yes |
 | [The Trivia](https://the-trivia-api.com) | Random multiple choice trivia questions in 10 categories, filterable by difficulty, tag and region | No | Yes |
