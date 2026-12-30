@@ -225,6 +225,7 @@
 | [SparkRay](https://sparkray.ai) | Unified pay-as-you-go USD API for 190+ image, video, audio, and LLM models with free pre-run quotes, OpenAI/Anthropic chat endpoints, and hosted MCP | `apiKey` | Yes |
 | [Standard Compute](https://standardcompute.com) | OpenAI- and Anthropic-compatible LLM router for AI coding agents that sends each step to the cheapest capable model, on monthly plans from $19 | `apiKey` | Yes |
 | [Straitly](https://straitly.ai) | OpenAI- and Anthropic-compatible AI gateway with one API key for 100+ models including Claude, GPT, Gemini, Grok and DeepSeek | `apiKey` | No |
+| [Studio Router](https://studiorouter.com) | Generate and edit video, images and audio (Seedance, Muse, Wan, GPT Image, Nano Banana) from multiple providers through one REST API or MCP, pay as you go | `apiKey` | Yes |
 | [Summarize Text with AI](https://apyhub.com/utility/ai-summarize) | This API generates customizable summaries of text and web pages using AI | `apiKey` | Yes |
 | [SuperToken](https://supertoken.id/docs) | OpenAI- and Anthropic-compatible prepaid AI API marketplace with 50+ models and permanent free tiers | `apiKey` | Unknown |
 | [Suprsonic](https://suprsonic.ai) | One API key for AI agents: web search, scraping, company and people data, speech, images and research. 200 free credits, no card needed | `apiKey` | No |
