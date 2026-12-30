@@ -1,5 +1,5 @@
 {
-"count": 2728,
+"count": 2729,
 "entries": [
     {
         "API": "11book",
@@ -21759,6 +21759,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://www.rainviewer.com/api.html",
+        "Category": "Weather"
+    },
+    {
+        "API": "ROWNDTECH",
+        "Description": "Live airport temperature for 81 airports, updated every minute, with daily high and low",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://rowndtech.com",
         "Category": "Weather"
     },
     {
