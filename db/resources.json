@@ -1,5 +1,5 @@
 {
-"count": 2739,
+"count": 2740,
 "entries": [
     {
         "API": "11book",
@@ -999,6 +999,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://straitly.ai",
+        "Category": "AI"
+    },
+    {
+        "API": "Studio Router",
+        "Description": "Generate and edit video, images and audio (Seedance, Muse, Wan, GPT Image, Nano Banana) from multiple providers through one REST API or MCP, pay as you go",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://studiorouter.com",
         "Category": "AI"
     },
     {
