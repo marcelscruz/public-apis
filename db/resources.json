@@ -1,5 +1,5 @@
 {
-"count": 2723,
+"count": 2724,
 "entries": [
     {
         "API": "11book",
@@ -135,6 +135,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apimodels.app",
+        "Category": "AI"
+    },
+    {
+        "API": "ApiRuna",
+        "Description": "Unified pay-as-you-go AI model API for developers in Russia, compatible with OpenAI and Anthropic protocols, for Claude Code and Codex",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://apiruna.ai/",
         "Category": "AI"
     },
     {
