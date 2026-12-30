@@ -1,5 +1,5 @@
 {
-"count": 2720,
+"count": 2721,
 "entries": [
     {
         "API": "11book",
@@ -21471,6 +21471,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://opendata.aemet.es/centrodedescargas/inicio",
+        "Category": "Weather"
+    },
+    {
+        "API": "almanac",
+        "Description": "Tides, lightning, beach water quality, air quality, ocean buoys, storms, alerts, weather and time zones by latitude and longitude. No key needed",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://almanac.gshaw.ca",
         "Category": "Weather"
     },
     {
