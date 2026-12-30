@@ -2129,6 +2129,7 @@
 | [Black History Facts](https://www.blackhistoryapi.io/docs) | Contribute or search one of the largest black history fact databases on the web | `apiKey` | Yes |
 | [BotsArchive](https://botsarchive.com/docs.html) | JSON formatted details about Telegram Bots available in database | No | Unknown |
 | [Boutiqo](https://boutiqo.co) | Boutique hotels in 60 European cities: mapped neighbourhoods with evening noise, 2027 city breaks, ski and spa weekends as JSON or CSV, plus MCP | No | Yes |
+| [Breakout Global Trends](https://www.qyqr.site/en/developers) | Real-time Google Trends breakout queries (+1,000% surges) across 16 global markets as keyless JSON, OpenAPI 3.1, and Remote MCP under CC BY 4.0 | No | Yes |
 | [Callook.info](https://callook.info) | United States ham radio callsigns | No | Unknown |
 | [CARTO](https://carto.com/) | Location Information Prediction | `apiKey` | Unknown |
 | [CollegeScoreCard.ed.gov](https://collegescorecard.ed.gov/data/) | Data on higher education institutions in the United States | No | Unknown |
