@@ -1,5 +1,5 @@
 {
-"count": 2746,
+"count": 2747,
 "entries": [
     {
         "API": "11book",
@@ -855,6 +855,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://qcode.cc",
+        "Category": "AI"
+    },
+    {
+        "API": "QuAlpha",
+        "Description": "OpenAI-compatible gateway for 548 AI models, one key, pay per token with crypto top-ups from $5",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://qualpha.cv",
         "Category": "AI"
     },
     {
