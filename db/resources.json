@@ -5435,7 +5435,7 @@
     },
     {
         "API": "Bowmark",
-        "Description": "Typed functions for live websites (LinkedIn, Amazon, YouTube, Reddit and more) for agents and cron jobs, like daily price checks or lead lists. Free $10",
+        "Description": "Typed functions for live websites (LinkedIn, Amazon, YouTube, Reddit and more) for agents and cron jobs, like daily price checks or lead lists. 300 free runs",
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://bowmark.ai",
