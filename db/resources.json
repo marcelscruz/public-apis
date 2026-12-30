@@ -1,5 +1,5 @@
 {
-"count": 2726,
+"count": 2727,
 "entries": [
     {
         "API": "11book",
@@ -10975,6 +10975,14 @@
         "Auth": "OAuth",
         "Cors": "unknown",
         "Link": "https://www.pathofexile.com/developer/docs",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "PlayDailyNow",
+        "Description": "24 free daily browser puzzle, trivia, and benchmark games with deterministic UTC seeds",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://playdailynow.com",
         "Category": "Games & Comics"
     },
     {
