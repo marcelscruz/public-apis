@@ -245,6 +245,7 @@
 | [Voicefinder](https://voicefinder.io) | Text to speech API with 800+ realistic voices in 55+ languages, emotion tags and streaming; watermarked 48 kHz audio | `apiKey` | No |
 | [Voxell Forge](https://voxell.ai/forge) | OpenAI-compatible text embeddings API. The turbo model is free forever with no credit card; pro and ultra are paid | `apiKey` | No |
 | [WaveSpeedAI](https://wavespeed.ai) | Generate images, video and audio from 900+ open and commercial models (FLUX, Seedream, Kling, Wan) through one async REST API | `apiKey` | Yes |
+| [WebDataEval](https://webdataeval.com/methodology/#open-data-api) | Audited pricing plans, 1x-75x credit multipliers, MIT scraping benchmarks, and a live 11-vendor monthly cost estimator API | No | Yes |
 | [WolframAlpha](https://products.wolframalpha.com/api/) | Provides specific answers to questions using data and algorithms | `apiKey` | Unknown |
 | [WorldRouter](https://worldrouter.ai) | OpenAI-compatible chat completions with streaming and tool calling across multiple model providers, billed by usage | `apiKey` | No |
 | [XiuRouter](https://router.xiu.ai/) | Route requests to leading AI models through one API with native OpenAI, Anthropic, and Gemini protocols | `apiKey` | Yes |
