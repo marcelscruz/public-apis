@@ -1,5 +1,5 @@
 {
-"count": 2735,
+"count": 2736,
 "entries": [
     {
         "API": "11book",
@@ -4383,6 +4383,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://paymos.io",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "PerpHQ",
+        "Description": "Perpetual futures funding rates, mark-to-index basis and exchange fee data with settlement intervals and timestamps",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://perphq.com",
         "Category": "Cryptocurrency"
     },
     {
