@@ -123,6 +123,7 @@
 | [AtmoRouter](https://atmorouter.dev) | OpenAI- and Anthropic-compatible LLM API: one key for chat completions, streaming and tools, billed per token from a prepaid balance | `apiKey` | No |
 | [Audo](https://audo.ai) | Audio/video toolkit: speech generation, voice cloning, cleanup, transcription and editing | No | No |
 | [Azurade](https://azurade.com) | Image and video generation with 30+ models (Veo, Seedance, Nano Banana) over one REST API, paid per generation from credits that never expire | `apiKey` | Yes |
+| [BenchGecko](https://benchgecko.ai) | AI model prices per provider with the seller named, benchmark scores with their sources, price history as CSV and BenchGecko's own model tests | No | Yes |
 | [BF16](https://bf16.ai) | OpenAI- and Anthropic-compatible LLM API for long-context open-weight models, with auto-routing aliases, prepaid per-token billing and zero data retention | `apiKey` | Yes |
 | [BoxTrack](https://box-track.com/developers) | Turn a photo or short video into a counted item list: names, quantities, brands, condition, value | `apiKey` | No |
 | [BullModel](https://www.bullmodel.com) | OpenAI- and Anthropic-compatible LLM gateway for 240+ live-priced models (Claude, GPT, Gemini, DeepSeek, Qwen) with USD pay-as-you-go billing | `apiKey` | No |
