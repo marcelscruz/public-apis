@@ -1738,6 +1738,7 @@
 | [IPIDB](https://ipidb.com) | IP geolocation, ASN, blacklist and MAC vendor lookup | `apiKey` | Yes |
 | [IPInfoDB](https://www.ipinfodb.com/api) | Free Geolocation tools and APIs for country, region, city and time zone lookup by IP address | `apiKey` | Unknown |
 | [IPKit](https://ipkit.dev) | Free IP lookup with location, ASN/ISP and VPN/proxy/Tor signals, plus the caller's own IP, as JSON | No | Yes |
+| [IPvsIP](https://ipvsip.com) | Free dual-stack IPv4/IPv6 caller IP, country and ASN lookup in plain text or JSON, plus daily live VPS benchmark feeds | No | No |
 | [IPWho IP Geolocation API](https://www.ipwho.org/) | IP geolocation for IPv4 and IPv6 with timezone, currency, ASN, ISP and VPN/Tor/threat flags, plus bulk lookup. Free plan: 2,000 lookups per day | `apiKey` | Yes |
 | [IPWhois](https://ipwhois.io) | IP geolocation and IP intelligence API providing location, ISP, ASN, and proxy detection data for IPv4 and IPv6 addresses | `apiKey` | Yes |
 | [Kakao Maps](https://apis.map.kakao.com) | Kakao Maps provide multiple APIs for Korean maps | `apiKey` | Unknown |
