@@ -3093,6 +3093,7 @@
 | [7Timer!](https://www.7timer.info/doc.php) | Weather, especially for Astroweather | No | Unknown |
 | [AccuWeather](https://developer.accuweather.com/apis) | Weather and forecast data | `apiKey` | Unknown |
 | [Aemet](https://opendata.aemet.es/centrodedescargas/inicio) | Weather and forecast data from Spain | `apiKey` | Unknown |
+| [almanac](https://almanac.gshaw.ca) | Tides, lightning, beach water quality, air quality, ocean buoys, storms, alerts, weather and time zones by latitude and longitude. No key needed | No | Yes |
 | [APIXU](https://www.apixu.com/doc/request.aspx) | Weather | `apiKey` | Unknown |
 | [AQICN](https://aqicn.org/api/) | Air Quality Index Data for over 1000 cities | `apiKey` | Unknown |
 | [AviationWeather](https://www.aviationweather.gov/dataserver) | NOAA aviation weather forecasts and observations | No | Unknown |
