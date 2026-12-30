@@ -1900,6 +1900,7 @@
 | [Tenderline.uk](https://tenderline.uk/ai-assistant) | UK public procurement intelligence MCP server for Find a Tender and Contracts Finder notices | `OAuth` | Unknown |
 | [Travel Risk](https://travelriskapi.com) | Government travel advisories, disaster and conflict alerts and country risk scores, plus flights, airports and in-flight Wi-Fi | `apiKey` | Yes |
 | [UK Companies House](https://developer.company-information.service.gov.uk/) | UK Companies House Data from the UK government | `OAuth` | Unknown |
+| [US Homeschool Laws](https://yearbound.org/api/homeschool-laws/openapi.json) | Homeschool rules for all 50 US states and DC, each with its official source | No | Yes |
 | [USAspending.gov](https://api.usaspending.gov/) | US federal spending data | No | Unknown |
 
 **[⬆ Back to Index](#index)**
