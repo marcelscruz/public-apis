@@ -1,5 +1,5 @@
 {
-"count": 2736,
+"count": 2737,
 "entries": [
     {
         "API": "11book",
@@ -6759,6 +6759,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://scrapebeaver.com",
+        "Category": "Development"
+    },
+    {
+        "API": "ScrapeIt",
+        "Description": "Extract public pages as HTML or Markdown and retrieve search results as JSON",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://www.scrapeit.io",
         "Category": "Development"
     },
     {
