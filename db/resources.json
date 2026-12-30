@@ -1,5 +1,5 @@
 {
-"count": 2722,
+"count": 2723,
 "entries": [
     {
         "API": "11book",
@@ -15031,6 +15031,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://www.opensanctions.org/docs/api/",
+        "Category": "Open Data"
+    },
+    {
+        "API": "OrnitoRank",
+        "Description": "Open AI search and SDK HTTP agent-readability benchmark data across 10,344 domains and 50 API docs",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://ornitorank.me/docs/api",
         "Category": "Open Data"
     },
     {
