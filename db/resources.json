@@ -1,5 +1,5 @@
 {
-"count": 2718,
+"count": 2726,
 "entries": [
     {
         "API": "11book",
@@ -135,6 +135,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apimodels.app",
+        "Category": "AI"
+    },
+    {
+        "API": "ApiRuna",
+        "Description": "Unified pay-as-you-go AI model API for developers in Russia, compatible with OpenAI and Anthropic protocols, for Claude Code and Codex",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://apiruna.ai/",
         "Category": "AI"
     },
     {
@@ -5427,7 +5435,7 @@
     },
     {
         "API": "Bowmark",
-        "Description": "Typed functions for live websites (LinkedIn, Amazon, YouTube, Reddit and more) for agents and cron jobs, like daily price checks or lead lists. Free $10",
+        "Description": "Typed functions for live websites (LinkedIn, Amazon, YouTube, Reddit and more) for agents and cron jobs, like daily price checks or lead lists. 300 free runs",
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://bowmark.ai",
@@ -8274,6 +8282,14 @@
         "Category": "Email"
     },
     {
+        "API": "MailCheck Edge API",
+        "Description": "Email deliverability and disposable-provider blocker (200+ domains), typo detection, batch validation, and MX/SPF/DMARC/BIMI/MTA-STS audit (500 free/mo)",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/jiratthapol/api/mailcheck-email-disposable-mx-spf-dmarc-validator",
+        "Category": "Email"
+    },
+    {
         "API": "MailCheck.ai",
         "Description": "Prevent users to sign up with temporary email addresses",
         "Auth": "",
@@ -9367,6 +9383,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://feel.cash",
+        "Category": "Finance"
+    },
+    {
+        "API": "FilingPulse",
+        "Description": "SEC EDGAR 8-K/10-Q/10-K filings, FINRA Reg SHO short volume, and macro regime REST and MCP API with browser-local Wasm64 risk proofs",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://filingpulse.neuramance.com",
         "Category": "Finance"
     },
     {
@@ -13706,6 +13730,14 @@
         "Category": "Jobs"
     },
     {
+        "API": "Frontrunner Jobs",
+        "Description": "Open jobs worldwide as keyless JSON: search by role, place, pay, level and visa sponsorship, plus a remote MCP server",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://jobsfrontrunner.com/developers",
+        "Category": "Jobs"
+    },
+    {
         "API": "Green Jobs HQ",
         "Description": "Live climate, renewable-energy and sustainability jobs worldwide with public API and MCP server",
         "Auth": "",
@@ -15026,6 +15058,14 @@
         "Category": "Open Data"
     },
     {
+        "API": "OrnitoRank",
+        "Description": "Open AI search and SDK HTTP agent-readability benchmark data across 10,344 domains and 50 API docs",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://ornitorank.me/docs/api",
+        "Category": "Open Data"
+    },
+    {
         "API": "ParcelPermit",
         "Description": "US municipal building permit lookups, contractor filing histories, and zoning summaries across 20 US metros",
         "Auth": "",
@@ -15103,6 +15143,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://rielx.ai/devs",
+        "Category": "Open Data"
+    },
+    {
+        "API": "RunsBy",
+        "Description": "Tracked AI businesses with verified vs founder-reported revenue and A0-A5 autonomy grades as keyless JSON, CSV and remote MCP (CC BY 4.0)",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://www.runsby.ai",
         "Category": "Open Data"
     },
     {
@@ -16591,6 +16639,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://sne.space/docs",
+        "Category": "Science & Math"
+    },
+    {
+        "API": "SON-DEPREM",
+        "Description": "Earthquakes in and around Turkey, merged from AFAD and Kandilli Observatory records",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://son-deprem.com",
         "Category": "Science & Math"
     },
     {
@@ -21455,6 +21511,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://opendata.aemet.es/centrodedescargas/inicio",
+        "Category": "Weather"
+    },
+    {
+        "API": "almanac",
+        "Description": "Tides, lightning, beach water quality, air quality, ocean buoys, storms, alerts, weather and time zones by latitude and longitude. No key needed",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://almanac.gshaw.ca",
         "Category": "Weather"
     },
     {
