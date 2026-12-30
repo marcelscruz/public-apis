@@ -1,5 +1,5 @@
 {
-"count": 2718,
+"count": 2719,
 "entries": [
     {
         "API": "11book",
@@ -16591,6 +16591,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://sne.space/docs",
+        "Category": "Science & Math"
+    },
+    {
+        "API": "SON-DEPREM",
+        "Description": "Earthquakes in and around Turkey, merged from AFAD and Kandilli Observatory records",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://son-deprem.com",
         "Category": "Science & Math"
     },
     {
