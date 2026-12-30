@@ -1,5 +1,5 @@
 {
-"count": 2742,
+"count": 2743,
 "entries": [
     {
         "API": "11book",
@@ -4455,6 +4455,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://thereservewatch.com",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "RWA LP",
+        "Description": "Live on-chain tokenized stock & ETF liquidity pool TVL, net LP fees, active-liquidity dilution and MCP across ETH, SOL, Base, BSC and Robinhood",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://rwalp.app",
         "Category": "Cryptocurrency"
     },
     {
