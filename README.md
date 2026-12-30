@@ -122,6 +122,7 @@
 | [Atlara](https://atlara.ai) | Local-first, OpenAI-compatible AI API: open models (DeepSeek, GLM, Qwen) plus Claude, GPT and Gemini with one key, prepaid credits | `apiKey` | Yes |
 | [AtmoRouter](https://atmorouter.dev) | OpenAI- and Anthropic-compatible LLM API: one key for chat completions, streaming and tools, billed per token from a prepaid balance | `apiKey` | No |
 | [Audo](https://audo.ai) | Audio/video toolkit: speech generation, voice cloning, cleanup, transcription and editing | No | No |
+| [Automatio](https://automatio.ai) | Give tasks to an AI agent that browses and researches, search the web, read pages and take screenshots | `apiKey` | Yes |
 | [Azurade](https://azurade.com) | Image and video generation with 30+ models (Veo, Seedance, Nano Banana) over one REST API, paid per generation from credits that never expire | `apiKey` | Yes |
 | [BF16](https://bf16.ai) | OpenAI- and Anthropic-compatible LLM API for long-context open-weight models, with auto-routing aliases, prepaid per-token billing and zero data retention | `apiKey` | Yes |
 | [BoxTrack](https://box-track.com/developers) | Turn a photo or short video into a counted item list: names, quantities, brands, condition, value | `apiKey` | No |
