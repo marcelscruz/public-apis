@@ -1664,6 +1664,7 @@
 | [Vice City](https://vice-city.app) | Sourced GTA 6 data: characters, places, vehicles, missions and the Leonida map in 14 languages | `apiKey` | Yes |
 | [Warface (non-official)](https://api.wfstats.cf) | Official API proxy with better data structure and more features | No | No |
 | [Wargaming.net](https://developers.wargaming.net/) | Wargaming.net info and stats | `apiKey` | No |
+| [WhatTrack](https://whattrack.io/api/) | UK Pokémon card prices in pounds, from real UK sales including live shows. Estimates are marked. 100 free requests a day | `apiKey` | No |
 | [When is next MCU film](https://github.com/DiljotSG/MCU-Countdown/blob/develop/docs/API.md) | Upcoming MCU film information | No | Unknown |
 | [WOK](https://woksteamapi.com) | Steam inventories and item prices for eight games, plus public player profiles and bans | `apiKey` | No |
 | [Wordle Hints Today Api](https://wordlehintstoday.org/wordle-api) | Returns the most recent NYT Wordle answer in a single clean JSON object. Ideal for daily widgets and status bots | No | Yes |
