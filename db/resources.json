@@ -1,5 +1,5 @@
 {
-"count": 2725,
+"count": 2726,
 "entries": [
     {
         "API": "11book",
@@ -9383,6 +9383,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://feel.cash",
+        "Category": "Finance"
+    },
+    {
+        "API": "FilingPulse",
+        "Description": "SEC EDGAR 8-K/10-Q/10-K filings, FINRA Reg SHO short volume, and macro regime REST and MCP API with browser-local Wasm64 risk proofs",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://filingpulse.neuramance.com",
         "Category": "Finance"
     },
     {
