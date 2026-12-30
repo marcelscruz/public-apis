@@ -1,5 +1,5 @@
 {
-"count": 2733,
+"count": 2734,
 "entries": [
     {
         "API": "11book",
@@ -567,6 +567,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://jarbird.com",
+        "Category": "AI"
+    },
+    {
+        "API": "JOBE Vox",
+        "Description": "Speech-to-text API for recorded audio: send an audio URL, get speaker-labeled text with a timestamp on each speaker turn. Prepaid, 1 free hour on sign-up",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://vox.jobe.works",
         "Category": "AI"
     },
     {
