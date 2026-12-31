@@ -360,6 +360,7 @@
 | [FaviconDL](https://favicondl.com/brand-kit-api) | Extract website favicons, Brand Kit metadata (colors, OG, manifest), batch API and hosted MCP | No | Yes |
 | [favicons](https://favicons.page) | Any website's icon as a sanitized 128x128 SVG, with light/dark theme colors in response headers, plus 17 icon packs. Open source and self-hostable | No | Yes |
 | [Folkroom](https://folkroom.org/data) | Open-access cultural heritage REST API for living folk traditions, instruments and UNESCO records | No | Yes |
+| [FrameThrower](https://framethrower.ai) | Search the world's largest film-still library by text, image, color and cinematography attributes. REST API for creative tools and filmmaking workflows | `apiKey` | Unknown |
 | [GetGenAI (Packaging Compliance Review)](https://www.getgen.ai/build) | Compliance review API for product labels and marketing assets — automated checks against regulations, retailer specs, and brand guidelines, always up to date | `apiKey` | No |
 | [Harvard Art Museums](https://github.com/harvardartmuseums/api-docs) | Art | `apiKey` | Unknown |
 | [Horrd](https://horrd.com/) | Search 3D models and PBR textures, preview a contact sheet and retrieve file links and licenses | No | Yes |
