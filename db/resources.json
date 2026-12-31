@@ -1,5 +1,5 @@
 {
-"count": 2775,
+"count": 2776,
 "entries": [
     {
         "API": "11book",
@@ -15351,6 +15351,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://www.opensanctions.org/docs/api/",
+        "Category": "Open Data"
+    },
+    {
+        "API": "OpenSky",
+        "Description": "Aircraft state vectors and flight tracking data through a REST API",
+        "Auth": "OAuth",
+        "Cors": "no",
+        "Link": "https://opensky-network.org",
         "Category": "Open Data"
     },
     {
