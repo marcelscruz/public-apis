@@ -1,5 +1,5 @@
 {
-"count": 2757,
+"count": 2758,
 "entries": [
     {
         "API": "11book",
@@ -15743,6 +15743,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://favqs.com/api",
+        "Category": "Personality"
+    },
+    {
+        "API": "GrahaAPI",
+        "Description": "Vedic astrology as JSON: kundli, panchang, dasha, matching, muhurta, tarot and planet positions, in English and Hindi. 1,000 free calls a month",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://grahaapi.com",
         "Category": "Personality"
     },
     {
