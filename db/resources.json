@@ -1,5 +1,5 @@
 {
-"count": 2764,
+"count": 2765,
 "entries": [
     {
         "API": "11book",
@@ -17655,6 +17655,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://docs.bannerandbooth.com/reference/api",
+        "Category": "Shopping"
+    },
+    {
+        "API": "BarcodeNest",
+        "Description": "Look up product metadata by UPC, EAN or GTIN",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://barcodenest.com/",
         "Category": "Shopping"
     },
     {
