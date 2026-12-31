@@ -1,5 +1,5 @@
 {
-"count": 2767,
+"count": 2768,
 "entries": [
     {
         "API": "11book",
@@ -10919,6 +10919,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://gamebrain.co/api",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "Gameprijs",
+        "Description": "Prices of games, consoles and gift cards in the Netherlands, checkout fees included",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://gameprijs.nl",
         "Category": "Games & Comics"
     },
     {
