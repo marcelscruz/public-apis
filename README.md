@@ -2779,6 +2779,7 @@
 | [iSports API](https://isportsapi.com/) | Provide live and historical sports data of global competitions, like live score, fixtures, player & match stats, database etc. | `apiKey` | Yes |
 | [JCDecaux Bike](https://developer.jcdecaux.com/) | JCDecaux's self-service bicycles | `apiKey` | Unknown |
 | [KashRock](https://www.kashrock.com) | Esports data: player props, odds, live scores, and player stats across CS2, Valorant, LoL, Dota 2, CoD, R6, Mobile Legends, and Apex Legends | `apiKey` | No |
+| [KickoffAPI](https://kickoffapi.com) | Real-time football data across 1,245+ leagues (1872–2027 archive): live scores, standings, lineups, odds, xG and simulations, with a free tier | `apiKey` | Yes |
 | [Leo](https://ndhorizon.com/data-feed/) | Free NFL, NBA and MLB model win probabilities, projected margins and team ratings as CSV and JSON, frozen at the start and graded in public. CC BY 4.0 | No | Yes |
 | [LiftRadar](https://liftradar.eu) | Ski resorts across Europe: open lifts and slopes, snow depth and avalanche level, as free JSON with no key | No | Yes |
 | [Live Tennis API](https://livetennisapi.com) | Live tennis scores, historical results, market odds and AI win-probability for ATP, WTA, Challenger and ITF | `apiKey` | Yes |
