@@ -1,5 +1,5 @@
 {
-"count": 2773,
+"count": 2774,
 "entries": [
     {
         "API": "11book",
@@ -2639,6 +2639,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://akta.pro/",
+        "Category": "Business"
+    },
+    {
+        "API": "Altworthy",
+        "Description": "Search for alternatives to Big Tech apps and compare owners, licenses and prices through public MCP lookups with dated sources",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://altworthy.com/",
         "Category": "Business"
     },
     {
