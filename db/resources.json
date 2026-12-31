@@ -1,5 +1,5 @@
 {
-"count": 2748,
+"count": 2749,
 "entries": [
     {
         "API": "11book",
@@ -871,6 +871,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://readaloudai.org",
+        "Category": "AI"
+    },
+    {
+        "API": "Renderzy",
+        "Description": "Pay-per-clip AI video and image generation API (MiniMax H3, HappyWan, Wan 3.0, Seedream 5.5)",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://renderzy.com/docs/",
         "Category": "AI"
     },
     {
