@@ -1,5 +1,5 @@
 {
-"count": 2768,
+"count": 2769,
 "entries": [
     {
         "API": "11book",
@@ -20192,6 +20192,14 @@
         "Cors": "unknown",
         "Link": "https://developer.whatpulse.org/#web-api",
         "Category": "Tracking"
+    },
+    {
+        "API": "3TA",
+        "Description": "Live Sabre GDS luxury hotel rates across 2,408 hotels (EN/ZH/JA/KO), VIP privileges, and global private jet charters & empty legs via OAuth 2.0",
+        "Auth": "OAuth",
+        "Cors": "unknown",
+        "Link": "https://3ta.info/ai/",
+        "Category": "Transportation"
     },
     {
         "API": "ADS-B Exchange",
