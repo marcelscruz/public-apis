@@ -1271,6 +1271,7 @@
 | [Mailtrap](https://mailtrap.io) | Email API and SMTP for transactional and bulk email, with webhooks, email logs and inbound email | `apiKey` | Unknown |
 | [MailValid](https://mailvalid.io) | Real-time email verification API with SMTP, MX, disposable, role-based, and catch-all detection. Verify single or bulk emails with confidence scoring | `apiKey` | Yes |
 | [MailVeri](https://mailveri.com/docs) | Email verification API: SMTP, catch-all, disposable and role detection for single and bulk checks | `apiKey` | Yes |
+| [Mailway](https://mailway.net) | Send email through your own provider and keep a copy of every message, attachments included. 1,000 emails a month free | `apiKey` | No |
 | [NoParam](https://noparam.com) | Email validation API for real-time & bulk checking | `apiKey` | Unknown |
 | [Notilify](https://documenter.getpostman.com/view/32462468/2s9YsT6ong) | A seamless messaging platform & API to send all types of SMS | `apiKey` | Yes |
 | [Proweblook Email Checker](https://proweblook.com/email-verifier) | Validate email addresses without sending | `apiKey` | Yes |
