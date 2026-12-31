@@ -1,5 +1,5 @@
 {
-"count": 2774,
+"count": 2775,
 "entries": [
     {
         "API": "11book",
@@ -15527,6 +15527,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://github.com/suzhe-ai/ai-pricing-mcp",
+        "Category": "Open Data"
+    },
+    {
+        "API": "TaricPulse",
+        "Description": "Official EU & UK customs intelligence API: TARIC duties, CN 2027 splits, CBAM, EUDR, quotas, and trade defence with legal citations via REST and MCP",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://taricpulse.com/docs",
         "Category": "Open Data"
     },
     {
