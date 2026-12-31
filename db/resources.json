@@ -1,5 +1,5 @@
 {
-"count": 2751,
+"count": 2752,
 "entries": [
     {
         "API": "11book",
@@ -5599,6 +5599,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://github.com/azeemkafridi/bulkpublish-api/",
+        "Category": "Development"
+    },
+    {
+        "API": "BulkSearch",
+        "Description": "Domain availability in bulk (1,000 names a call, or one word across 900+ extensions), no key needed; WHOIS details with a free key",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://bulksearch.domains",
         "Category": "Development"
     },
     {
