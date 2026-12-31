@@ -2231,6 +2231,7 @@
 | [University of Oslo](https://data.uio.no/) | Courses, lecture videos, detailed information for courses etc. for the University of Oslo (Norway) | No | Unknown |
 | [UPC database](https://upcdatabase.org/api) | More than 1.5 million barcode numbers from all around the world | `apiKey` | Unknown |
 | [Urban Observatory](https://urbanobservatory.ac.uk) | The largest set of publicly available real time urban data in the UK | No | No |
+| [VeriBulletin](https://veribulletin.com) | Keyless OpenAPI 3.1 public-record feeds for FDA recalls, compounding 483s, ANSI standards, frost laws, UK MCA, and open science | No | Yes |
 | [VPS Scouter](https://vpsscouter.com) | Compare VPS plans across hosting providers by price, CPU, memory and storage, and track price changes | No | Yes |
 | [Warnely](https://warnely.com) | Composite travel-safety scores for 180 countries (FCDO + US State + GPI + WGI + live wire) | No | Yes |
 | [Who Sponsors](https://whosponsors.org) | Which brands sponsor which YouTube channels, with the moment of each ad (non-commercial use) | No | Yes |
