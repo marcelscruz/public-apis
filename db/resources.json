@@ -1,5 +1,5 @@
 {
-"count": 2759,
+"count": 2760,
 "entries": [
     {
         "API": "11book",
@@ -1879,6 +1879,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://folkroom.org/data",
+        "Category": "Art & Design"
+    },
+    {
+        "API": "FrameThrower",
+        "Description": "Search the world's largest film-still library by text, image, color and cinematography attributes. REST API for creative tools and filmmaking workflows",
+        "Auth": "apiKey",
+        "Cors": "unknown",
+        "Link": "https://framethrower.ai",
         "Category": "Art & Design"
     },
     {
