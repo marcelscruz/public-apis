@@ -2953,6 +2953,7 @@
 | [Sabre for Developers](https://developer.sabre.com/guides/travel-agency/quickstart/getting-started-in-travel) | Travel Search - Limited usage | `apiKey` | Unknown |
 | [Schiphol Airport](https://developer.schiphol.nl/) | Schiphol | `apiKey` | Unknown |
 | [SkyLink](https://skylinkapi.com) | ADS-B aircraft positions, flight status, METAR and TAF weather, NOTAMs and airport data in one versioned REST API | `apiKey` | No |
+| [StayAPI](https://stayapi.com) | Real-time hotel data, rates, and guest reviews from Booking.com, Expedia, Agoda, Tripadvisor, Google Hotels, and Airbnb | `apiKey` | No |
 | [StayingAPI](https://stayingapi.com) | One REST API + native MCP server for live search, availability, price, cross-OTA price comparison and reviews across Airbnb, Booking.com, Vrbo & Google Hotels | `apiKey` | Yes |
 | [Swedavia Airports](https://apideveloper.swedavia.se/) | Airport and flight information of Swedish Airports operated by Swedavia | `apiKey` | No |
 | [Tankerkoenig](https://creativecommons.tankerkoenig.de/swagger/) | German realtime gas/diesel prices | `apiKey` | Yes |
