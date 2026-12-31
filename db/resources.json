@@ -1,5 +1,5 @@
 {
-"count": 2772,
+"count": 2773,
 "entries": [
     {
         "API": "11book",
@@ -17887,6 +17887,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://developers.mercadolibre.cl/es_ar/api-docs-es",
+        "Category": "Shopping"
+    },
+    {
+        "API": "MPData",
+        "Description": "Prices, stock, search results, reviews and sellers from the Ozon and Wildberries marketplaces",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://mpdata.dev",
         "Category": "Shopping"
     },
     {
