@@ -650,7 +650,6 @@
 | [1inch](https://business.1inch.com/) | API for querying decentralize exchange | `apiKey` | Yes |
 | [AI DECISIONS](https://aidecisions.ai) | Crypto address risk screening: sanctions hits, mixer exposure, AI-agent detection and a calibrated risk tier across six chains | `apiKey` | No |
 | [Alchemy Ethereum](https://docs.alchemy.com/alchemy/) | Ethereum Node-as-a-Service Provider | `apiKey` | Yes |
-| [Arbitron Finance](https://arbitron.finance) | Live price gaps between crypto exchanges for 48 coins, with a daily index and weekly files | No | Yes |
 | [AvalonQuant](https://avalonquant.com) | Crypto futures data: funding rates, open interest, liquidations and daily reports for 100 perpetuals across up to 11 exchanges | No | Yes |
 | [Binance](https://github.com/binance/binance-spot-api-docs) | Exchange for Trading Cryptocurrencies based in China | `apiKey` | Unknown |
 | [Bitfinex](https://docs.bitfinex.com/docs) | Cryptocurrency Trading Platform | `apiKey` | Unknown |
@@ -701,6 +700,7 @@
 | [dYdX](https://docs.dydx.exchange/) | Decentralized cryptocurrency exchange | `apiKey` | Unknown |
 | [Ethplorer](https://github.com/EverexIO/Ethplorer/wiki/Ethplorer-API) | Ethereum tokens, balances, addresses, history of transactions, contracts, and custom structures | `apiKey` | Unknown |
 | [EXMO](https://documenter.getpostman.com/view/10287440/SzYXWKPi) | Cryptocurrencies exchange based in UK | `apiKey` | Unknown |
+| [FbatchEx](https://pilot.fbatchex.com) | Read BTC/USDT price limits and batch timing on a pilot exchange using test money only | No | Yes |
 | [Femtos](https://femtos.xyz) | Hyperliquid data across HyperCore, HyperEVM and Elysium: markets, order books, wallets, tokens | `apiKey` | Yes |
 | [FTL (Powered by Holosol)](https://ftl.holosol.xyz) | Real-time 37-DEX Solana LP firehose, wallet leaderboard, program researcher, and unsigned atomic lp-zap v4 composer API | No | Yes |
 | [Gateio](https://www.gate.io/api2) | API provides spot, margin and futures trading operations | `apiKey` | Unknown |
@@ -784,6 +784,7 @@
 | [ExchangeRate-API](https://www.exchangerate-api.com) | Free currency conversion | `apiKey` | Yes |
 | [Exchangerate.host](https://exchangerate.host) | Free foreign exchange & crypto rates API | `apiKey` | Unknown |
 | [ExchangeRateHistory](https://www.exchangeratehistory.com) | Official ECB & Fed H.10 historical FX rates (1971-present), exact-date conversions, USD indexes, pre-Euro currencies, JSON/CSV API, and free remote MCP server | `apiKey` | Unknown |
+| [exchangerates.dev](https://exchangerates.dev/) | Exchange rates for 160+ currencies and 590+ crypto assets, history back to 1980, every endpoint on every plan. Free plan: 1,000 requests per day | `apiKey` | Yes |
 | [Frankfurter](https://www.frankfurter.app/docs) | Exchange rates, currency conversion and time series | No | Yes |
 | [FxFeed.io](https://fxfeed.io) | Foreign exchange rates, currency conversion and time series data | `apiKey` | Yes |
 | [FXpeek](https://fxpeek.com) | Source-linked historical reference exchange rates with CSV, JSON and an MCP server | `apiKey` | Yes |
@@ -1455,7 +1456,6 @@
 | [IMBA Wallet](https://api-docs.imbawallet.com) | Prepaid virtual Visa/MasterCard issuance, Travel eSIM (150+ countries), 20,000+ gift cards, and USDT (TON & TRC-20) REST & MCP API | `apiKey` | Yes |
 | [Indian Mutual Fund](https://www.mfapi.in/) | Get complete history of India Mutual Funds Data | No | Unknown |
 | [Intrinio](https://intrinio.com/) | A wide selection of financial data feeds | `apiKey` | Unknown |
-| [KeepRule](https://github.com/henu-wang/keeprule-api) | Investment principles and quotes from Buffett, Munger, and other masters | No | Yes |
 | [Kite Connect](https://kite.trade/docs/connect/v3/) | Stock market investment and trading platform | `apiKey` | No |
 | [Klarna](https://docs.klarna.com/klarna-payments/api/payments-api/) | Klarna payment and shopping service | `apiKey` | Unknown |
 | [Kronos Quant Signal API](https://kronos.seshat.markets) | Multi-asset financial intelligence API with ML-based price-path forecasts, trading signals, & calibration metrics for crypto, commodities, and equities | `apiKey` | Yes |
@@ -1607,6 +1607,7 @@
 | [FreeToGame](https://www.freetogame.com/api-doc) | Free-To-Play Games Database | No | Yes |
 | [FunTranslations](https://api.funtranslations.com/) | Translate Text into funny languages | No | Yes |
 | [Game Brain](https://gamebrain.co/api) | Search and discover video games with AI | `apiKey` | Yes |
+| [Gameprijs](https://gameprijs.nl) | Prices of games, consoles and gift cards in the Netherlands, checkout fees included | No | Yes |
 | [GamerPower](https://www.gamerpower.com/api-read) | Game Giveaways Tracker | No | Yes |
 | [Geek-Jokes](https://github.com/sameerkumar18/geek-joke-api) | Fetch a random geeky/programming related joke for use in all sorts of applications | No | Yes |
 | [Genshin Impact](https://genshin.dev) | Genshin Impact game data | No | Yes |
@@ -2555,6 +2556,7 @@
 | [Arkhas Feen](https://arkhasfeen.com/api/v1/openapi.json) | Egyptian electronics and appliance prices across 100+ stores, cheapest store first, dated | No | Yes |
 | [Asin](https://www.asin.dev) | Track Amazon products and prices across 11 marketplaces, with price history, offers and alerts | `apiKey` | No |
 | [Banner & Booth](https://docs.bannerandbooth.com/reference/api) | Trade show display catalog, booth plans, venue fire codes, order deadlines, artwork preflight and orders | No | Yes |
+| [BarcodeNest](https://barcodenest.com/) | Look up product metadata by UPC, EAN or GTIN | `apiKey` | No |
 | [Best Buy](https://bestbuyapis.github.io/api-documentation/#overview) | Products, Buying Options, Categories, Recommendations, Stores and Commerce | `apiKey` | Unknown |
 | [BrickTrack](https://www.bricktrack.dev) | LEGO set search by name, theme or number, price history by set number and price-drop alerts | `apiKey` | No |
 | [BuyMacbook.co](https://buymacbook.co) | Live US and European MacBook street prices, Apple MSRP, refurbished stock, and holiday deals as free JSON, OpenAPI 3.1, RSS, and MCP | No | Yes |
@@ -2621,6 +2623,7 @@
 | [Bluesky Bot Directory](https://bluesky.bot) | Find Bluesky bot accounts and check the availability of bot handles | No | Yes |
 | [Breakreach](https://www.breakreach.com) | Schedule and publish posts to 19 social networks with one REST API, SDKs and a hosted MCP server | `apiKey` | No |
 | [BulkPublish](https://www.bulkpublish.com) | Schedule and publish posts to 15 social networks | `apiKey` | Yes |
+| [CloseTG Channels](https://channels.closetg.cc/llms.txt) | Search 98,000+ Chinese public Telegram channels and 7-day posts via JSON, Markdown, or remote MCP | No | Yes |
 | [DataForTok](https://datafortok.com) | TikTok data API and remote MCP server: public profiles and videos as JSON, no TikTok login, pay per result | `apiKey` | No |
 | [DataXAPI](https://dataxapi.com) | Public posts, comments, creators, ads and search trends from Douyin, Xiaohongshu, WeChat, TikTok, X, YouTube and more, pay per call | `apiKey` | No |
 | [Discord](https://discord.com/developers/docs/intro) | Make bots for Discord, integrate Discord onto an external platform | `OAuth` | Unknown |
