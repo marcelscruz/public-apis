@@ -1,5 +1,5 @@
 {
-"count": 2761,
+"count": 2762,
 "entries": [
     {
         "API": "11book",
@@ -8503,6 +8503,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://mailveri.com/docs",
+        "Category": "Email"
+    },
+    {
+        "API": "Mailway",
+        "Description": "Send email through your own provider and keep a copy of every message, attachments included. 1,000 emails a month free",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://mailway.net",
         "Category": "Email"
     },
     {
