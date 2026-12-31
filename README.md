@@ -460,6 +460,7 @@
 | [Quran Cloud](https://alquran.cloud/api) | A RESTful Quran API to retrieve an Ayah, Surah, Juz or the entire Holy Quran | No | Yes |
 | [Quran-api](https://github.com/fawazahmed0/quran-api#readme) | Free Quran API Service with 90+ different languages and 400+ translations | No | Yes |
 | [Readark](https://readark.app/developers/) | Dark romance books with separate spice and darkness ratings, subgenres, tropes and authors | No | Yes |
+| [Reading Marker](https://readingmarker.com) | Free book data: metadata, age guidance and editor ratings for 1,100+ books, from a spoiler-free book-guide site | No | Yes |
 | [Scholar Sidekick](https://scholar-sidekick.com) | Resolve scholarly IDs (DOI, PMID, ISBN, arXiv) and format citations in multiple styles | No | Yes |
 | [Sefaria](https://developers.sefaria.org/reference/getting-started) | Jewish texts | No | Yes |
 | [Sovereign Logos](https://sovereignlogos.com/developers) | Free Bible API: Septuagint, KJV, Geneva and more. No key. Citations on every passage. | No | Yes |
