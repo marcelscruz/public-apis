@@ -1,5 +1,5 @@
 {
-"count": 2762,
+"count": 2763,
 "entries": [
     {
         "API": "11book",
@@ -3167,6 +3167,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.questionpunk.com",
+        "Category": "Business"
+    },
+    {
+        "API": "RankInPublic",
+        "Description": "Keyless SaaS directory submission API and remote MCP server for product launches",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://rankinpublic.xyz/agents",
         "Category": "Business"
     },
     {
