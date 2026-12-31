@@ -1,5 +1,5 @@
 {
-"count": 2780,
+"count": 2781,
 "entries": [
     {
         "API": "11book",
@@ -15175,6 +15175,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://api.dimdom.pl/api/public/docs",
+        "Category": "Open Data"
+    },
+    {
+        "API": "Diplomatica Factbook",
+        "Description": "Cited country facts for 261 countries, territories and oceans, each value with its source and year",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://diplomatica.io/",
         "Category": "Open Data"
     },
     {
