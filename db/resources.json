@@ -1,5 +1,5 @@
 {
-"count": 2753,
+"count": 2754,
 "entries": [
     {
         "API": "11book",
@@ -15903,6 +15903,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://arabybot.com/phone-api",
+        "Category": "Phone"
+    },
+    {
+        "API": "BulkPhoneValidator",
+        "Description": "Validate phone numbers across 245+ countries: line type, US/CA LRN carrier porting, and disposable VoIP risk. 100 free checks on signup",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://bulkphonevalidator.com",
         "Category": "Phone"
     },
     {
