@@ -1,5 +1,5 @@
 {
-"count": 2758,
+"count": 2759,
 "entries": [
     {
         "API": "11book",
@@ -16967,6 +16967,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://arkforge.fr/trust",
+        "Category": "Security"
+    },
+    {
+        "API": "AttackScout",
+        "Description": "External security audit of a domain: TLS, DNS, SPF, DKIM, DMARC and HTTP security headers, with a grade from A to F",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://attackscout.com/en",
         "Category": "Security"
     },
     {
