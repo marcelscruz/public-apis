@@ -3021,6 +3021,7 @@
 | [Auto.dev](https://docs.auto.dev/v2/cli-mcp-sdk) | Automotive data APIs for VIN decoding, vehicle listings, payments, recalls, and specs | `apiKey` | Unknown |
 | [Brazilian Vehicles and Prices](https://deividfortuna.github.io/fipe/) | Vehicles information from Fundação Instituto de Pesquisas Econômicas - Fipe | No | No |
 | [Car List API](https://carlistapi.com/) | Vehicle data API for year, make, model, trim, engine specs, powersports, make logos and VIN decoding, built for developers and automotive apps | `apiKey` | Yes |
+| [Car2DB](https://car2db.com/api/) | Car makes, models, generations, trims, specifications and equipment worldwide | `apiKey` | Yes |
 | [CarAPI](https://carapi.app) | The developer friendly vehicle API. Make, model, trims and more via a RESTFul API | `apiKey` | No |
 | [Carimagery](https://carimageryapi.com/) | Realistic car, van, truck and motorcycle images on a transparent background by make, model, year and color, as WebP or PNG | `apiKey` | Yes |
 | [CarsXE](https://api.carsxe.com/) | CarsXE API provides comprehensive data on vehicles, including VIN decoding & specifications, license plate decoding, images, history and market value. It enables developers to build innovative applications for the automotive industry, such as insurance & roadside assistance tools, ride sharing & grocery delivery apps, inventory management systems, and market analysis platforms. | `apiKey` | No |
