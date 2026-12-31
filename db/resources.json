@@ -1,5 +1,5 @@
 {
-"count": 2756,
+"count": 2757,
 "entries": [
     {
         "API": "11book",
@@ -8207,6 +8207,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://bouncenot.com/",
+        "Category": "Email"
+    },
+    {
+        "API": "BulkMail",
+        "Description": "Transactional email API: send codes and notices from your own domain, look up each delivery result, get webhooks. Free plan: 150 emails a month",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://bulkmail.dev",
         "Category": "Email"
     },
     {
