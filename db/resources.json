@@ -1,5 +1,5 @@
 {
-"count": 2750,
+"count": 2751,
 "entries": [
     {
         "API": "11book",
@@ -3791,6 +3791,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://docs.alchemy.com/alchemy/",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "Arbitron Finance",
+        "Description": "Live price gaps between crypto exchanges for 48 coins, with a daily index and weekly files",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://arbitron.finance",
         "Category": "Cryptocurrency"
     },
     {
