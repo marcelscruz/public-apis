@@ -1,5 +1,5 @@
 {
-"count": 2766,
+"count": 2767,
 "entries": [
     {
         "API": "11book",
@@ -4855,6 +4855,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.exchangeratehistory.com",
+        "Category": "Currency Exchange"
+    },
+    {
+        "API": "exchangerates.dev",
+        "Description": "Exchange rates for 160+ currencies and 590+ crypto assets, history back to 1980, every endpoint on every plan. Free plan: 1,000 requests per day",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://exchangerates.dev/",
         "Category": "Currency Exchange"
     },
     {
