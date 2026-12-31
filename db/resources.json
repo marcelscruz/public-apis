@@ -1,5 +1,5 @@
 {
-"count": 2767,
+"count": 2768,
 "entries": [
     {
         "API": "11book",
@@ -3295,6 +3295,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://ynteractive.com/tools",
+        "Category": "Business"
+    },
+    {
+        "API": "Sumora Free",
+        "Description": "From a company's website: who runs it, what it is, what happened there lately and who could buy from you, each with its source page",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://trysumora.com/people-api",
         "Category": "Business"
     },
     {
