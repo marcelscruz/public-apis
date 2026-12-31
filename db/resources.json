@@ -1,5 +1,5 @@
 {
-"count": 2754,
+"count": 2755,
 "entries": [
     {
         "API": "11book",
@@ -13695,6 +13695,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://psychologieetserenite.com/api",
+        "Category": "Health"
+    },
+    {
+        "API": "PubBias",
+        "Description": "Keyless clinical trial publication bias, >24m unreported participant denominators, and 5-Tier PubMed DOI audit across 5,355 NIH studies",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://pubbias.com",
         "Category": "Health"
     },
     {
