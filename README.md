@@ -2316,7 +2316,7 @@
 | [NumlookupAPI](https://numlookupapi.com) | Worldwide Phone Number Lookup & Verification API | `apiKey` | Yes |
 | [Phone Number Check, Format and Find](https://rapidapi.com/awalbawal/api/phone-number-check-format-and-find) | Validate phone numbers for any country, format to E.164, remove duplicates and find numbers inside text. Free tier: 500 requests a month | `apiKey` | Yes |
 | [Phone Specification](https://github.com/azharimm/phone-specs-api) | Rest Api for Phone specifications | No | Yes |
-| [PlaceCall](https://voygr.tech/placecall/) | Voice AI agent that phones US businesses for bookings, appointments and quotes, gets through IVR menus and holds, and returns the outcome and transcript | `apiKey` | No |
+| [PlaceCall](https://voygr.tech/placecall/) | Voice AI agent that phones businesses in the US, UK, Canada, Australia and 25+ more countries for bookings and quotes, and returns the outcome and transcript | `apiKey` | No |
 | [Proweblook Phone Number Checker](https://proweblook.com/phone-number-validator) | Phone number validation | `apiKey` | Yes |
 | [Proweblook Whatsapp Contact Checker](https://proweblook.com/whatsapp-number-checker) | Whatsapp number validation | `apiKey` | Yes |
 | [RynoSMS](https://rynosms.com) | Receive SMS codes on one-time virtual numbers by country and app | `apiKey` | No |
