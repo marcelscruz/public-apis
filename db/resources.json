@@ -1,5 +1,5 @@
 {
-"count": 2760,
+"count": 2761,
 "entries": [
     {
         "API": "11book",
@@ -16015,6 +16015,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://humancalls.ai",
+        "Category": "Phone"
+    },
+    {
+        "API": "Inbox eSIM",
+        "Description": "Travel eSIM plans for about 190 countries, dated price comparison across brands and phone eSIM checks over a remote MCP server, no key",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://inboxesim.com/mcp-docs",
         "Category": "Phone"
     },
     {
