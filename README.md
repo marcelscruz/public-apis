@@ -531,6 +531,7 @@
 | [mailjet](https://www.mailjet.com/) | Marketing email can be sent and mail templates made in MJML or HTML can be sent using API | `apiKey` | Unknown |
 | [Mailman](https://mailmanapi.com) | Send US letters, Certified Mail and postcards from code or an AI agent over REST or MCP. Drafts need no key; a person approves and pays per piece | `apiKey` | No |
 | [markerapi](https://markerapi.com) | Trademark Search | No | Unknown |
+| [Master AI Labs Store](https://masterailabs.com) | Website, DNS, SSL and e-mail domain checks, page reading, company look-up and more, paid per call in USDC over REST or MCP, no account | No | No |
 | [MessageBot](https://messagebot.in/) | MessageBot is an enterprise communication platform that helps businesses across India automate customer communication | `apiKey` | Yes |
 | [Mydentify](https://mydentify.com) | Startup-directory research and weekly product leaderboard data | No | Yes |
 | [New Storefront Feed](https://newstorefrontfeed.com) | Daily US pre-opening retail, restaurant, salon & local business permits from municipal registrations and state sales-tax registries via REST/OpenAPI and MCP | `apiKey` | No |
