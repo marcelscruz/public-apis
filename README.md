@@ -1162,6 +1162,7 @@
 | [ConvertIntoMP4](https://convertintomp4.com/developers) | Convert video, audio, image, document, ebook, archive and font files over REST, with async jobs, webhooks, Node.js and Python SDKs and a free tier | `apiKey` | No |
 | [CraftMyPDF](https://craftmypdf.com) | Generate PDF documents from templates with a drop-and-drop editor and a simple API | `apiKey` | No |
 | [CustomJS](https://www.customjs.io) | HTML to PDF or PDF to PNG/Text & PDF merging/extraction/merging APIs | `apiKey` | Unknown |
+| [Customs Invoice](https://customs-invoice.com) | Create customs invoices as PDF from JSON (paid plan), plus EU carbon border (CBAM) cost estimates without a key | `apiKey` | No |
 | [CV / Resume Parsing API](https://apyhub.com/utility/sharpapi-ai-resume-parser) | The Resume Parser API parses a resume (CV) file from multiple formats (PDF/DOC/DOCX/TXT/RTF) and returns an extensive object of data points | `apiKey` | Yes |
 | [DocForge](https://docforge-api.vercel.app) | Convert between Markdown, HTML, CSV, JSON, and YAML formats | No | Yes |
 | [DocSpring](https://docspring.com) | Fill PDF forms, generate PDFs and Word documents, and collect e-signatures with one API. Free plan, no credit card | `apiKey` | Yes |
