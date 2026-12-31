@@ -1,5 +1,5 @@
 {
-"count": 2755,
+"count": 2756,
 "entries": [
     {
         "API": "11book",
@@ -2543,6 +2543,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://readark.app/developers/",
+        "Category": "Books"
+    },
+    {
+        "API": "Reading Marker",
+        "Description": "Free book data: metadata, age guidance and editor ratings for 1,100+ books, from a spoiler-free book-guide site",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://readingmarker.com",
         "Category": "Books"
     },
     {
