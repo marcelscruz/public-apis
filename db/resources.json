@@ -1,5 +1,5 @@
 {
-"count": 2777,
+"count": 2778,
 "entries": [
     {
         "API": "11book",
@@ -7959,6 +7959,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://pdfconversionapi.com",
+        "Category": "Documents & Productivity"
+    },
+    {
+        "API": "PDF to ZPL and Image to ZPL",
+        "Description": "Convert shipping label PDF, PNG and JPG files to ZPL for Zebra and compatible thermal printers. Free tier: 100 requests a month",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/awalbawal/api/pdf-to-zpl-and-image-to-zpl",
         "Category": "Documents & Productivity"
     },
     {
