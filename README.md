@@ -2218,6 +2218,7 @@
 | [Scoop.it](https://www.scoop.it/dev) | Content Curation Service | `apiKey` | Unknown |
 | [Signal Lab](https://signal-lab.qdt.ai) | Free data source catalog, updated daily, with licence, sign-up and reachability notes, as a keyless JSON/CSV feed and remote MCP server | No | Yes |
 | [SlashYear](https://slashyear.com) | History by year, date and country, plus world leaders, historical prices and No. 1 songs, each line cited to a Wikipedia revision | No | Yes |
+| [SlotHeatMap](https://slotheatmap.com/) | Regulated online slot theoretical RTP open dataset across 608 slots and 17 licensed casinos in 5 countries (3,050 primary URLs, OpenAPI 3.1, CC BY 4.0) | No | Yes |
 | [Socrata](https://dev.socrata.com/) | Access to Open Data from Governments, Non-profits and NGOs around the world | `OAuth` | Yes |
 | [Sofiaplan](https://sofiaplan.bg/api/) | Access to urban research data for the Bulgarian capital Sofia | No | Yes |
 | [SuZhe AI Pricing & Status](https://github.com/suzhe-ai/ai-pricing-mcp) | 2026-2027 15-model AI pricing math, 15-min provider uptime JSON feeds and 23 error codes, as a keyless JSON API and remote MCP server | No | Yes |
