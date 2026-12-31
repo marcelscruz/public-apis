@@ -1,5 +1,5 @@
 {
-"count": 2763,
+"count": 2764,
 "entries": [
     {
         "API": "11book",
@@ -4231,6 +4231,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://documenter.getpostman.com/view/10287440/SzYXWKPi",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "FbatchEx",
+        "Description": "Read BTC/USDT price limits and batch timing on a pilot exchange using test money only",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://pilot.fbatchex.com",
         "Category": "Cryptocurrency"
     },
     {
