@@ -1,5 +1,5 @@
 {
-"count": 2749,
+"count": 2750,
 "entries": [
     {
         "API": "11book",
@@ -3183,6 +3183,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://restosignals.com",
+        "Category": "Business"
+    },
+    {
+        "API": "SaaS Pricing and GEO Feed",
+        "Description": "Live B2B SaaS pricing, auto-renewal notice, and /llms.txt readiness JSON feed with a 50-site open sample and domain audits via REST/OpenAPI & MCP",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://pricing-api.tryouraitools.com/docs",
         "Category": "Business"
     },
     {
