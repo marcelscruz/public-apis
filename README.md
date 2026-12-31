@@ -1608,7 +1608,7 @@
 | [Italian Jokes](https://italian-jokes.vercel.app/) | JSON API for getting jokes about Italians | No | Unknown |
 | [JokeAPI](https://sv443.net/jokeapi/v2/) | Programming, Miscellaneous and Dark Jokes | No | Yes |
 | [Jokes One](https://jokes.one/api/joke/) | Joke of the day and large category of jokes accessible via REST API | `apiKey` | Yes |
-| [Kaption](https://kaption.one/developers/) | Banners, redeem codes, characters, builds, tier lists and endgame data for Genshin Impact, Honkai: Star Rail and three more gacha games | `apiKey` | Yes |
+| [Kaption](https://kaption.one/developers/) | Banners, redeem codes, characters, builds, tier lists and endgame data for Genshin Impact, Honkai: Star Rail and five more gacha games | `apiKey` | Yes |
 | [L2 Calendar](https://l2calendar.com/api/servers) | Lineage 2 private servers list with names, websites, chronicles, rates and opening dates | No | Yes |
 | [Lichess](https://lichess.org/api) | Access to all data of users, games, puzzles and etc on Lichess | `OAuth` | Unknown |
 | [Lotería Online](https://loteriacards.com/api/) | Mexican Lotería card data: 54 cards with bilingual names, categories and traditional verses in JSON and CSV (CC BY 4.0) | No | Yes |
