@@ -1,5 +1,5 @@
 {
-"count": 2779,
+"count": 2780,
 "entries": [
     {
         "API": "11book",
@@ -10543,6 +10543,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://world.openfoodfacts.org/data",
+        "Category": "Food & Drink"
+    },
+    {
+        "API": "Prefectures Tea",
+        "Description": "Japanese tea, cultivar, brewing, EGCG, L-theanine, caffeine and chain drink nutrition JSON API (OpenAPI 3.1, no key)",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://www.prefecturestea.com/api-docs",
         "Category": "Food & Drink"
     },
     {
