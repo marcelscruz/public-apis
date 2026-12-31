@@ -355,7 +355,7 @@
     },
     {
         "API": "Flatkey",
-        "Description": "OpenAI-compatible API for DeepSeek, Kimi, Qwen, GLM and Gemini chat models, plus image and video generation with the same key, paid from a prepaid balance",
+        "Description": "AI infrastructure platform: one API key for image (Nano Banana 3, GPT Image), video (Seedance, Kling, Wan) and text models, paid from a prepaid balance",
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://flatkey.ai",
