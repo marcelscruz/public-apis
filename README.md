@@ -144,7 +144,7 @@
 | [Face-api.js](https://github.com/justadudewhohacks/face-api.js) | JavaScript API for face detection, recognition, and emotion analysis using TensorFlow.js | No | Unknown |
 | [Fileverity](https://fileverity.com) | Detect AI-generated text, images and voice, and check documents and photos for tampering, with async analyses, webhooks and test-mode keys | `apiKey` | No |
 | [Firecrawl Alexandria](https://alexandria.firecrawl.dev/) | Library of data providers for AI agents over REST API and MCP: company filings, financial data, court records, jobs, and research papers | `apiKey` | Yes |
-| [Flatkey](https://flatkey.ai) | OpenAI-compatible API for DeepSeek, Kimi, Qwen, GLM and Gemini chat models, plus image and video generation with the same key, paid from a prepaid balance | `apiKey` | Yes |
+| [Flatkey](https://flatkey.ai) | AI infrastructure platform: one API key for image (Nano Banana 3, GPT Image), video (Seedance, Kling, Wan) and text models, paid from a prepaid balance | `apiKey` | Yes |
 | [Gandr](https://gandr.ai) | Text to speech API for voice agents. One voice in 23 languages, every render watermarked | `apiKey` | Yes |
 | [Geekflare](https://geekflare.com) | Geekflare is for web scraping, search, and data extraction, letting developers pull  structured data from any website for AI agents and automation workflows | `apiKey` | Yes |
 | [GenMagic](https://genmagic.co) | One OpenAI-compatible API key for 100+ image, video and audio models (Veo, Seedance, FLUX, Nano Banana) and 350+ text models, pay per result | `apiKey` | Yes |
@@ -360,6 +360,7 @@
 | [FaviconDL](https://favicondl.com/brand-kit-api) | Extract website favicons, Brand Kit metadata (colors, OG, manifest), batch API and hosted MCP | No | Yes |
 | [favicons](https://favicons.page) | Any website's icon as a sanitized 128x128 SVG, with light/dark theme colors in response headers, plus 17 icon packs. Open source and self-hostable | No | Yes |
 | [Folkroom](https://folkroom.org/data) | Open-access cultural heritage REST API for living folk traditions, instruments and UNESCO records | No | Yes |
+| [FrameThrower](https://framethrower.ai) | Search the world's largest film-still library by text, image, color and cinematography attributes. REST API for creative tools and filmmaking workflows | `apiKey` | Unknown |
 | [GetGenAI (Packaging Compliance Review)](https://www.getgen.ai/build) | Compliance review API for product labels and marketing assets — automated checks against regulations, retailer specs, and brand guidelines, always up to date | `apiKey` | No |
 | [Harvard Art Museums](https://github.com/harvardartmuseums/api-docs) | Art | `apiKey` | Unknown |
 | [Horrd](https://horrd.com/) | Search 3D models and PBR textures, preview a contact sheet and retrieve file links and licenses | No | Yes |
@@ -460,6 +461,7 @@
 | [Quran Cloud](https://alquran.cloud/api) | A RESTful Quran API to retrieve an Ayah, Surah, Juz or the entire Holy Quran | No | Yes |
 | [Quran-api](https://github.com/fawazahmed0/quran-api#readme) | Free Quran API Service with 90+ different languages and 400+ translations | No | Yes |
 | [Readark](https://readark.app/developers/) | Dark romance books with separate spice and darkness ratings, subgenres, tropes and authors | No | Yes |
+| [Reading Marker](https://readingmarker.com) | Free book data: metadata, age guidance and editor ratings for 1,100+ books, from a spoiler-free book-guide site | No | Yes |
 | [Scholar Sidekick](https://scholar-sidekick.com) | Resolve scholarly IDs (DOI, PMID, ISBN, arXiv) and format citations in multiple styles | No | Yes |
 | [Sefaria](https://developers.sefaria.org/reference/getting-started) | Jewish texts | No | Yes |
 | [Sovereign Logos](https://sovereignlogos.com/developers) | Free Bible API: Septuagint, KJV, Geneva and more. No key. Citations on every passage. | No | Yes |
@@ -476,6 +478,7 @@
 |---|---|---|---|
 | [86HC](https://www.86hc.com/en/) | Hong Kong Companies Registry (3.94M+ entities), 8-digit BRN, 32 regulatory licences & ICRIS filings via REST/OpenAPI and MCP | `apiKey` | Yes |
 | [akta.pro](https://akta.pro/) | Private company data, news signals and alternative data on 20M+ companies via one API | `apiKey` | Yes |
+| [Altworthy](https://altworthy.com/) | Search for alternatives to Big Tech apps and compare owners, licenses and prices through public MCP lookups with dated sources | No | Yes |
 | [Apache Superset](https://superset.apache.org/docs/api) | API to manage your BI dashboards and data sources on Superset | `apiKey` | Yes |
 | [Apier](https://www.apier.no) | Norwegian company status, roles and coded signing rules from Brønnøysundregistrene; sandbox needs no account | `apiKey` | No |
 | [ArvanCloud](https://www.arvancloud.ir/en/dev/sdk) | Enables you to use ArvanCloud services | `apiKey` | No |
@@ -542,6 +545,7 @@
 | [Project Cost Estimator](https://projectcostestimator.com/api-docs) | Cost, timeline and complexity estimates for website, ecommerce and app projects | `apiKey` | Yes |
 | [Public Adjusters Directory](https://publicadjusters.fyi) | Public adjusters, so you can check a licence before you hire one | No | Yes |
 | [QuestionPunk](https://www.questionpunk.com) | Survey and AI interview platform: create, edit and publish surveys, read and export responses as JSON or CSV, and manage webhooks | `apiKey` | No |
+| [RankInPublic](https://rankinpublic.xyz/agents) | Keyless SaaS directory submission API and remote MCP server for product launches | No | Yes |
 | [Real Data](https://realdatahq.com) | Technologies any website runs, with email provider, SPF and DMARC, plus CSV lists of every site that uses a given tool. REST API and MCP server | `apiKey` | Yes |
 | [Redash](https://redash.io/help/user-guide/integrations-and-api/api) | Access your queries and dashboards on Redash | `apiKey` | Yes |
 | [Renidly](https://renidly.com) | Resolve any B2B identityin milliseconds | `apiKey` | Yes |
@@ -555,7 +559,9 @@
 | [SONAR KYB](https://getsonar.report/developers) | Official company register lookups and KYB screening (sanctions, PEP, ICIJ Offshore Leaks, adverse media) as JSON with a source per finding | `apiKey` | No |
 | [Square](https://developer.squareup.com/reference/square) | Easy way to take payments, manage refunds, and help customers checkout online | `OAuth` | Unknown |
 | [StackScan](https://www.stackscan.com) | Technology stack of any website, and every site running a given technology, across 399M+ sites | `apiKey` | Yes |
+| [StartupPerks](https://startupperks.co) | Startup credits and free software plans with eligibility, funding limits, source links and verification dates in JSON or CSV | No | Yes |
 | [Stepthrough Maker Resources](https://ynteractive.com/tools) | Hand-checked lists for app makers: launch directories, grants, cloud credits, startup perks, accelerators, hackathons and more | No | Yes |
+| [Sumora Free](https://trysumora.com/people-api) | From a company's website: who runs it, what it is, what happened there lately and who could buy from you, each with its source page | `apiKey` | No |
 | [SwiftKanban](https://www.digite.com/knowledge-base/swiftkanban/article/api-for-swift-kanban-web-services/#restapi) | Kanban software, Visualize Work, Increase Organizations Lead Time, Throughput & Productivity | `apiKey` | Unknown |
 | [Tomba email finder](https://tomba.io/api) | Email Finder for B2B sales and email marketing and email verifier | `apiKey` | Yes |
 | [TradeData](https://tradedata.io) | Global customs manifest and bill of lading APIs across 10 sovereign nations | `apiKey` | Yes |
@@ -646,7 +652,6 @@
 | [1inch](https://business.1inch.com/) | API for querying decentralize exchange | `apiKey` | Yes |
 | [AI DECISIONS](https://aidecisions.ai) | Crypto address risk screening: sanctions hits, mixer exposure, AI-agent detection and a calibrated risk tier across six chains | `apiKey` | No |
 | [Alchemy Ethereum](https://docs.alchemy.com/alchemy/) | Ethereum Node-as-a-Service Provider | `apiKey` | Yes |
-| [Arbitron Finance](https://arbitron.finance) | Live price gaps between crypto exchanges for 48 coins, with a daily index and weekly files | No | Yes |
 | [AvalonQuant](https://avalonquant.com) | Crypto futures data: funding rates, open interest, liquidations and daily reports for 100 perpetuals across up to 11 exchanges | No | Yes |
 | [Binance](https://github.com/binance/binance-spot-api-docs) | Exchange for Trading Cryptocurrencies based in China | `apiKey` | Unknown |
 | [Bitfinex](https://docs.bitfinex.com/docs) | Cryptocurrency Trading Platform | `apiKey` | Unknown |
@@ -697,6 +702,7 @@
 | [dYdX](https://docs.dydx.exchange/) | Decentralized cryptocurrency exchange | `apiKey` | Unknown |
 | [Ethplorer](https://github.com/EverexIO/Ethplorer/wiki/Ethplorer-API) | Ethereum tokens, balances, addresses, history of transactions, contracts, and custom structures | `apiKey` | Unknown |
 | [EXMO](https://documenter.getpostman.com/view/10287440/SzYXWKPi) | Cryptocurrencies exchange based in UK | `apiKey` | Unknown |
+| [FbatchEx](https://pilot.fbatchex.com) | Read BTC/USDT price limits and batch timing on a pilot exchange using test money only | No | Yes |
 | [Femtos](https://femtos.xyz) | Hyperliquid data across HyperCore, HyperEVM and Elysium: markets, order books, wallets, tokens | `apiKey` | Yes |
 | [FTL (Powered by Holosol)](https://ftl.holosol.xyz) | Real-time 37-DEX Solana LP firehose, wallet leaderboard, program researcher, and unsigned atomic lp-zap v4 composer API | No | Yes |
 | [Gateio](https://www.gate.io/api2) | API provides spot, margin and futures trading operations | `apiKey` | Unknown |
@@ -752,6 +758,7 @@
 | [x402-list](https://x402-list.com) | Directory of paid x402 APIs with per-endpoint USD pricing and live uptime, vetted before an agent pays, backed by on-chain settlement volume | No | Yes |
 | [xAxios](https://xaxios.com/solutions/api) | Solana and Robinhood Chain token rug risk scores over REST, plus a free public WebSocket with live prices, trades and new launches | `apiKey` | Yes |
 | [XRPL.to](https://xrpl.to/docs) | XRP Ledger token prices, holders, trades and NFT data | No | Yes |
+| [YieldScope](https://yieldscope.io/en/) | Crypto earn, staking and borrowing rates with APR or APY, deposit limits, lock periods and platform risk grades | No | Yes |
 | [ZecBlock](https://zecblock.com) | Zcash blocks, transactions, transparent addresses, mempool and network data, mainnet and testnet | No | Yes |
 | [ZMOK](https://docs.zmok.io) | Ethereum JSON RPC API and Web3 provider | No | Unknown |
 
@@ -780,6 +787,7 @@
 | [ExchangeRate-API](https://www.exchangerate-api.com) | Free currency conversion | `apiKey` | Yes |
 | [Exchangerate.host](https://exchangerate.host) | Free foreign exchange & crypto rates API | `apiKey` | Unknown |
 | [ExchangeRateHistory](https://www.exchangeratehistory.com) | Official ECB & Fed H.10 historical FX rates (1971-present), exact-date conversions, USD indexes, pre-Euro currencies, JSON/CSV API, and free remote MCP server | `apiKey` | Unknown |
+| [exchangerates.dev](https://exchangerates.dev/) | Exchange rates for 160+ currencies and 590+ crypto assets, history back to 1980, every endpoint on every plan. Free plan: 1,000 requests per day | `apiKey` | Yes |
 | [Frankfurter](https://www.frankfurter.app/docs) | Exchange rates, currency conversion and time series | No | Yes |
 | [FxFeed.io](https://fxfeed.io) | Foreign exchange rates, currency conversion and time series data | `apiKey` | Yes |
 | [FXpeek](https://fxpeek.com) | Source-linked historical reference exchange rates with CSV, JSON and an MCP server | `apiKey` | Yes |
@@ -1156,6 +1164,7 @@
 | [ConvertIntoMP4](https://convertintomp4.com/developers) | Convert video, audio, image, document, ebook, archive and font files over REST, with async jobs, webhooks, Node.js and Python SDKs and a free tier | `apiKey` | No |
 | [CraftMyPDF](https://craftmypdf.com) | Generate PDF documents from templates with a drop-and-drop editor and a simple API | `apiKey` | No |
 | [CustomJS](https://www.customjs.io) | HTML to PDF or PDF to PNG/Text & PDF merging/extraction/merging APIs | `apiKey` | Unknown |
+| [Customs Invoice](https://customs-invoice.com) | Create customs invoices as PDF from JSON (paid plan), plus EU carbon border (CBAM) cost estimates without a key | `apiKey` | No |
 | [CV / Resume Parsing API](https://apyhub.com/utility/sharpapi-ai-resume-parser) | The Resume Parser API parses a resume (CV) file from multiple formats (PDF/DOC/DOCX/TXT/RTF) and returns an extensive object of data points | `apiKey` | Yes |
 | [DocForge](https://docforge-api.vercel.app) | Convert between Markdown, HTML, CSV, JSON, and YAML formats | No | Yes |
 | [DocSpring](https://docspring.com) | Fill PDF forms, generate PDFs and Word documents, and collect e-signatures with one API. Free plan, no credit card | `apiKey` | Yes |
@@ -1232,6 +1241,7 @@
 | [Atomic Mail](https://atomicmail.ai) | Email for AI agents with programmatic inbox creation and send/receive over the open JMAP standard | `apiKey` | Unknown |
 | [Autentify Verify](https://www.autentify.com.br/verify/) | Brazilian email verification: deliverable, undeliverable, risky or unknown, with the reason | `apiKey` | No |
 | [BounceNot](https://bouncenot.com/) | Single and batch email verification with SMTP reachability, MX records, and disposable, role and catch-all flags | `apiKey` | No |
+| [BulkMail](https://bulkmail.dev) | Transactional email API: send codes and notices from your own domain, look up each delivery result, get webhooks. Free plan: 150 emails a month | `apiKey` | No |
 | [Bulko](https://bulko.io) | Cold email campaigns and SMTP relay: launch campaigns, import subscribers, read stats and replies, check balance. 500 free campaign credits on signup | `apiKey` | No |
 | [Cloudmersive Validate](https://cloudmersive.com/validate-api) | Validate email addresses, phone numbers, VAT numbers and domain names | `apiKey` | Yes |
 | [Disify](https://www.disify.com/) | Validate and detect disposable and temporary email addresses | No | Yes |
@@ -1267,6 +1277,7 @@
 | [Mailtrap](https://mailtrap.io) | Email API and SMTP for transactional and bulk email, with webhooks, email logs and inbound email | `apiKey` | Unknown |
 | [MailValid](https://mailvalid.io) | Real-time email verification API with SMTP, MX, disposable, role-based, and catch-all detection. Verify single or bulk emails with confidence scoring | `apiKey` | Yes |
 | [MailVeri](https://mailveri.com/docs) | Email verification API: SMTP, catch-all, disposable and role detection for single and bulk checks | `apiKey` | Yes |
+| [Mailway](https://mailway.net) | Send email through your own provider and keep a copy of every message, attachments included. 1,000 emails a month free | `apiKey` | No |
 | [NoParam](https://noparam.com) | Email validation API for real-time & bulk checking | `apiKey` | Unknown |
 | [Notilify](https://documenter.getpostman.com/view/32462468/2s9YsT6ong) | A seamless messaging platform & API to send all types of SMS | `apiKey` | Yes |
 | [Proweblook Email Checker](https://proweblook.com/email-verifier) | Validate email addresses without sending | `apiKey` | Yes |
@@ -1449,7 +1460,6 @@
 | [IMBA Wallet](https://api-docs.imbawallet.com) | Prepaid virtual Visa/MasterCard issuance, Travel eSIM (150+ countries), 20,000+ gift cards, and USDT (TON & TRC-20) REST & MCP API | `apiKey` | Yes |
 | [Indian Mutual Fund](https://www.mfapi.in/) | Get complete history of India Mutual Funds Data | No | Unknown |
 | [Intrinio](https://intrinio.com/) | A wide selection of financial data feeds | `apiKey` | Unknown |
-| [KeepRule](https://github.com/henu-wang/keeprule-api) | Investment principles and quotes from Buffett, Munger, and other masters | No | Yes |
 | [Kite Connect](https://kite.trade/docs/connect/v3/) | Stock market investment and trading platform | `apiKey` | No |
 | [Klarna](https://docs.klarna.com/klarna-payments/api/payments-api/) | Klarna payment and shopping service | `apiKey` | Unknown |
 | [Kronos Quant Signal API](https://kronos.seshat.markets) | Multi-asset financial intelligence API with ML-based price-path forecasts, trading signals, & calibration metrics for crypto, commodities, and equities | `apiKey` | Yes |
@@ -1601,6 +1611,7 @@
 | [FreeToGame](https://www.freetogame.com/api-doc) | Free-To-Play Games Database | No | Yes |
 | [FunTranslations](https://api.funtranslations.com/) | Translate Text into funny languages | No | Yes |
 | [Game Brain](https://gamebrain.co/api) | Search and discover video games with AI | `apiKey` | Yes |
+| [Gameprijs](https://gameprijs.nl) | Prices of games, consoles and gift cards in the Netherlands, checkout fees included | No | Yes |
 | [GamerPower](https://www.gamerpower.com/api-read) | Game Giveaways Tracker | No | Yes |
 | [Geek-Jokes](https://github.com/sameerkumar18/geek-joke-api) | Fetch a random geeky/programming related joke for use in all sorts of applications | No | Yes |
 | [Genshin Impact](https://genshin.dev) | Genshin Impact game data | No | Yes |
@@ -1654,6 +1665,7 @@
 | [Rick and Morty](https://rickandmortyapi.com) | All the Rick and Morty information, including images | No | Yes |
 | [Riot Games](https://developer.riotgames.com/) | League of Legends, Teamfight Tactics, Legends of Runetera and Valorant information | `apiKey` | Unknown |
 | [RuneScape](https://runescape.wiki/w/Application_programming_interface) | RuneScape and OSRS RPGs information | No | No |
+| [RustBuddy](https://rustbuddy.dev) | Rust (game) skin prices from Steam and third-party marketplaces, with offers and price history | `apiKey` | No |
 | [Sakura CardCaptor](https://github.com/JessVel/sakura-card-captor-api) | Sakura CardCaptor Cards Information | No | Unknown |
 | [Scryfall](https://scryfall.com/docs/api) | Magic: The Gathering database | No | Yes |
 | [ServerRoam](https://serverroam.com) | Live player counts, votes and tags of Minecraft, FiveM and RedM servers. Free, no key needed | No | Yes |
@@ -1912,6 +1924,7 @@
 | [Open Government, West Australia](https://data.wa.gov.au/) | West Australia Open Data | No | Unknown |
 | [OpenRegistry](https://openregistry.sophymarine.com) | Real-time queries to 27 national company registries (UK, FR, DE, IT, ES, KR + 21 more) | `OAuth` | Unknown |
 | [Pandex](https://www.pandex.io) | Official legislation and case law (EU, UK, DE, FR, ES, NL, AT, CH and more): every past version with dates, citations linked to the passage. REST and MCP | No | No |
+| [Piratage](https://www.piratage.fr) | Sourced register of data breaches and cyberattacks affecting French government bodies, public hospitals and universities | No | Yes |
 | [PolitiData](https://politidata.ca) | Canadian political financing, lobbying registrations and communications | `apiKey` | Unknown |
 | [Prawnet](https://prawnet.pl/en/dane/api) | Polish case-law graph: rulings citing each provision, citation network, appeal outcomes, case-number verification and court statistics | `apiKey` | Yes |
 | [PRC Exam Schedule](https://api.whenisthenextboardexam.com/docs/) | Unofficial Philippine Professional Regulation Commission's examination schedule | No | Yes |
@@ -1973,6 +1986,7 @@
 | [Peptide Library](https://peptidelibrary.app/developers) | Peptide research profiles, cited studies and regulatory status, plus a vendor directory and current prices (free key) | No | Yes |
 | [PharmaDB](https://pharmadb.com.br) | Brazilian medicines by name or barcode (EAN): leaflets, maximum prices, prescription rules and drug interactions, in Portuguese | `apiKey` | Yes |
 | [Psychologie et Sérénité](https://psychologieetserenite.com/api) | French psychology articles metadata and validated psychological tests catalog | No | Yes |
+| [PubBias](https://pubbias.com) | Keyless clinical trial publication bias, >24m unreported participant denominators, and 5-Tier PubMed DOI audit across 5,355 NIH studies | No | Yes |
 | [RRM Academy Research Library](https://rrmacademy.org/connect/) | Physician-curated restorative reproductive medicine research: endometriosis, PCOS, NaProTechnology, fertility awareness | `apiKey` | No |
 | [Seal GxP & FDA Regulatory API](https://seal.run/agents) | Free, keyless OpenAPI 3.1 and MCP server for FDA Form 483 citations, live FY2026 QMSR clauses, 1,608 warning letters, openFDA recalls, 503B sites and 116 GxP clauses | No | Yes |
 | [Trama](https://tramasalud.uy) | Mental health in Uruguay: help lines, services, benefits, rights, psychiatrists, research and news, each with its official source | No | Yes |
@@ -2269,6 +2283,7 @@
 | [Destiny Matrix](https://matrix-destinychart.com/docs) | Destiny Matrix numerology charts, compatibility and 22 Arcana meanings from a date of birth | No | Yes |
 | [Dev.to](https://developers.forem.com/api) | Access Forem articles, users and other resources via API | `apiKey` | Unknown |
 | [FavQs.com](https://favqs.com/api) | FavQs allows you to collect, discover and share your favorite quotes | `apiKey` | Unknown |
+| [GrahaAPI](https://grahaapi.com) | Vedic astrology as JSON: kundli, panchang, dasha, matching, muhurta, tarot and planet positions, in English and Hindi. 1,000 free calls a month | `apiKey` | No |
 | [Horóscopo Chino BaZi](https://horoscopochino.com.ar/developers) | Chinese Astrology (BaZi) Four Pillars, True Solar Time, synastry, and ZeRi date selection (REST OpenAPI 3.1 + remote MCP) | No | Yes |
 | [Human Design Hub](https://humandesignhub.app/en/docs) | Human Design bodygraph, transit, compatibility, and penta calculations | `apiKey` | No |
 | [icanhazdadjoke](https://icanhazdadjoke.com/api) | The largest selection of dad jokes on the internet | No | Unknown |
@@ -2298,6 +2313,7 @@
 |---|---|---|---|
 | [Abstract Phone Validation](https://www.abstractapi.com/phone-validation-api) | Validate phone numbers, carrier, and line type. 100 free requests on signup | `apiKey` | Yes |
 | [Arab Phone Numbers](https://arabybot.com/phone-api) | Validate and format phone numbers from the 22 Arab countries: type, network, E.164 and national form. Free, no key | No | Yes |
+| [BulkPhoneValidator](https://bulkphonevalidator.com) | Validate phone numbers across 245+ countries: line type, US/CA LRN carrier porting, and disposable VoIP risk. 100 free checks on signup | `apiKey` | Yes |
 | [CallForMe](https://callforme.tel) | Phone US and Canada businesses from an AI agent: REST API and MCP server, handles hold and phone menus, returns answers and a transcript. Pay per call | `apiKey` | Yes |
 | [CheckThatPhone](https://checkthatphone.com) | Phone validation API for US and Canadian numbers: carrier, line type, porting and recent deactivation from a live carrier dip; optional TCPA litigator and free state do-not-call (38 states plus DC) checks. | `apiKey` | Unknown |
 | [Cloudmersive Validate](https://cloudmersive.com/phone-number-validation-API) | Validate international phone numbers | `apiKey` | Yes |
@@ -2306,6 +2322,7 @@
 | [FirmwareIndex](https://firmwareindex.com/) | REST API and MCP server for Samsung Galaxy firmware: newest build per model and region, patch level and support end. No key for 100 requests a day | No | Yes |
 | [Hasos](https://hasos.com.br) | Make and receive WhatsApp voice calls from a business's existing WhatsApp number: number linking by QR code, browser dialer tokens, signed call webhooks, recordings and transcripts. REST API, OpenAPI spec and MCP server | `apiKey` | No |
 | [HumanCalls](https://humancalls.ai) | A trained person phones a US or Canadian business for your AI agent and returns typed answers, a summary, recording and transcript. REST API and MCP server | `apiKey` | No |
+| [Inbox eSIM](https://inboxesim.com/mcp-docs) | Travel eSIM plans for about 190 countries, dated price comparison across brands and phone eSIM checks over a remote MCP server, no key | No | No |
 | [LookupDock](https://lookupdock.com) | Check US phone numbers for covered state Do Not Call matches, known TCPA litigators, line type and carrier. Also validates emails and IPs | `apiKey` | No |
 | [MobileAPI](https://mobileapi.dev/docs/) | Smartphone, tablet, and wearable device specifications | `apiKey` | Yes |
 | [NumlookupAPI](https://numlookupapi.com) | Worldwide Phone Number Lookup & Verification API | `apiKey` | Yes |
@@ -2456,6 +2473,7 @@
 | [Anti-Hacker-Alliance](https://anti-hacker-alliance.com/api/) | Real-time IPv4 reputation scoring, proxy detection, and hourly firewall blocklists | `apiKey` | Unknown |
 | [Application Environment Verification](https://github.com/fingerprintjs/aev) | Android library and API to verify the safety of user devices, detect rooted devices and other risks | `apiKey` | Yes |
 | [ArkForge Trust Layer](https://arkforge.fr/trust) | Cryptographic proof API for HTTP exchanges — Ed25519, RFC 3161, and Sigstore Rekor attestation | `apiKey` | Yes |
+| [AttackScout](https://attackscout.com/en) | External security audit of a domain: TLS, DNS, SPF, DKIM, DMARC and HTTP security headers, with a grade from A to F | `apiKey` | No |
 | [BinaryEdge](https://docs.binaryedge.io/api-v2.html) | Provide access to BinaryEdge 40fy scanning platform | `apiKey` | Yes |
 | [BitWarden](https://bitwarden.com/help/api/) | Best open-source password manager | `OAuth` | Unknown |
 | [Botd](https://github.com/fingerprintjs/botd) | Botd is a browser library for JavaScript bot detection | `apiKey` | Yes |
@@ -2544,6 +2562,7 @@
 | [Arkhas Feen](https://arkhasfeen.com/api/v1/openapi.json) | Egyptian electronics and appliance prices across 100+ stores, cheapest store first, dated | No | Yes |
 | [Asin](https://www.asin.dev) | Track Amazon products and prices across 11 marketplaces, with price history, offers and alerts | `apiKey` | No |
 | [Banner & Booth](https://docs.bannerandbooth.com/reference/api) | Trade show display catalog, booth plans, venue fire codes, order deadlines, artwork preflight and orders | No | Yes |
+| [BarcodeNest](https://barcodenest.com/) | Look up product metadata by UPC, EAN or GTIN | `apiKey` | No |
 | [Best Buy](https://bestbuyapis.github.io/api-documentation/#overview) | Products, Buying Options, Categories, Recommendations, Stores and Commerce | `apiKey` | Unknown |
 | [BrickTrack](https://www.bricktrack.dev) | LEGO set search by name, theme or number, price history by set number and price-drop alerts | `apiKey` | No |
 | [BuyMacbook.co](https://buymacbook.co) | Live US and European MacBook street prices, Apple MSRP, refurbished stock, and holiday deals as free JSON, OpenAPI 3.1, RSS, and MCP | No | Yes |
@@ -2567,6 +2586,7 @@
 | [Lazada](https://open.lazada.com/doc/doc.htm) | Retrieve product ratings and seller performance metrics | `apiKey` | Unknown |
 | [localaiprices](https://localaiprices.com) | Daily prices, stock and measured LLM speeds for local AI computers and GPUs, as free JSON with no key | No | Yes |
 | [Mercadolibre](https://developers.mercadolibre.cl/es_ar/api-docs-es) | Manage sales, ads, products, services and Shops | `apiKey` | Unknown |
+| [MPData](https://mpdata.dev) | Prices, stock, search results, reviews and sellers from the Ozon and Wildberries marketplaces | `apiKey` | No |
 | [OLX Poland](https://developer.olx.pl/api/doc#section/) | Integrate with local sites by posting, managing adverts and communicating with OLX users | `apiKey` | Unknown |
 | [OpenAxia](https://openaxia.com) | Blind, shutter, awning and door motor specifications with source-linked certification records | No | Yes |
 | [Ovenindex](https://ovenindex.nl) | Find ovens and air fryers by brand and features and compare prices across Dutch shops | No | Yes |
@@ -2610,6 +2630,7 @@
 | [Bluesky Bot Directory](https://bluesky.bot) | Find Bluesky bot accounts and check the availability of bot handles | No | Yes |
 | [Breakreach](https://www.breakreach.com) | Schedule and publish posts to 19 social networks with one REST API, SDKs and a hosted MCP server | `apiKey` | No |
 | [BulkPublish](https://www.bulkpublish.com) | Schedule and publish posts to 15 social networks | `apiKey` | Yes |
+| [CloseTG Channels](https://channels.closetg.cc/llms.txt) | Search 98,000+ Chinese public Telegram channels and 7-day posts via JSON, Markdown, or remote MCP | No | Yes |
 | [DataForTok](https://datafortok.com) | TikTok data API and remote MCP server: public profiles and videos as JSON, no TikTok login, pay per result | `apiKey` | No |
 | [DataXAPI](https://dataxapi.com) | Public posts, comments, creators, ads and search trends from Douyin, Xiaohongshu, WeChat, TikTok, X, YouTube and more, pay per call | `apiKey` | No |
 | [Discord](https://discord.com/developers/docs/intro) | Make bots for Discord, integrate Discord onto an external platform | `OAuth` | Unknown |
@@ -2893,6 +2914,7 @@
 ### Transportation
 | API | Description | Auth | CORS |
 |---|---|---|---|
+| [3TA](https://3ta.info/ai/) | Live Sabre GDS luxury hotel rates across 2,408 hotels (EN/ZH/JA/KO), VIP privileges, and global private jet charters & empty legs via OAuth 2.0 | `OAuth` | Unknown |
 | [ADS-B Exchange](https://www.adsbexchange.com/data/) | Access real-time and historical data of any and all airborne aircraft | `apiKey` | Unknown |
 | [adsbdb](https://www.adsbdb.com) | Open access to aircraft, airline, and flight route data | No | Yes |
 | [airportsapi](https://airport-web.appspot.com/api/docs/) | Get name and website-URL for airports by ICAO code | No | Unknown |
