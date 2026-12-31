@@ -1,5 +1,5 @@
 {
-"count": 2781,
+"count": 2782,
 "entries": [
     {
         "API": "11book",
@@ -143,6 +143,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apiruna.ai/",
+        "Category": "AI"
+    },
+    {
+        "API": "AskPull",
+        "Description": "Answers, sources and citations from Doubao, DeepSeek, ChatGPT, Gemini and other AI platforms, paid per valid answer",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://askpull.app",
         "Category": "AI"
     },
     {
