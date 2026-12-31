@@ -1,5 +1,5 @@
 {
-"count": 2747,
+"count": 2748,
 "entries": [
     {
         "API": "11book",
@@ -9567,6 +9567,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://finsignals.ai/docs/",
+        "Category": "Finance"
+    },
+    {
+        "API": "Firefly",
+        "Description": "SEC insider trades, 13F holdings, point-in-time financials, CFTC COT and Treasury yield curve via REST and MCP",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://fireflyai.xyz/en.html",
         "Category": "Finance"
     },
     {
