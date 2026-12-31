@@ -1095,6 +1095,7 @@
 | [TimeLogic](https://timelogicapi.com) | Current time, time zone conversion and DST, plus WorldTimeAPI-compatible routes. Free plan: 10,000 requests a month | `apiKey` | Yes |
 | [Tolgee](https://tolgee.io) | Open-source localization (i18n) platform enabling you to translate you app fast | `apiKey` | No |
 | [Tyk](https://tyk.io/open-source/) | Api and service management platform | `apiKey` | Yes |
+| [Unique Domains](https://unique.domains/api) | Is a domain name taken, what nine registrars charge, its estimated value, what similar names sold for and the trademarks on its word. Start with no key | No | Yes |
 | [Uno](https://uno.place/) | Create Linux sandboxes, run commands, exchange files and manage persistent cloud computers | `apiKey` | Yes |
 | [Upstash](https://upstash.com) | Serverless Redis, Kafka and vector database with REST APIs | `apiKey` | Yes |
 | [Upwatchly](https://upwatchly.com/) | Manage uptime monitors, inspect incidents and schedule maintenance windows for websites and APIs. Requires a paid plan | `apiKey` | Yes |
