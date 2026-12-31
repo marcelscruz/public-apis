@@ -2584,6 +2584,7 @@
 | [Lazada](https://open.lazada.com/doc/doc.htm) | Retrieve product ratings and seller performance metrics | `apiKey` | Unknown |
 | [localaiprices](https://localaiprices.com) | Daily prices, stock and measured LLM speeds for local AI computers and GPUs, as free JSON with no key | No | Yes |
 | [Mercadolibre](https://developers.mercadolibre.cl/es_ar/api-docs-es) | Manage sales, ads, products, services and Shops | `apiKey` | Unknown |
+| [MPData](https://mpdata.dev) | Prices, stock, search results, reviews and sellers from the Ozon and Wildberries marketplaces | `apiKey` | No |
 | [OLX Poland](https://developer.olx.pl/api/doc#section/) | Integrate with local sites by posting, managing adverts and communicating with OLX users | `apiKey` | Unknown |
 | [OpenAxia](https://openaxia.com) | Blind, shutter, awning and door motor specifications with source-linked certification records | No | Yes |
 | [Ovenindex](https://ovenindex.nl) | Find ovens and air fryers by brand and features and compare prices across Dutch shops | No | Yes |
