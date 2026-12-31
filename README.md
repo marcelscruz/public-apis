@@ -2157,6 +2157,7 @@
 | [Arab Country Domains](https://arabyhost.com/en/guides/arab-country-domains/) | Registry, WHOIS and RDAP servers and DNSSEC status of every Arab country domain extension, Latin and Arabic script | No | Yes |
 | [Archive.org](https://archive.readme.io/docs) | The Internet Archive | No | No |
 | [ArgentinaDatos](https://argentinadatos.com/) | Unofficial Argentinian data API | No | Yes |
+| [Atlas Anatolia](https://atlasanatolia.com/open-data) | Global archaeological sites in GeoJSON and CSV with Pleiades IDs, eras, UNESCO flags, and MCP | No | Yes |
 | [AustinsDomain](https://austinsdomain.com/api/v1/) | Read-only JSON feeds for AI agents: live TV listings, AI service status, site changes | No | Yes |
 | [baseray](https://baseray.ai) | Building data: address, use, size, height, age, roof, solar panels and registered businesses | `apiKey` | Yes |
 | [Black History Facts](https://www.blackhistoryapi.io/docs) | Contribute or search one of the largest black history fact databases on the web | `apiKey` | Yes |
