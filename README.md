@@ -2114,6 +2114,7 @@
 | [HackerNews Node](https://github.com/EdixonAlberto/api-hackernews-node) | Api to get related articles about Node.js in Hacker News | `apiKey` | No |
 | [HasData: Structured Web Data APIs](https://hasdata.com) | Real-time Google News, SERP, and Web Scraping APIs. Extract structured public data from any news outlet or search engine at scale without blocks | `apiKey` | No |
 | [Inshorts News](https://github.com/cyberboysumanjay/Inshorts-News-API) | Provides news from inshorts | No | Unknown |
+| [Jiafang Vision](https://rss.bottledream.ml) | Chinese AI-business commentary from the WeChat MP "Jiafang Vision": list, full-text search and fetch published articles (HTML or Markdown), with usage stats for agents | No | Yes |
 | [Kiwi News](https://news.kiwistand.com) | Community-curated crypto and Ethereum news: hot, new and best feeds, stories with comments | No | Yes |
 | [MarketAux](https://www.marketaux.com/) | Live stock market news with tagged tickers + sentiment and stats JSON API | `apiKey` | Yes |
 | [Mooncatcher Wire](https://www.mooncatcherwire.com) | Live crypto news ranked by market impact, with search, topics and an AI digest, via MCP server and REST API, no key | No | Unknown |
