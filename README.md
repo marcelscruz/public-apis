@@ -1556,6 +1556,7 @@
 | [NedosTavka](https://nedostavka.net/en/dev/api/overview) | Barcode-matched supermarket prices across 94 countries, weekly price history, 1,331-category tree, and nutrition facts ($1 free credit) | `apiKey` | No |
 | [Open Brewery DB](https://www.openbrewerydb.org) | Breweries, Cideries and Craft Beer Bottle Shops | No | Yes |
 | [Open Food Facts](https://world.openfoodfacts.org/data) | Food Products Database | No | Unknown |
+| [Prefectures Tea](https://www.prefecturestea.com/api-docs) | Japanese tea, cultivar, brewing, EGCG, L-theanine, caffeine and chain drink nutrition JSON API (OpenAPI 3.1, no key) | No | Yes |
 | [PunkAPI](https://github.com/alxiw/punkapi) | BrewDog's DIY Dog beer catalogue as an API | No | Yes |
 | [ReceptAPI](https://receptapi.se) | Swedish recipes as structured JSON: normalized ingredients, EU-14 allergens, steps with timers and scalable servings | `apiKey` | Yes |
 | [RecipeAPI](https://recipeapi.io) | Recipes, ingredients, nutrition data and cooking instructions | `apiKey` | Yes |
