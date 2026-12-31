@@ -1,5 +1,5 @@
 {
-"count": 2769,
+"count": 2770,
 "entries": [
     {
         "API": "11book",
@@ -7679,6 +7679,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.customjs.io",
+        "Category": "Documents & Productivity"
+    },
+    {
+        "API": "Customs Invoice",
+        "Description": "Create customs invoices as PDF from JSON (paid plan), plus EU carbon border (CBAM) cost estimates without a key",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://customs-invoice.com",
         "Category": "Documents & Productivity"
     },
     {
