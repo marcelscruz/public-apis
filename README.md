@@ -1367,6 +1367,7 @@
 ### Finance
 | API | Description | Auth | CORS |
 |---|---|---|---|
+| [Aave Health Feed](https://aave-health-api.chronos707.workers.dev) | Live Aave V3 health factor, debt, collateral and nominal liquidation bonus for 97 mainnet accounts | `apiKey` | Unknown |
 | [Abstract VAT Validation](https://www.abstractapi.com/vat-validation-rates-api) | Validate VAT numbers and return VAT rates. 100 free requests on signup | `apiKey` | Yes |
 | [Adanos](https://adanos.org/) | Stock and crypto sentiment from Reddit, X, financial news, and Polymarket | `apiKey` | Yes |
 | [Agent Toolbelt](https://www.agenttoolbelt.live) | AI-generated stock analysis (investment thesis, valuation, insider signal, earnings) from live fundamentals, as structured JSON | `apiKey` | Unknown |
