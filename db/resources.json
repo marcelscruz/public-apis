@@ -1,5 +1,5 @@
 {
-"count": 2778,
+"count": 2779,
 "entries": [
     {
         "API": "11book",
@@ -11327,6 +11327,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://quizbase.runriva.com",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "R36S Game List",
+        "Description": "Search 32,000+ retro game titles on 44 systems, with per-system compatibility ratings for R36S handhelds",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://r36sgamelist.com/api-docs",
         "Category": "Games & Comics"
     },
     {
