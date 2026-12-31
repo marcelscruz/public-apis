@@ -1,5 +1,5 @@
 {
-"count": 2752,
+"count": 2753,
 "entries": [
     {
         "API": "11book",
@@ -3255,6 +3255,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://www.stackscan.com",
+        "Category": "Business"
+    },
+    {
+        "API": "StartupPerks",
+        "Description": "Startup credits and free software plans with eligibility, funding limits, source links and verification dates in JSON or CSV",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://startupperks.co",
         "Category": "Business"
     },
     {
