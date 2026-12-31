@@ -1,5 +1,5 @@
 {
-"count": 2768,
+"count": 2766,
 "entries": [
     {
         "API": "11book",
@@ -3823,14 +3823,6 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://docs.alchemy.com/alchemy/",
-        "Category": "Cryptocurrency"
-    },
-    {
-        "API": "Arbitron Finance",
-        "Description": "Live price gaps between crypto exchanges for 48 coins, with a daily index and weekly files",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://arbitron.finance",
         "Category": "Cryptocurrency"
     },
     {
@@ -9799,14 +9791,6 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://intrinio.com/",
-        "Category": "Finance"
-    },
-    {
-        "API": "KeepRule",
-        "Description": "Investment principles and quotes from Buffett, Munger, and other masters",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://github.com/henu-wang/keeprule-api",
         "Category": "Finance"
     },
     {
