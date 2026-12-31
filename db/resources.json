@@ -1,5 +1,5 @@
 {
-"count": 2771,
+"count": 2772,
 "entries": [
     {
         "API": "11book",
@@ -4679,6 +4679,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://xrpl.to/docs",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "YieldScope",
+        "Description": "Crypto earn, staking and borrowing rates with APR or APY, deposit limits, lock periods and platform risk grades",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://yieldscope.io/en/",
         "Category": "Cryptocurrency"
     },
     {
