@@ -111,7 +111,7 @@
 | [AI Benchmark Index](https://aibenchmarkindex.com) | AI benchmarks with traceable data, licences and scores | No | Yes |
 | [AI For Thai](https://aiforthai.in.th/index.php) | Free Various Thai AI API | `apiKey` | Yes |
 | [AI Learning Engine](https://rapidapi.com/vintarok-vintarok-default/api/ai-learning-engine-task-creation-auto-grading-api) | Create, auto-grade, and analyze learning tasks with AI-based evaluations | `apiKey` | Yes |
-| [AI/ML](https://aimlapi.com) | Access 100+ curated AI Models over 1 API | `apiKey` | Yes |
+| [AI/ML](https://aimlapi.com) | 500+ AI models over one API | `apiKey` | Yes |
 | [AIGROW](https://aigrow.gg/ai-api) | OpenAI-compatible API for genuine Claude, GPT, Gemini, Grok, Qwen and Kimi models on one prepaid key; models and per-token prices listed without a key | `apiKey` | Yes |
 | [airub](https://airub.ru) | OpenAI-, Anthropic- and Gemini-compatible API gateway available from Russia: one key for GPT, Claude, Gemini and Grok models, paid in roubles | `apiKey` | Yes |
 | [Anubis Router](https://anubisrouter.com) | OpenAI-compatible gateway: one API key for Claude, GPT, Gemini, Grok, DeepSeek and uncensored open-weight models | `apiKey` | No |
