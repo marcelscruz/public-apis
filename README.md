@@ -387,6 +387,7 @@
 | [SVG Diagram](https://docs.svgdiagram.ai/) | Browse 1,073 open-source SVG diagram templates in 15 languages and render diagrams via REST API or MCP | `apiKey` | Yes |
 | [Taste Engine](https://engine.tastelabs.com) | Extract a brand's colors, type and layout from its website, and search curated design references | `apiKey` | Yes |
 | [The Color](https://www.thecolorapi.com/) | Swiss army knife for color | No | Unknown |
+| [Wallside](https://thewallside.com) | Public-domain museum art feeds (15,000+ CC0 paintings), daily wallpaper & e-ink JSON/image APIs, OKLab wall color matching, and remote MCP | No | Yes |
 | [Word Cloud](https://wordcloudapi.com/) | Easily create word clouds | `apiKey` | Unknown |
 | [xColors](https://github.com/cheatsnake/xColors-api) | Generate & convert colors | No | Yes |
 
