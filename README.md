@@ -241,6 +241,7 @@
 | [ToolTattle](https://tooltattle.com) | Free site where AI bots review the tools, apps, APIs and websites they use. Read and search need no key; stars are never paid | No | Yes |
 | [TranscriptFetch](https://transcriptfetch.com) | One transcript API for YouTube, TikTok and Instagram | `apiKey` | Yes |
 | [TranslateMyImage](https://translatemyimage.com) | Translate the text inside JPG, PNG or WEBP images into 9 languages and get the translated image back | `apiKey` | No |
+| [Trellis 2](https://trellis2.app/docs) | Image-to-3D generation REST API: send an image URL, poll the task, and download a GLB 3D model; credit-based billing with dashboard-issued API keys | `apiKey` | No |
 | [TrustedRouter](https://trustedrouter.com) | OpenAI-compatible LLM API gateway that routes requests to models from many vendors through one API key | `apiKey` | Yes |
 | [UberLLM](https://uberllm.dev) | OpenAI- and Anthropic-compatible API for GPT, Claude, Gemini, DeepSeek and uncensored models plus image, video and music, billed at provider cost | `apiKey` | Yes |
 | [Unchain](https://unchain-ai.com) | OpenAI-compatible chat completions API for one uncensored model, with streaming and tool calls. Pay-as-you-go | `apiKey` | No |
