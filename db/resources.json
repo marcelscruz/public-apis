@@ -1,5 +1,5 @@
 {
-"count": 2790,
+"count": 2791,
 "entries": [
     {
         "API": "11book",
@@ -3895,6 +3895,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://github.com/binance/binance-spot-api-docs",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "Birdeye Data",
+        "Description": "Token prices, OHLCV, DEX trades, liquidity, holders and wallet PnL on Solana and EVM chains, with a free plan",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://birdeye.so/data-api",
         "Category": "Cryptocurrency"
     },
     {
