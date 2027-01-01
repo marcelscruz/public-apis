@@ -913,6 +913,7 @@
 | [CDNJS](https://api.cdnjs.com/libraries/jquery) | Library info on CDNJS | No | Unknown |
 | [ChartQuery](https://www.chartquery.com) | Generate charts, diagrams, QR codes, barcodes and shipping labels as PNG, SVG or PDF | `apiKey` | No |
 | [CheckDomainRating](https://checkdomainrating.com/en/domain-rating-api) | A 0 to 100 rating for any domain. Rate up to 100 domains per call. Free key with 25 calls a UTC day, paid plans lift the cap | `apiKey` | Yes |
+| [ChronoVM](https://chronovm.com) | Linux 6.12 KVM microVM sandbox and code execution API with millisecond forks, MCP support, and free trial keys | `apiKey` | Yes |
 | [Ciprand](https://github.com/polarspetroll/ciprand) | Secure random string generator | No | No |
 | [Citability](https://citability.ai) | AI visibility scoring for domains: ADP, llms.txt, Schema.org, MCP endpoints | No | Yes |
 | [Citrel Reader](https://reader.citrel.ai) | Turns any public web page, PDF or JavaScript app into clean Markdown with one GET. 20 free reads a day without a key, then prepaid credits | No | Yes |
