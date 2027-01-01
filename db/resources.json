@@ -1,5 +1,5 @@
 {
-"count": 2792,
+"count": 2793,
 "entries": [
     {
         "API": "11book",
@@ -23,6 +23,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://aethercomputee.com",
+        "Category": "AI"
+    },
+    {
+        "API": "Agent Leaderboards",
+        "Description": "Rankings of 300+ AI models per task from public benchmark results, with live API prices refreshed every 15 minutes",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://agentleaderboards.com",
         "Category": "AI"
     },
     {
