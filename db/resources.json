@@ -1,5 +1,5 @@
 {
-"count": 2796,
+"count": 2797,
 "entries": [
     {
         "API": "11book",
@@ -7111,6 +7111,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.searchapi.io/",
+        "Category": "Development"
+    },
+    {
+        "API": "Searlo",
+        "Description": "Live data API: search results pages with the AI Overview, news, maps, shopping, and ChatGPT, Gemini and Copilot answers with their sources, as JSON",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://searlo.tech",
         "Category": "Development"
     },
     {
