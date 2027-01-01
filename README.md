@@ -2812,6 +2812,7 @@
 | [Lumify](https://lumify.ai) | Real-time sports intelligence: scores, odds, betting splits & AI bet analysis across 8 sports | `apiKey` | No |
 | [MLB Records and Stats](https://appac.github.io/mlb-data-api-docs/) | Current and historical MLB statistics | No | Unknown |
 | [MoveKit](https://movekit.com) | 588 looping 3D exercise animation videos, posters, and JSON metadata for fitness apps (12-exercise keyless sample) | `apiKey` | No |
+| [Movepedia](https://movepedia.sillageresearch.com) | 2,000 exercises in 3D with steps, muscles, common mistakes, easier and harder versions, in English and French. JSON, CC BY 4.0 | No | Yes |
 | [MoviOdds](https://moviodds.com) | Free real-time bet365 soccer odds: every market bet365 prices, pre-match and in-play, over REST and WebSocket, plus Bet Builder pricing | No | Yes |
 | [My Dream Peaks](https://mydreampeaks.com) | Mountains, routes and huts worldwide, plus your own climbs, trips and GPS tracks; free and non-commercial | `apiKey` | No |
 | [NBA Data](https://rapidapi.com/api-sports/api/api-nba/) | All NBA Stats DATA, Games, Livescore, Standings, Statistics | `apiKey` | Unknown |
