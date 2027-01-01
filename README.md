@@ -2744,6 +2744,7 @@
 | [Webex](https://developer.webex.com) | Team collaboration software | `OAuth` | Yes |
 | [Weir](https://weirapp.io) | Public Reddit and X (Twitter) data: search posts, read comment threads, profiles and followers, and run scheduled monitors with webhooks | `apiKey` | No |
 | [WoopSocial](https://woopsocial.com) | Schedule and publish posts across social media platforms | `apiKey` | No |
+| [Xanguard](https://xanguard.tech) | Real-time X (Twitter) WebSocket and REST API for tweets, deleted posts, follow events, profile changes, image OCR, and drop-in twitterapi.io compatibility. Not affiliated with X Corp | `apiKey` | No |
 | [XCROP](https://xcrop.io) | X/Twitter data API: profiles, tweets, search, followers, plus one-call follow, retweet, reply and quote checks | `apiKey` | No |
 | [xdataapi.io](https://xdataapi.io) | Read-only public X (Twitter) data: profiles, tweets, threads, followers and search with x.com operators, plus a hosted MCP server. Not affiliated with X Corp | `apiKey` | No |
 | [XFeed](https://xfeedapi.com/) | Search public X (Twitter) posts and read list timelines via REST or hosted MCP. Fetch thread context and Spaces metadata via REST | `apiKey` | Yes |
