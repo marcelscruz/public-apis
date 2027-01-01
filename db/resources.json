@@ -1,5 +1,5 @@
 {
-"count": 2786,
+"count": 2787,
 "entries": [
     {
         "API": "11book",
@@ -2727,6 +2727,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://carteamare.ro/en/api",
+        "Category": "Business"
+    },
+    {
+        "API": "CatCasa",
+        "Description": "Search rental listings in Europe and Japan by budget and dates, check availability and compare homes",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://catcasa.io",
         "Category": "Business"
     },
     {
