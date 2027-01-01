@@ -1,5 +1,5 @@
 {
-"count": 2791,
+"count": 2792,
 "entries": [
     {
         "API": "11book",
@@ -17792,6 +17792,14 @@
         "Cors": "no",
         "Link": "https://whoisfreaks.com/",
         "Category": "Security"
+    },
+    {
+        "API": "Agents Can Buy",
+        "Description": "Check whether AI agents can read an online shop and order from it: a score out of 5, what was seen and how to fix it",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://agentscanbuy.com",
+        "Category": "Shopping"
     },
     {
         "API": "AMZ Downloader",
