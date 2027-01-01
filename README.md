@@ -398,6 +398,7 @@
 | API | Description | Auth | CORS |
 |---|---|---|---|
 | [Auth0](https://auth0.com) | Easy to implement, adaptable authentication and authorization platform | `apiKey` | Yes |
+| [Caelune](https://account.caelune.org) | OpenID identity with PKCE OAuth, userinfo, and a browser SDK | `OAuth` | Yes |
 | [Clerk](https://clerk.com) | Drop-in React components for authentication and authorization | `apiKey` | Yes |
 | [ContaShare](https://contashare.com) | Contact details a customer chose to share, read over OAuth, with a signed webhook when they change | `OAuth` | Yes |
 | [Corbado](https://corbado.com) | Passkey-first authentication | `apiKey` | Yes |
