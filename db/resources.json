@@ -1,5 +1,5 @@
 {
-"count": 2812,
+"count": 2813,
 "entries": [
     {
         "API": "11book",
@@ -13999,6 +13999,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://tramasalud.uy",
+        "Category": "Health"
+    },
+    {
+        "API": "Unfinity",
+        "Description": "US cash-pay blood work prices across 72 biomarkers and 17 labs with mandatory draw fees, state rules, OpenAPI 3.1 JSON and MCP",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://unfinity.co",
         "Category": "Health"
     },
     {
