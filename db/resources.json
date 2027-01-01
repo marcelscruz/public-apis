@@ -1,5 +1,5 @@
 {
-"count": 2788,
+"count": 2789,
 "entries": [
     {
         "API": "11book",
@@ -2919,6 +2919,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://getbyte.co",
+        "Category": "Business"
+    },
+    {
+        "API": "GetNameDot",
+        "Description": "Domain availability and prices, plus domain registration and DNS management",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://getnamedot.com",
         "Category": "Business"
     },
     {
