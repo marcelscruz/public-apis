@@ -1,5 +1,5 @@
 {
-"count": 2801,
+"count": 2802,
 "entries": [
     {
         "API": "11book",
@@ -9335,6 +9335,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://aikount.com",
+        "Category": "Finance"
+    },
+    {
+        "API": "AiSunStrategy Financial & Prediction Markets",
+        "Description": "Official US SEC EDGAR (10-K/10-Q XBRL, Form D, Form 4), Polymarket, Kalshi, SAM.gov RFPs, YC startups, NIH trials, Treasury TGA & OpenFDA API",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/BradSun/api/us-financial-prediction-markets-b2b-leads-api",
         "Category": "Finance"
     },
     {
