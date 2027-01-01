@@ -1,5 +1,5 @@
 {
-"count": 2814,
+"count": 2815,
 "entries": [
     {
         "API": "11book",
@@ -3135,6 +3135,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://mydentify.com",
+        "Category": "Business"
+    },
+    {
+        "API": "NameCheck",
+        "Description": "Search US trademark records and check YouTube handles for a business name, no key required",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://getnamecheck.xyz/api/",
         "Category": "Business"
     },
     {
