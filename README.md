@@ -1529,6 +1529,7 @@
 | [Sugra API](https://sugra.ai) | One API across markets, economics, commodities, climate, government, and global news. 1,400+ endpoints, 146 primary sources, LLM-ready JSON | `apiKey` | Yes |
 | [Svensk Skatte-API](https://skatteapi.gracestack.se) | Swedish tax calculations: ISK, VAT, income tax, employer contributions | `apiKey` | Unknown |
 | [tickstream](https://tick-stream.xyz) | CME futures ticks, order book, OPRA options with Greeks and dealer gamma (GEX); free delayed tier | `apiKey` | Yes |
+| [TradeCopierAPI](https://tradecopierapi.com/) | Copy trades into MetaTrader 4 and 5 accounts from another account, a Telegram channel or a TradingView alert. Free test mode | `apiKey` | No |
 | [Tradestie](https://tradestie.com) | Reddit community data: posts, comments and stock sentiment analysis | No | Yes |
 | [TradeWatch](https://tradewatch.io/) | Real time financial market data | `apiKey` | Yes |
 | [Tradier](https://developer.tradier.com) | US equity/option market data (delayed, intraday, historical) | `OAuth` | Yes |
