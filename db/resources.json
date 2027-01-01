@@ -1,5 +1,5 @@
 {
-"count": 2808,
+"count": 2809,
 "entries": [
     {
         "API": "11book",
@@ -10367,6 +10367,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://skatteapi.gracestack.se",
+        "Category": "Finance"
+    },
+    {
+        "API": "TickerStat",
+        "Description": "Financial statements for 30,000+ listed companies, plus shareholders, insider transactions and a stock screener. REST and MCP, free tier",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://tickerstat.com",
         "Category": "Finance"
     },
     {
