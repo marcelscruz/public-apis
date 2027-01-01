@@ -1205,6 +1205,7 @@
 | [PandaDoc](https://developers.pandadoc.com) | DocGen and eSignatures API | `apiKey` | No |
 | [PaperClean](https://paperclean.ip1.cc/api/docs) | Clean document photos for printing, remove shadows and fix lighting | `apiKey` | Yes |
 | [Paraphrase Text API](https://apyhub.com/utility/sharpapi-paraphrase-text) | The Paraphrase Text Generator API generates a paraphrased version of the provided text | `apiKey` | Yes |
+| [PayAppCheck](https://payappcheck.com) | Read US construction pay applications (G702/G703-style PDF or Excel) to JSON and mark totals that do not add up. Free tier | `apiKey` | No |
 | [PDF Conversion API](https://pdfconversionapi.com) | 556 file conversions in one REST call: Office, HTML, images, email and CAD to PDF and back, plus PDF tools. Free for 250 conversions a month | `apiKey` | No |
 | [PDF to ZPL and Image to ZPL](https://rapidapi.com/awalbawal/api/pdf-to-zpl-and-image-to-zpl) | Convert shipping label PDF, PNG and JPG files to ZPL for Zebra and compatible thermal printers. Free tier: 100 requests a month | `apiKey` | Yes |
 | [Pdfblocks](https://pdfblocks.com) | Generate PDF documents using API | `apiKey` | Yes |
