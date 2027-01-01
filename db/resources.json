@@ -1,5 +1,5 @@
 {
-"count": 2798,
+"count": 2799,
 "entries": [
     {
         "API": "11book",
@@ -10191,6 +10191,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://developers.rentcast.io",
+        "Category": "Finance"
+    },
+    {
+        "API": "ROI.fyi",
+        "Description": "Free API and MCP server for 114 loan, mortgage, retirement, tax and ROI calculators. No key; each answer links the calculator prefilled with your inputs",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://roi.fyi",
         "Category": "Finance"
     },
     {
