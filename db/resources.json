@@ -1,5 +1,5 @@
 {
-"count": 2802,
+"count": 2803,
 "entries": [
     {
         "API": "11book",
@@ -15359,6 +15359,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://geo.api.gouv.fr/adresse",
+        "Category": "Open Data"
+    },
+    {
+        "API": "Gainful",
+        "Description": "US pay and employment facts by occupation, industry and place from BLS OEWS May 2025 and QCEW 2025, over REST and MCP, with source and status on every value",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://gainful.dev",
         "Category": "Open Data"
     },
     {
