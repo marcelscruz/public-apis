@@ -1,5 +1,5 @@
 {
-"count": 2784,
+"count": 2785,
 "entries": [
     {
         "API": "11book",
@@ -735,6 +735,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://nnzen.com",
+        "Category": "AI"
+    },
+    {
+        "API": "Nodecode",
+        "Description": "OpenAI- and Anthropic-compatible API for Cyber v1, an uncensored DeepSeek V4.1 Flash for coding and authorized security testing, with 1M context",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://nodecode.ai/cyber",
         "Category": "AI"
     },
     {
