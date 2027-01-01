@@ -1,5 +1,5 @@
 {
-"count": 2805,
+"count": 2806,
 "entries": [
     {
         "API": "11book",
@@ -719,6 +719,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://trymorse.ai/inference",
+        "Category": "AI"
+    },
+    {
+        "API": "Neolit World",
+        "Description": "Public network of proof-ranked builders, live businesses, supervised AI agents, freelance tenders, goods, and courses via REST/OpenAPI 3.1 and Streamable HTTP MCP",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://neolit.ai/world",
         "Category": "AI"
     },
     {
