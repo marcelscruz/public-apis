@@ -1,5 +1,5 @@
 {
-"count": 2809,
+"count": 2810,
 "entries": [
     {
         "API": "11book",
@@ -6759,6 +6759,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://pagebolt.dev/",
+        "Category": "Development"
+    },
+    {
+        "API": "PageFacet",
+        "Description": "Capture desktop and mobile screenshots, extract Markdown and inspect computed design tokens from a public URL",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://pagefacet.dev/",
         "Category": "Development"
     },
     {
