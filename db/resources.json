@@ -1,5 +1,5 @@
 {
-"count": 2806,
+"count": 2807,
 "entries": [
     {
         "API": "11book",
@@ -10375,6 +10375,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://tick-stream.xyz",
+        "Category": "Finance"
+    },
+    {
+        "API": "TradeCopierAPI",
+        "Description": "Copy trades into MetaTrader 4 and 5 accounts from another account, a Telegram channel or a TradingView alert. Free test mode",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://tradecopierapi.com/",
         "Category": "Finance"
     },
     {
