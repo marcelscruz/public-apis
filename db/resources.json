@@ -1,5 +1,5 @@
 {
-"count": 2794,
+"count": 2795,
 "entries": [
     {
         "API": "11book",
@@ -17631,6 +17631,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://pulsedive.com/api/",
+        "Category": "Security"
+    },
+    {
+        "API": "ResilientX Security Community",
+        "Description": "CVE records with CVSS, EPSS, CISA KEV and EU (EUVD) exploited status; search by keyword, vendor, CPE or package, or rank a list of CVE IDs by urgency",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://community.resilientx.com",
         "Category": "Security"
     },
     {
