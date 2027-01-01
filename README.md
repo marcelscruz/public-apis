@@ -537,7 +537,7 @@
 | [mailjet](https://www.mailjet.com/) | Marketing email can be sent and mail templates made in MJML or HTML can be sent using API | `apiKey` | Unknown |
 | [Mailman](https://mailmanapi.com) | Send US letters, Certified Mail and postcards from code or an AI agent over REST or MCP. Drafts need no key; a person approves and pays per piece | `apiKey` | No |
 | [markerapi](https://markerapi.com) | Trademark Search | No | Unknown |
-| [MarketScope](https://marketscope.windseed.app) | Query live SaaS pricing, App Store, Google Play and Chrome extension market data via REST, OpenAPI and MCP; 10 free calls/day without a key, optional API key | No | Yes |
+| [MarketScope](https://marketscope.windseed.app) | Query live SaaS pricing, App Store, Google Play and Chrome extension market data via REST, OpenAPI and MCP; 2 free calls/day without a key, optional API key | No | Yes |
 | [MessageBot](https://messagebot.in/) | MessageBot is an enterprise communication platform that helps businesses across India automate customer communication | `apiKey` | Yes |
 | [Mydentify](https://mydentify.com) | Startup-directory research and weekly product leaderboard data | No | Yes |
 | [New Storefront Feed](https://newstorefrontfeed.com) | Daily US pre-opening retail, restaurant, salon & local business permits from municipal registrations and state sales-tax registries via REST/OpenAPI and MCP | `apiKey` | No |
