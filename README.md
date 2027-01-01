@@ -1232,6 +1232,7 @@
 | [Restpack](https://restpack.io/) | Provides screenshot, HTML to PDF and content extraction APIs | `apiKey` | Unknown |
 | [Revecto](https://revecto.dev) | HTML or saved Mustache templates plus JSON to tagged PDFs, EU/US/APAC regions, free plan of 500 PDFs/month | `apiKey` | No |
 | [SlashForms](https://slashforms.ai) | Create forms and landing pages, publish them, and read responses and analytics | `apiKey` | Yes |
+| [Swanum Render](https://swanum.com/render/) | Generate PDFs and images from HTML templates and JSON data, 100 free documents a month | `apiKey` | No |
 | [Tanod](https://tanod.dev/) | Pay-per-call PDF, Office, image and audio APIs; x402 or prepaid keys | `apiKey` | Yes |
 | [Taskade](https://www.taskade.com) | Workspace for projects, AI agents and automations. REST API for workspaces, projects, tasks and agents, with an OpenAPI spec | `OAuth` | No |
 | [Todoist](https://developer.todoist.com) | Todo Lists | `OAuth` | Unknown |
