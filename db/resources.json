@@ -1,5 +1,5 @@
 {
-"count": 2785,
+"count": 2786,
 "entries": [
     {
         "API": "11book",
@@ -3471,6 +3471,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://docs.getfestivo.com/docs/products/public-holidays-api/intro",
+        "Category": "Calendar"
+    },
+    {
+        "API": "festtide Calendar",
+        "Description": "Festivals, sales days, awareness days and selected public holidays by country, 2025 to 2031",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://festtide.com",
         "Category": "Calendar"
     },
     {
