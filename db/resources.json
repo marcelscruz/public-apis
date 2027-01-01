@@ -1,5 +1,5 @@
 {
-"count": 2789,
+"count": 2790,
 "entries": [
     {
         "API": "11book",
@@ -6695,6 +6695,14 @@
         "Auth": "X-Mashape-Key",
         "Cors": "unknown",
         "Link": "https://hub.openapihub.com/",
+        "Category": "Development"
+    },
+    {
+        "API": "OpenApps",
+        "Description": "Rankings, launches and featuring across six AI app stores, including ChatGPT and Claude",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://theopenapps.com",
         "Category": "Development"
     },
     {
