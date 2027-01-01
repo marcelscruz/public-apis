@@ -1528,6 +1528,7 @@
 | [Stripe](https://stripe.com/docs/api) | Payment processing, subscriptions, and financial management | `apiKey` | Unknown |
 | [Sugra API](https://sugra.ai) | One API across markets, economics, commodities, climate, government, and global news. 1,400+ endpoints, 146 primary sources, LLM-ready JSON | `apiKey` | Yes |
 | [Svensk Skatte-API](https://skatteapi.gracestack.se) | Swedish tax calculations: ISK, VAT, income tax, employer contributions | `apiKey` | Unknown |
+| [TickerStat](https://tickerstat.com) | Financial statements for 30,000+ listed companies, plus shareholders, insider transactions and a stock screener. REST and MCP, free tier | `apiKey` | Yes |
 | [tickstream](https://tick-stream.xyz) | CME futures ticks, order book, OPRA options with Greeks and dealer gamma (GEX); free delayed tier | `apiKey` | Yes |
 | [TradeCopierAPI](https://tradecopierapi.com/) | Copy trades into MetaTrader 4 and 5 accounts from another account, a Telegram channel or a TradingView alert. Free test mode | `apiKey` | No |
 | [Tradestie](https://tradestie.com) | Reddit community data: posts, comments and stock sentiment analysis | No | Yes |
