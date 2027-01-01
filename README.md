@@ -1806,6 +1806,7 @@
 | [Postio](https://postio.co.uk) | UK address and postcode lookup on Royal Mail PAF data, with email and phone validation | `apiKey` | Yes |
 | [Proweblook IP Checker](https://proweblook.com/ipapi) | Proweblook lookup & Geolocation | `apiKey` | Yes |
 | [REST Countries](https://restcountries.com) | Get information about countries via a RESTful API | No | Yes |
+| [RKG Code Countries & Languages](https://rkgcode.com/apis/countries-api/) | 248 countries with ISO 3166-1 alpha-2/alpha-3/numeric codes and ccTLD, plus 183 ISO 639-1 languages, as JSON | `X-Mashape-Key` | Unknown |
 | [Rwanda Locations](https://rapidapi.com/victorkarangwa4/api/rwanda) | Rwanda Provinces, Districts, Cities, Capital City, Sector, cells, villages and streets | No | Unknown |
 | [SLF](https://github.com/slftool/slftool.github.io/blob/master/API.md) | German city, country, river, database | No | Yes |
 | [Telize](https://rapidapi.com/fcambus/api/telize/) | Telize offers location information from any IP address | `apiKey` | Yes |
