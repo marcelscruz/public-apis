@@ -1,5 +1,5 @@
 {
-"count": 2783,
+"count": 2784,
 "entries": [
     {
         "API": "11book",
@@ -15095,6 +15095,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://boutiqo.co",
+        "Category": "Open Data"
+    },
+    {
+        "API": "Breakout Global Trends",
+        "Description": "Real-time Google Trends breakout queries (+1,000% surges) across 16 global markets as keyless JSON, OpenAPI 3.1, and Remote MCP under CC BY 4.0",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://www.qyqr.site/en/developers",
         "Category": "Open Data"
     },
     {
