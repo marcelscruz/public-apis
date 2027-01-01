@@ -1,5 +1,5 @@
 {
-"count": 2807,
+"count": 2808,
 "entries": [
     {
         "API": "11book",
@@ -20031,6 +20031,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://wger.de/en/software/api",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "WorldSkiMap",
+        "Description": "Open data for 5,783 ski resorts worldwide: OSM longest runs, 7-day snow, ERA5 history, Epic/Ikon/Indy passes and pass calculator; REST + remote MCP",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://worldskimap.com/open-data",
         "Category": "Sports & Fitness"
     },
     {
