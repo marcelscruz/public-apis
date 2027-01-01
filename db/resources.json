@@ -1,5 +1,5 @@
 {
-"count": 2813,
+"count": 2814,
 "entries": [
     {
         "API": "11book",
@@ -3423,6 +3423,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://vncntlabs.com/tools/trademark-checker/",
+        "Category": "Business"
+    },
+    {
+        "API": "WorldMoney Board Prize Bounties",
+        "Description": "Open prize challenges, grants and bounties in every industry, with sponsor, amount, deadline and official link, as free JSON",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://worldmoney.klcautomation.net",
         "Category": "Business"
     },
     {
