@@ -1,5 +1,5 @@
 {
-"count": 2797,
+"count": 2798,
 "entries": [
     {
         "API": "11book",
@@ -17815,6 +17815,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://whoisfreaks.com/",
+        "Category": "Security"
+    },
+    {
+        "API": "WhoisJSONAPI Domain Lookup",
+        "Description": "Look up registration and expiry dates, DNS records and WHOIS history, or check up to 20 domains per bulk request",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://whoisjsonapi.com",
         "Category": "Security"
     },
     {
