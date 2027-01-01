@@ -21339,7 +21339,7 @@
     },
     {
         "API": "ClipVault",
-        "Description": "Resolve public video links from 37 platforms into direct media URLs and metadata",
+        "Description": "Resolve public video links from 45 platforms into direct media URLs and metadata",
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://clipvaultsave.com",
