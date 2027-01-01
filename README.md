@@ -2206,6 +2206,7 @@
 | [FAIR Appraisers](https://fairappraisers.org) | Read-only directory of 6,400+ U.S. art, antique and personal-property appraiser profiles, plus CC BY 4.0 fee benchmarks | No | No |
 | [FarOut](https://farout.now) | Verified 2027 multi-day expedition prices, permit cutoffs, operator comparisons and evacuation rules (CC BY 4.0 REST + MCP) | No | Yes |
 | [French Address Search](https://geo.api.gouv.fr/adresse) | Address search via the French Government | No | Unknown |
+| [Gainful](https://gainful.dev) | US pay and employment facts by occupation, industry and place from BLS OEWS May 2025 and QCEW 2025, over REST and MCP, with source and status on every value | `apiKey` | No |
 | [Generate Link Preview (including checking for malicious links)](https://apyhub.com/utility/link-preview) | Fetches metadata from any URL passed to it, including Open Graph tags. | `apiKey` | Yes |
 | [GENESIS](https://www.destatis.de/EN/Service/OpenData/api-webservice.html) | Federal Statistical Office Germany | `OAuth` | Unknown |
 | [GlobalVisions Agent Data](https://globalvisions.it/agent-data/) | Structured JSON feeds for SEC EDGAR, EU TED tenders, DeFiLlama, Polymarket, ECB FX, US Treasury, Federal Register, ClinicalTrials, openFDA & CISA KEV | `apiKey` | Yes |
