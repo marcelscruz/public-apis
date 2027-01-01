@@ -1,5 +1,5 @@
 {
-"count": 2810,
+"count": 2811,
 "entries": [
     {
         "API": "11book",
@@ -17623,6 +17623,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://netapi.com/",
+        "Category": "Security"
+    },
+    {
+        "API": "NetIntel Edge API",
+        "Description": "Official IANA RDAP domain WHOIS/age/expiry/DNSSEC, IP CIDR/ownership, edge geolocation, and parallel DNS lookup on Cloudflare Workers (500 free/mo)",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://rapidapi.com/jiratthapol/api/netintel-whois-rdap-ip-geolocation-dns-lookup",
         "Category": "Security"
     },
     {
