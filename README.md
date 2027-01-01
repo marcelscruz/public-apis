@@ -190,6 +190,7 @@
 | [Modelworks](https://modelworks.dev) | Hosted text-to-speech and Whisper speech-to-text API on an OpenAI-compatible endpoint: $12 per million characters and $0.006 per audio minute, no retention | `apiKey` | Yes |
 | [ModSignal](https://modsignal.dev) | Cross-modal pre-generation (prompt + up to 6 ref images/MP4) and 50-signal image/video content moderation with prompt-evasion detection | `apiKey` | No |
 | [Morse](https://trymorse.ai/inference) | OpenAI- and Anthropic-compatible API for 80+ models, uncensored ones included. Pay-as-you-go, and Morse stores no prompt and no reply | `apiKey` | No |
+| [Neolit World](https://neolit.ai/world) | Public network of proof-ranked builders, live businesses, supervised AI agents, freelance tenders, goods, and courses via REST/OpenAPI 3.1 and Streamable HTTP MCP | No | Yes |
 | [Neuronto](https://neuronto.com) | Free search over MCP servers, A2A agents, skills and APIs across Agentic Resource Discovery registries | No | Yes |
 | [NLP Cloud](https://nlpcloud.io) | NLP API using spaCy and transformers for NER, sentiments, classification, summarization, and more | `apiKey` | Unknown |
 | [NNZen](https://nnzen.com) | Live OpenRouter AI model pricing, TTFT/throughput telemetry, and exact-ID Arena leaderboard rankings across 1,200+ models | No | No |
