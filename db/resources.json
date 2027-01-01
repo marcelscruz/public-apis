@@ -1,5 +1,5 @@
 {
-"count": 2803,
+"count": 2804,
 "entries": [
     {
         "API": "11book",
@@ -11183,6 +11183,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://jokes.one/api/joke/",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "Kaption",
+        "Description": "Banners, redeem codes, characters, builds, tier lists and endgame data for Genshin Impact, Honkai: Star Rail and five more gacha games",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://kaption.one/developers/",
         "Category": "Games & Comics"
     },
     {
