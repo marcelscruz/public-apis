@@ -539,6 +539,7 @@
 | [Mailman](https://mailmanapi.com) | Send US letters, Certified Mail and postcards from code or an AI agent over REST or MCP. Drafts need no key; a person approves and pays per piece | `apiKey` | No |
 | [markerapi](https://markerapi.com) | Trademark Search | No | Unknown |
 | [MessageBot](https://messagebot.in/) | MessageBot is an enterprise communication platform that helps businesses across India automate customer communication | `apiKey` | Yes |
+| [MOC Desk](https://desk.mustafaonchain.com) | Investor readiness report for Web3 pre-seed and seed pitch decks as JSON, paid per report in USDC over x402 | No | No |
 | [Mydentify](https://mydentify.com) | Startup-directory research and weekly product leaderboard data | No | Yes |
 | [New Storefront Feed](https://newstorefrontfeed.com) | Daily US pre-opening retail, restaurant, salon & local business permits from municipal registrations and state sales-tax registries via REST/OpenAPI and MCP | `apiKey` | No |
 | [NioLeads](https://nioleads.com/apidoc) | LinkedIn Email Finder and Email Verifier | `apiKey` | Yes |
