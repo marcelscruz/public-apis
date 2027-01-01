@@ -1,5 +1,5 @@
 {
-"count": 2793,
+"count": 2794,
 "entries": [
     {
         "API": "11book",
@@ -21623,6 +21623,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://github.com/DiljotSG/MCU-Countdown",
+        "Category": "Video"
+    },
+    {
+        "API": "MesSeances",
+        "Description": "Showtimes for about 1,500 cinemas in France, with languages, formats and booking links. Search by city, location, film or time slot",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://messeances.fr",
         "Category": "Video"
     },
     {
