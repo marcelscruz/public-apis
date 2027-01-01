@@ -2041,6 +2041,7 @@
 | [DevITjobs UK](https://devitjobs.uk/job_feed.xml) | Jobs with GraphQL | No | Yes |
 | [Fantastic.jobs](https://fantastic.jobs/api) | Access over 14 million jobs per month directly from company career sites and leading job boards. We refresh jobs every hour with several AI enriched job and company fields. | `apiKey` | Yes |
 | [Findwork](https://findwork.dev/developers/) | Job board | `apiKey` | Unknown |
+| [Forge Data Jobs](https://rapidapi.com/forge-data-forge-data-default/api/ats-jobs-api-greenhouse-lever-ashby2) | Read jobs from Greenhouse, Lever, Ashby and four other applicant tracking systems, with title, location and remote filters. Free: 500 requests/month | `apiKey` | Unknown |
 | [freehire](https://freehire.me/jobs-api) | Open-source job search API over millions of open postings, mostly read from company ATS boards. No key for personal use; flat monthly plans for commercial use | No | No |
 | [Frontrunner Jobs](https://jobsfrontrunner.com/developers) | Open jobs worldwide as keyless JSON: search by role, place, pay, level and visa sponsorship, plus a remote MCP server | No | Yes |
 | [Green Jobs HQ](https://greenjobshq.com/mcp) | Live climate, renewable-energy and sustainability jobs worldwide with public API and MCP server | No | Yes |
