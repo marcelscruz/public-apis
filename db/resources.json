@@ -1,5 +1,5 @@
 {
-"count": 2799,
+"count": 2800,
 "entries": [
     {
         "API": "11book",
@@ -8023,6 +8023,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://apyhub.com/utility/sharpapi-paraphrase-text",
+        "Category": "Documents & Productivity"
+    },
+    {
+        "API": "PayAppCheck",
+        "Description": "Read US construction pay applications (G702/G703-style PDF or Excel) to JSON and mark totals that do not add up. Free tier",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://payappcheck.com",
         "Category": "Documents & Productivity"
     },
     {
