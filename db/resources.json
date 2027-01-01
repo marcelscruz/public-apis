@@ -1,5 +1,5 @@
 {
-"count": 2804,
+"count": 2805,
 "entries": [
     {
         "API": "11book",
@@ -4719,6 +4719,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://vaultvision.tech/developers",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "WickWhale",
+        "Description": "Crypto derivatives and market data: liquidations, whale trades, funding, open interest, long/short and a screener, as JSON plus a live event stream (SSE)",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://wickwhale.com/en",
         "Category": "Cryptocurrency"
     },
     {
