@@ -1,5 +1,5 @@
 {
-"count": 2782,
+"count": 2783,
 "entries": [
     {
         "API": "11book",
@@ -11495,6 +11495,14 @@
         "Auth": "X-Mashape-Key",
         "Cors": "no",
         "Link": "https://docs.tebex.io/plugin/",
+        "Category": "Games & Comics"
+    },
+    {
+        "API": "Tenno Ledger",
+        "Description": "Fan-made Warframe trading analytics: item price trends, relic and Prime set values, riven statistics, drop locations and guides",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://tennoledger.com",
         "Category": "Games & Comics"
     },
     {
