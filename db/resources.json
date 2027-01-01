@@ -1,5 +1,5 @@
 {
-"count": 2799,
+"count": 2798,
 "entries": [
     {
         "API": "11book",
@@ -91,7 +91,7 @@
     },
     {
         "API": "AI/ML",
-        "Description": "Access 100+ curated AI Models over 1 API",
+        "Description": "500+ AI models over one API",
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://aimlapi.com",
@@ -11031,14 +11031,6 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://gamebrain.co/api",
-        "Category": "Games & Comics"
-    },
-    {
-        "API": "Gameprijs",
-        "Description": "Prices of games, consoles and gift cards in the Netherlands, checkout fees included",
-        "Auth": "",
-        "Cors": "yes",
-        "Link": "https://gameprijs.nl",
         "Category": "Games & Comics"
     },
     {
