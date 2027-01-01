@@ -1035,6 +1035,7 @@
 | [OpenApps](https://theopenapps.com) | Rankings, launches and featuring across six AI app stores, including ChatGPT and Claude | No | Yes |
 | [Openhook](https://openhook.dev) | Capture HTTP, email and DNS callbacks in private inboxes for integration testing, with REST access and cursor-based waiting | `apiKey` | No |
 | [PageBolt](https://pagebolt.dev/) | Screenshot, PDF, video recording, OG image, and page inspection via REST API | `apiKey` | Yes |
+| [PageFacet](https://pagefacet.dev/) | Capture desktop and mobile screenshots, extract Markdown and inspect computed design tokens from a public URL | `apiKey` | Yes |
 | [Pagetag](https://pagetag.ai) | Static QR code images (SVG, PNG, PDF) for links, Wi-Fi, vCard, WhatsApp and more. No key | No | Yes |
 | [PayUs-as-a-Service (PUaaS)](https://github.com/sticknologic/payus-as-a-service) | A self-hostable API that returns randomized messages for past-due invoices | No | No |
 | [Piloterr](https://www.piloterr.com/) | Piloterr web scraping API handles headless browsers, rotates proxies for you, and offers json-parsed data extraction | `apiKey` | Yes |
