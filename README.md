@@ -524,6 +524,7 @@
 | [IČO, prosím](https://icoprosim.cz) | Czech company checks in ARES and the VAT payer register: unreliable payers and published bank accounts, up to 100 per call | `apiKey` | No |
 | [Kausate](https://kausate.com) | Real-time company data from official registers worldwide: search, register reports, officers, shareholders and UBOs, filed financials and original documents | `apiKey` | No |
 | [KontragentPro](https://kontragentpro.ru) | Russian company data by INN from official registers: tax records, financial statements since 2011, bailiff cases, bankruptcies, contracts, sanctions | `apiKey` | Yes |
+| [Lansary](https://lansary.com) | Company ownership, accounts, suppliers and public contracts for UK, US and international companies, each tied to its source. Free search; REST and MCP | `apiKey` | Yes |
 | [Lead Scorer](https://lead-scorer.com/mcp-server) | Remote MCP for monitoring posts and comments, scheduling approved LinkedIn content, scoring prospects, and tracking sales opportunities | `OAuth` | Yes |
 | [LeadFuze](https://www.leadfuze.com/) | US B2B lead database, buyer intent data, contact enrichment and validation (paid) | `apiKey` | Unknown |
 | [Leadsets](https://www.leadsets.ai) | Unlimited B2B Contact Data for AI Agents, Starting from $29/mo. Search, enrich and verify work emails over MCP or REST. Free plan, no card. | `apiKey` | No |
