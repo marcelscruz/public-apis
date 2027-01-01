@@ -1,5 +1,5 @@
 {
-"count": 2800,
+"count": 2801,
 "entries": [
     {
         "API": "11book",
@@ -4399,6 +4399,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://madeonsol.com",
+        "Category": "Cryptocurrency"
+    },
+    {
+        "API": "MarsEdge",
+        "Description": "Perpetual futures cross-exchange spreads, funding rates and net PnL simulations",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://marsedge.vip",
         "Category": "Cryptocurrency"
     },
     {
