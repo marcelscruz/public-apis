@@ -1,5 +1,5 @@
 {
-"count": 2795,
+"count": 2796,
 "entries": [
     {
         "API": "11book",
@@ -19119,6 +19119,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://woopsocial.com",
+        "Category": "Social"
+    },
+    {
+        "API": "Xanguard",
+        "Description": "Real-time X (Twitter) WebSocket and REST API for tweets, deleted posts, follow events, profile changes, image OCR, and drop-in twitterapi.io compatibility. Not affiliated with X Corp",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://xanguard.tech",
         "Category": "Social"
     },
     {
