@@ -1,5 +1,5 @@
 {
-"count": 2840,
+"count": 2841,
 "entries": [
     {
         "API": "11book",
@@ -2135,6 +2135,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://www.thecolorapi.com/",
+        "Category": "Art & Design"
+    },
+    {
+        "API": "Wallside",
+        "Description": "Public-domain museum art feeds (15,000+ CC0 paintings), daily wallpaper & e-ink JSON/image APIs, OKLab wall color matching, and remote MCP",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://thewallside.com",
         "Category": "Art & Design"
     },
     {
