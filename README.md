@@ -2040,6 +2040,7 @@
 | [Careerjet](https://www.careerjet.com/partners/api/) | Job search engine | `apiKey` | Unknown |
 | [CDLJobs.Now](https://cdljobs.now/openapi.json) | Open US CDL truck driving jobs, posted hourly pay and carrier counts from US fleets | No | Yes |
 | [Cerulean](https://ceruleanjobs.com/) | Search luxury job openings by role, brand and location | No | No |
+| [Clickajob](https://clickajob.com/developers) | Search live US and UK jobs by title, place, distance, type and date. Free key without email, 5,000 requests a day; each job links to its page on Clickajob | `apiKey` | Yes |
 | [CV - Job match score API](https://apyhub.com/utility/sharpapi-resume-job-match-score) | This API use multiple criteria to evaluate how well a candidate fits a job position | `apiKey` | Yes |
 | [CyberJobs.cc](https://cyberjobs.cc) | Open US, UK and European cybersecurity jobs with employer-stated salaries, refreshed every 3 hours via keyless JSON API, CSV and MCP | No | Yes |
 | [DevITjobs UK](https://devitjobs.uk/job_feed.xml) | Jobs with GraphQL | No | Yes |
