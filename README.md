@@ -2050,6 +2050,7 @@
 | [Arbeitnow EU Jobs Scraper](https://rapidapi.com/benthepythondev0/api/arbeitnow-eu-jobs-scraper) | Europe and remote tech jobs from Arbeitnow as JSON, up to 20 per request. Free BASIC 10 calls/mo; PRO $4.99/mo. | `apiKey` | Yes |
 | [Arbeitsamt](https://jobsuche.api.bund.dev/) | API for the "Arbeitsamt", which is a german Job board aggregator | `OAuth` | Unknown |
 | [beBee Jobs & Salaries](https://bebee.com/ai-apps) | Free read-only API, OpenAPI 3.1, CC BY 4.0 datasets & remote MCP server for salaries, city purchasing power, skill premiums, jobs and pros in 99 countries | No | Yes |
+| [BellAveGo](https://www.bellavego.com) | Open US finance, law and real estate jobs from employers' career sites, via a keyless remote MCP server and CSV feed | No | Yes |
 | [Bordfeed](https://bordfeed.com) | Job postings from employer career sites and ATS boards, via REST API, feeds and MCP | `apiKey` | No |
 | [Careerjet](https://www.careerjet.com/partners/api/) | Job search engine | `apiKey` | Unknown |
 | [CDLJobs.Now](https://cdljobs.now/openapi.json) | Open US CDL truck driving jobs, posted hourly pay and carrier counts from US fleets | No | Yes |
