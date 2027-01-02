@@ -1,5 +1,5 @@
 {
-"count": 2826,
+"count": 2827,
 "entries": [
     {
         "API": "11book",
@@ -2199,6 +2199,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://mojoauth.com",
+        "Category": "Authentication & Authorization"
+    },
+    {
+        "API": "MZ3B Verify",
+        "Description": "Independent beta WhatsApp OTP and consent-based order alerts API. One project key, prepaid credits and Arabic/English docs. Not Meta's official API",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://mz3b.com",
         "Category": "Authentication & Authorization"
     },
     {
