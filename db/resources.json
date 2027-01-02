@@ -1,5 +1,5 @@
 {
-"count": 2823,
+"count": 2824,
 "entries": [
     {
         "API": "11book",
@@ -2111,6 +2111,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://engine.tastelabs.com",
+        "Category": "Art & Design"
+    },
+    {
+        "API": "Tessarum Boards",
+        "Description": "Semantic CLIP and text search over 11,700+ public-domain museum paintings (CC0, ratio, medium)",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://tessarum.com/boards/docs",
         "Category": "Art & Design"
     },
     {
