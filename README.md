@@ -2486,6 +2486,7 @@
 | [Open Science Framework](https://developer.osf.io) | Repository and archive for study designs, research materials, data, manuscripts, etc | `OAuth` | Unknown |
 | [OrbitalWiki](https://www.orbitalwiki.com) | Catalog of 16,000+ satellites with the source cited for every field: orbital elements, operators, NORAD/COSPAR IDs | No | Yes |
 | [Purple Air](https://www2.purpleair.com/) | Real Time Air Quality Monitoring | No | Unknown |
+| [Relay](https://relaymath.com) | Search math and physics questions, test polynomial claims and check numeric answers from agents | No | No |
 | [Satellite Passes](https://sat.terrestre.ar) | Find satellite passes | No | Yes |
 | [SeqChem](https://seqandchem.com) | Chemical format conversion, molecular descriptors, 2D/3D structures and sequence tools | No | Yes |
 | [SHARE](https://share.osf.io/api/v2/) | A free, open, dataset about research and scholarly activities | No | No |
