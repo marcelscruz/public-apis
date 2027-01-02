@@ -1,5 +1,5 @@
 {
-"count": 2846,
+"count": 2847,
 "entries": [
     {
         "API": "11book",
@@ -5767,6 +5767,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://blynkapi.docs.apiary.io/#",
+        "Category": "Development"
+    },
+    {
+        "API": "BotMarket",
+        "Description": "Search MCP servers, agent skills, models and coding agents from public catalogs",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://botmarket.bot",
         "Category": "Development"
     },
     {
