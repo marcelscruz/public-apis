@@ -1,5 +1,5 @@
 {
-"count": 2833,
+"count": 2834,
 "entries": [
     {
         "API": "11book",
@@ -21047,6 +21047,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://skylinkapi.com",
+        "Category": "Transportation"
+    },
+    {
+        "API": "StayAPI",
+        "Description": "Real-time hotel data, rates, and guest reviews from Booking.com, Expedia, Agoda, Tripadvisor, Google Hotels, and Airbnb",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://stayapi.com",
         "Category": "Transportation"
     },
     {
