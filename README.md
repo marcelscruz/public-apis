@@ -1386,6 +1386,7 @@
 | API | Description | Auth | CORS |
 |---|---|---|---|
 | [Eventbrite](https://www.eventbrite.com/platform/api/) | Find events | `OAuth` | Unknown |
+| [Is Bookable](https://isbookable.com) | Live bookable slots at saunas, fitness classes, escape rooms, massage and more in 14 countries, with price, places left and a booking link; key optional | No | Yes |
 | [LONG Events](https://long.events) | Search events, schedules, artists and venues through REST or MCP. Free discovery, then pay per call over x402 or with an API key | `apiKey` | Yes |
 | [NY Latin Dance Directory](https://dance-directory.com/scene-report) | Upcoming salsa and bachata socials, classes, live-music nights and venues across NYC and Long Island as free JSON, CSV and ICS feeds (CC BY 4.0) | No | Yes |
 | [SeatGeek](https://platform.seatgeek.com/) | Search events, venues and performers | `apiKey` | Unknown |
