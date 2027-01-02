@@ -1,5 +1,5 @@
 {
-"count": 2818,
+"count": 2819,
 "entries": [
     {
         "API": "11book",
@@ -20711,6 +20711,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://dotverdict.com",
+        "Category": "Transportation"
+    },
+    {
+        "API": "eSIM-Home",
+        "Description": "Live prepaid 5G travel eSIM prices and carrier networks across 204 countries",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://esim-home.com/api/openapi.json",
         "Category": "Transportation"
     },
     {
