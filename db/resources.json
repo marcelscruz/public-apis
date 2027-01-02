@@ -1,5 +1,5 @@
 {
-"count": 2844,
+"count": 2845,
 "entries": [
     {
         "API": "11book",
@@ -14519,6 +14519,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://www.juju.com/publisher/spec/",
+        "Category": "Jobs"
+    },
+    {
+        "API": "MidasHire Career Site Jobs",
+        "Description": "620,000+ open jobs from 39,000+ employers' own career sites on 14 hiring systems, with pay, remote and visa filters and direct apply links",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://midashire.com/jobs-api/",
         "Category": "Jobs"
     },
     {
