@@ -1,5 +1,5 @@
 {
-"count": 2816,
+"count": 2817,
 "entries": [
     {
         "API": "11book",
@@ -14175,6 +14175,14 @@
         "Auth": "",
         "Cors": "no",
         "Link": "https://ceruleanjobs.com/",
+        "Category": "Jobs"
+    },
+    {
+        "API": "Clickajob",
+        "Description": "Search live US and UK jobs by title, place, distance, type and date. Free key without email, 5,000 requests a day; each job links to its page on Clickajob",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://clickajob.com/developers",
         "Category": "Jobs"
     },
     {
