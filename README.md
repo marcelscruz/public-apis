@@ -602,6 +602,7 @@
 | [Google Calendar](https://developers.google.com/google-apps/calendar/) | Display, create and modify Google calendar events | `OAuth` | Unknown |
 | [Hebrew Calendar](https://www.hebcal.com/home/developer-apis) | Convert between Gregorian and Hebrew, fetch Shabbat and Holiday times, etc | No | Unknown |
 | [Holidays](https://holidayapi.com/) | Historical data regarding holidays | `apiKey` | Unknown |
+| [India Market Holidays](https://marketholidays.in) | NSE, BSE, MCX and RBI bank holidays for India, plus business-day and settlement dates | No | Yes |
 | [k7labs Date Maths](https://k7labs.dev/dates/) | ISO week numbers, business-day counts that skip public holidays, and holiday lists, as JSON. Also a remote MCP server | No | Yes |
 | [LectServe](https://www.lectserve.com) | Protestant liturgical calendar | No | Unknown |
 | [Moed](https://moedcal.com/en/widget/) | Shabbat candle lighting and Havdalah times, zmanim and Jewish holidays by city, as JSON and iCal | No | Yes |
