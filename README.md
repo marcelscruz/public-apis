@@ -2768,6 +2768,7 @@
 | [TwitterApi.IO](https://twitterapi.io) | Access Twitter's Real-time & Historical Data with Unmatched Simplicity | `apiKey` | No |
 | [Upload-Post](https://www.upload-post.com) | Post and schedule videos, photos, text and documents to TikTok, Instagram, YouTube, LinkedIn, X, Threads and more with one API key | `apiKey` | Yes |
 | [UpvotePulse](https://upvotepulse.com/) | Read-only public Reddit posts, comments, search, profiles, webhooks, and hosted MCP. Unaffiliated with Reddit, Inc | `apiKey` | Yes |
+| [UseNadia](https://usenadia.com) | Schedule posts on Instagram, TikTok, LinkedIn, X and more, read their stats, answer comments and DMs, over REST or a hosted MCP server | `apiKey` | No |
 | [ViceVox](https://vicevox.com) | Let an AI agent post, answer comments and DMs, like and follow from your own accounts on 43 social platforms, through a REST API or MCP server | `apiKey` | No |
 | [vk](https://vk.com/dev/sites) | Read and write vk data | `OAuth` | Unknown |
 | [Wapio](https://www.wapio.io) | WhatsApp messaging with text, media, QR-code connection and incoming-message webhooks | `apiKey` | No |
