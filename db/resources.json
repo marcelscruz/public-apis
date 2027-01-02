@@ -1,5 +1,5 @@
 {
-"count": 2830,
+"count": 2831,
 "entries": [
     {
         "API": "11book",
@@ -19207,6 +19207,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://teletraff.com/en/docs/api",
+        "Category": "Social"
+    },
+    {
+        "API": "TGDen",
+        "Description": "Search public Telegram chats, channels and the requests people post in them, by meaning and by country, as JSON",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://tgden.com",
         "Category": "Social"
     },
     {
