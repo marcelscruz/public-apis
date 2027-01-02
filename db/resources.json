@@ -1,5 +1,5 @@
 {
-"count": 2833,
+"count": 2834,
 "entries": [
     {
         "API": "11book",
@@ -16543,6 +16543,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.simgate.app",
+        "Category": "Phone"
+    },
+    {
+        "API": "SkipCalls Spam Check",
+        "Description": "Check US phone numbers for known spam and get a risk score. 60 lookups a day without a key, 1,000 with a free key",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://skipcalls.com/tools/spam-check-api",
         "Category": "Phone"
     },
     {
