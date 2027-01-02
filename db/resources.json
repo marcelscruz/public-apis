@@ -1,5 +1,5 @@
 {
-"count": 2835,
+"count": 2836,
 "entries": [
     {
         "API": "11book",
@@ -807,6 +807,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://onomeo.com",
+        "Category": "AI"
+    },
+    {
+        "API": "Open Agent Guide",
+        "Description": "Find AI tools by task and compare pricing, trust (data retention), integrations (MCP, SDKs) and portability (self-hosting, data export)",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://www.openagentguide.com/",
         "Category": "AI"
     },
     {
