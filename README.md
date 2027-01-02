@@ -816,6 +816,7 @@
 | [Rate-API](https://rate-api.com) | Latest and historical exchange rates for 160+ currencies in JSON, XML or CSV, with SDKs and a hosted MCP server | `apiKey` | Yes |
 | [RBA Exchange Rates API](https://www.exchangeratesapi.com.au) | Real-time and historical Reserve Bank of Australia (RBA) exchange rates API | `apiKey` | Yes |
 | [RealMarketAPI](https://realmarketapi.com/docs) | Access real-time gold, forex, crypto, and stock market data with ultra-low latency and simple REST endpoints | `apiKey` | Unknown |
+| [SendMoneyCompare](https://sendmoneycompare.com) | Money transfer quotes from banks and transfer services after fees, and mid-market rate history | `apiKey` | Yes |
 | [Unirate](https://unirateapi.com) | Free Exchange Rates and Currency Conversion | `apiKey` | Yes |
 | [VATComply.com](https://www.vatcomply.com/documentation) | Exchange rates, geolocation and VAT number validation | No | Yes |
 | [VeriApi.Pro](https://veriapi.pro) | Turkish exchange rates (TCMB and market), gold prices, fuel prices, prayer times and earthquakes | `apiKey` | Yes |
