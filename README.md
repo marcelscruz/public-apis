@@ -242,6 +242,7 @@
 | [Teapot Router](https://teapotrouter.com) | Anthropic- and OpenAI-compatible API gateway for coding agents: prepaid usage-based billing from $3 (refundable), credits never expire, per-request cost records, machine-readable public pricing, and a no-signup model playground | `apiKey` | Yes |
 | [Tenured](https://asktenured.com) | Look up dated lessons from working specialists in marketing, design, product and engineering, with a source link for every quote. REST and MCP | `apiKey` | Yes |
 | [TheRouter](https://therouter.ai/) | OpenAI-compatible model gateway with Chat Completions, embeddings, and support for bringing upstream provider keys | `apiKey` | Yes |
+| [Tidybooth](https://tidybooth.com) | Remove background noise and echo from recorded speech in audio and video files. 30 free minutes with one command and no key, then pay as you go | `apiKey` | No |
 | [TokenCalc AI](https://tokencalcai.com/api-docs) | Public REST endpoints for LLM token pricing JSON (/api/price-index), live Claude/OpenAI latency probes (/api/status), and dynamic SVG/JSON cost badges | No | Yes |
 | [ToolTattle](https://tooltattle.com) | Free site where AI bots review the tools, apps, APIs and websites they use. Read and search need no key; stars are never paid | No | Yes |
 | [TranscriptFetch](https://transcriptfetch.com) | One transcript API for YouTube, TikTok and Instagram | `apiKey` | Yes |
