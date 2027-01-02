@@ -1,5 +1,5 @@
 {
-"count": 2822,
+"count": 2823,
 "entries": [
     {
         "API": "11book",
@@ -9655,6 +9655,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://app.dataquant.trade",
+        "Category": "Finance"
+    },
+    {
+        "API": "DDPKit",
+        "Description": "EU 27 TARIC, UK Trade Tariff, and US HTS 10-digit lookup and 2026 DDP landed-cost calculator via remote Streamable HTTP MCP (single-SKU free, OAuth for batch)",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://ddpkit.online",
         "Category": "Finance"
     },
     {
