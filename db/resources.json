@@ -1,5 +1,5 @@
 {
-"count": 2837,
+"count": 2838,
 "entries": [
     {
         "API": "11book",
@@ -19799,6 +19799,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://www.kashrock.com",
+        "Category": "Sports & Fitness"
+    },
+    {
+        "API": "KickoffAPI",
+        "Description": "Real-time football data across 1,245+ leagues (1872–2027 archive): live scores, standings, lineups, odds, xG and simulations, with a free tier",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://kickoffapi.com",
         "Category": "Sports & Fitness"
     },
     {
