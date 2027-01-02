@@ -1,5 +1,5 @@
 {
-"count": 2824,
+"count": 2825,
 "entries": [
     {
         "API": "11book",
@@ -7167,6 +7167,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://screenshotone.com/",
+        "Category": "Development"
+    },
+    {
+        "API": "ScreenshotRun",
+        "Description": "Capture any public web page as PNG, JPEG or WebP, with full-page shots and custom viewports. 200 free screenshots a month",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://screenshotrun.com",
         "Category": "Development"
     },
     {
