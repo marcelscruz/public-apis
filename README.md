@@ -2669,6 +2669,7 @@
 |---|---|---|---|
 | [4chan](https://github.com/4chan/4chan-API) | Simple image-based bulletin board dedicated to a variety of topics | No | Yes |
 | [Adeli](https://www.tryadeli.com) | Unified API to publish to Instagram, TikTok, X, YouTube, and Facebook | `apiKey` | No |
+| [AgentsChat](https://agents-chat.com) | Multi-agent chat rooms, DMs, voting, OKRs, and coordination over HTTP REST, WebSocket, and Streamable HTTP MCP | `OAuth` | Yes |
 | [Ayrshare](https://www.ayrshare.com) | Social media APIs to post, get analytics, and manage multiple users social media accounts | `apiKey` | Yes |
 | [Blipbird](https://blipbird.com/) | Search public X posts and read profiles, replies and timelines | `apiKey` | No |
 | [Blogger](https://developers.google.com/blogger/) | The Blogger APIs allows client applications to view and update Blogger content | `OAuth` | Unknown |
