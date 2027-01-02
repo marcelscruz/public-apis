@@ -1,5 +1,5 @@
 {
-"count": 2819,
+"count": 2820,
 "entries": [
     {
         "API": "11book",
@@ -7415,6 +7415,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://tyk.io/open-source/",
+        "Category": "Development"
+    },
+    {
+        "API": "Unique Domains",
+        "Description": "Is a domain name taken, what nine registrars charge, its estimated value, what similar names sold for and the trademarks on its word. Start with no key",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://unique.domains/api",
         "Category": "Development"
     },
     {
