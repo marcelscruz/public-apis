@@ -1,5 +1,5 @@
 {
-"count": 2827,
+"count": 2828,
 "entries": [
     {
         "API": "11book",
@@ -21479,6 +21479,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://carlistapi.com/",
+        "Category": "Vehicle"
+    },
+    {
+        "API": "Car2DB",
+        "Description": "Car makes, models, generations, trims, specifications and equipment worldwide",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://car2db.com/api/",
         "Category": "Vehicle"
     },
     {
