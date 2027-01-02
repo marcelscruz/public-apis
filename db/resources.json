@@ -1,5 +1,5 @@
 {
-"count": 2839,
+"count": 2840,
 "entries": [
     {
         "API": "11book",
@@ -18143,6 +18143,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://docs.bannerandbooth.com/reference/api",
+        "Category": "Shopping"
+    },
+    {
+        "API": "Barcode Report",
+        "Description": "Validate UPC, EAN, GTIN and ISBN-10 codes and retrieve product summaries with source evidence",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://barcode.report/",
         "Category": "Shopping"
     },
     {
