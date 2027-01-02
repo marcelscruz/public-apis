@@ -1,5 +1,5 @@
 {
-"count": 2828,
+"count": 2829,
 "entries": [
     {
         "API": "11book",
@@ -8111,6 +8111,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://paperclean.ip1.cc/api/docs",
+        "Category": "Documents & Productivity"
+    },
+    {
+        "API": "paperplane",
+        "Description": "Send real letters by US mail: post text or a PDF, get it printed and mailed through USPS. Free sandbox, no key needed",
+        "Auth": "",
+        "Cors": "no",
+        "Link": "https://sendpaperplane.com",
         "Category": "Documents & Productivity"
     },
     {
