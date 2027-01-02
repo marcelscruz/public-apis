@@ -1216,6 +1216,7 @@
 | [Optiic](https://optiic.dev) | OCR API that extracts text from images and PDFs, sent as a file or a URL, with optional translation of the result | `apiKey` | Yes |
 | [pagespool](https://pagespool.com) | Hosted Docling, MarkItDown, WeasyPrint, Gotenberg, OCRmyPDF, veraPDF and EPUBCheck; free tier | `apiKey` | Unknown |
 | [PandaDoc](https://developers.pandadoc.com) | DocGen and eSignatures API | `apiKey` | No |
+| [Paper Size](https://iphonedocumentscanner.com/paper-size-api) | Paper and envelope sizes in mm, inches, PDF points and pixels at any DPI, plus the print size of a photo | No | Yes |
 | [PaperClean](https://paperclean.ip1.cc/api/docs) | Clean document photos for printing, remove shadows and fix lighting | `apiKey` | Yes |
 | [paperplane](https://sendpaperplane.com) | Send real letters by US mail: post text or a PDF, get it printed and mailed through USPS. Free sandbox, no key needed | No | No |
 | [Paraphrase Text API](https://apyhub.com/utility/sharpapi-paraphrase-text) | The Paraphrase Text Generator API generates a paraphrased version of the provided text | `apiKey` | Yes |
