@@ -1,5 +1,5 @@
 {
-"count": 2845,
+"count": 2846,
 "entries": [
     {
         "API": "11book",
@@ -6007,6 +6007,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://docs.databricks.com/dev-tools/api/latest/index.html",
+        "Category": "Development"
+    },
+    {
+        "API": "DataRoute",
+        "Description": "Query public social posts, domain records, web pages and search results with one API key",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://dataroute.dev/",
         "Category": "Development"
     },
     {
