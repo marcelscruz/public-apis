@@ -3145,7 +3145,6 @@
 | [MakeAIVideo](https://makeaivideo.ai) | Turn a prompt or script into a finished short-form video with AI voiceover, scenes, captions and music through a REST API | `apiKey` | No |
 | [Marly Studio](https://marly.studio) | Turn Twitch, Kick, Rumble, or uploaded videos into captioned 9:16 clips via REST API and hosted MCP server | `apiKey` | No |
 | [MCU Countdown](https://github.com/DiljotSG/MCU-Countdown) | A Countdown to the next MCU Film | No | Yes |
-| [MesSeances](https://messeances.fr) | Showtimes for about 1,500 cinemas in France, with languages, formats and booking links. Search by city, location, film or time slot | No | No |
 | [Movie Quote](https://github.com/F4R4N/movie-quote/) | Random Movie and Series Quotes | No | Yes |
 | [Mutator](https://mutator.app) | Make short vertical videos, photo slideshows and product photos for TikTok and Instagram from a product photo or website | `apiKey` | No |
 | [Mux](https://www.mux.com/) | Mux Video is an API that enables developers to build unique live and on-demand video experiences | `apiKey` | Unknown |
