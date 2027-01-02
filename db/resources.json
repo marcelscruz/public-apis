@@ -1,5 +1,5 @@
 {
-"count": 2831,
+"count": 2832,
 "entries": [
     {
         "API": "11book",
@@ -3583,6 +3583,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://holidayapi.com/",
+        "Category": "Calendar"
+    },
+    {
+        "API": "India Market Holidays",
+        "Description": "NSE, BSE, MCX and RBI bank holidays for India, plus business-day and settlement dates",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://marketholidays.in",
         "Category": "Calendar"
     },
     {
