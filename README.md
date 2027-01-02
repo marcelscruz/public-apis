@@ -2002,6 +2002,7 @@
 | [FoodData Central](https://fdc.nal.usda.gov/) | National Nutrient Database for Standard Reference | `apiKey` | Unknown |
 | [Health Vietnam](https://healthvietnam.com/en/ai-agent) | Medical search, 60 clinical calculators, 52 health quizzes, and 134,700+ Vietnam medical facilities | No | Yes |
 | [Healthcare.gov](https://www.healthcare.gov/developers/) | Educational content about the US Health Insurance Marketplace | No | Unknown |
+| [HealthCoverCompare](https://healthcovercompare.com.au) | Free Australian private health insurance (47 funds), 2026-27 ATO MLS/rebate, Medicare MBS & OSHC JSON API | No | Yes |
 | [Humanitarian Data Exchange](https://data.humdata.org/) | Humanitarian Data Exchange (HDX) is open platform for sharing data across crises and organisations | No | Unknown |
 | [Infermedica](https://developer.infermedica.com/docs/) | NLP based symptom checker and patient triage API for health diagnosis from text | `apiKey` | Yes |
 | [LabTestInsight](https://labtestinsight.com/api/) | Open CC BY 4.0 cash-pay US Quest & Labcorp blood test price index across 61 tests and 16 providers | No | Yes |
