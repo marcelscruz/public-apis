@@ -500,6 +500,7 @@
 | [CompanyEnrich](https://companyenrich.com) | API for B2B company data enrichment, domain enrichment, and website enrichment | `apiKey` | Yes |
 | [Competitor Ads Analyzer](https://rapidapi.com/awalbawal/api/competitor-ads-analyzer-winners-angles-gaps) | Find long-running ads, selling angles and gaps in Meta Ad Library data you send. Free tier: 20 requests a month | `apiKey` | Yes |
 | [Crustdata](https://docs.crustdata.com) | People and company data covering profiles, headcount, funding and contacts | `apiKey` | Yes |
+| [Data Galactica](https://datagalactica.com) | Company and people data with permanent IDs for verification, prospect search, CRM enrichment and due diligence | `apiKey` | Yes |
 | [DataToll](https://datatoll.app) | Free commercial web data API and MCP gateway for Google Ads, ATS jobs, Shopify stores, YouTube transcripts, app reviews, patents, and UK filings | No | No |
 | [Deedz](https://www.deedz.fr) | French company, director and trademark autocomplete with SIREN, SIRET, VAT number and activity | `apiKey` | Yes |
 | [Derrick](https://derrick-app.com) | B2B contact and company enrichment: verified work emails, mobile numbers, firmographics, technologies in use and hiring signals | `apiKey` | No |
