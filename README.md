@@ -169,6 +169,7 @@
 | [ImageTo3D](https://image-to-3d.app/docs) | Image-to-3D generation REST API: submit a photo or image URL, poll the job, and download an editable GLB mesh; credit-based with free trial credits, OpenAPI 3.1 spec published | `apiKey` | No |
 | [Imagga](https://imagga.com/) | Image Recognition Solutions like Tagging, Visual Search, NSFW moderation | `apiKey` | Unknown |
 | [Inferdo](https://rapidapi.com/user/inferdo) | Computer Vision services like Facial detection, Image labeling, NSFW classification | `apiKey` | Unknown |
+| [Inference Watch](https://inference.watch) | Keyless OpenAPI 3.1 REST and MCP API for 137 decentralized AI networks: live 24h token throughput, verified model pricing, TTFT, tok/s, TEE and anomalies | No | No |
 | [Inola](https://inola.ai) | Specialized AI models through one API, each trained for a task and returning structured outputs instead of free text. Low-cost inference, free plan. | `apiKey` | No |
 | [Irisnet](https://irisnet.de/api/) | Realtime content moderation API that blocks or blurs unwanted images in real-time | `apiKey` | Yes |
 | [isGenAI](https://isgenai.com) | Check images, text and URLs for recorded evidence of AI use, such as C2PA Content Credentials, IPTC AI labels and saved prompts | No | No |
