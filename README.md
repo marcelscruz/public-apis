@@ -730,6 +730,7 @@
 | [KuCoin](https://docs.kucoin.com/) | Cryptocurrency Trading Platform | `apiKey` | Unknown |
 | [MadeOnSol](https://madeonsol.com) | Real-time Solana and Robinhood Chain data - KOL trades, deployer reputation, token risk, DEX streams | `apiKey` | Yes |
 | [MarsEdge](https://marsedge.vip) | Perpetual futures cross-exchange spreads, funding rates and net PnL simulations | No | Yes |
+| [Market Structure x402 API](https://github.com/judgementalgrey/x402-market-api) | Pre-computed crypto market structure signals (EMA 20/50, ATR, volume z-score, sweeps, FVG, MTF bias) via HTTP 402 USDC on Base Mainnet. | No | Unknown |
 | [Melega Space](https://www.melega.space/) | Public beta reads for Web3 project discovery, with an endpoint catalogue and platform status | No | Yes |
 | [Memecoin API](https://memecoinapi.com) | Real-time Solana (pump.fun, Meteora, Raydium) and 75+ chain memecoin launches, bonding curves, holders, safety scores, and wallet PnL | `apiKey` | Yes |
 | [Mempool](https://mempool.space/api) | Bitcoin API Service focusing on the transaction fee | No | No |
