@@ -1,5 +1,5 @@
 {
-"count": 2820,
+"count": 2821,
 "entries": [
     {
         "API": "11book",
@@ -10671,6 +10671,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://github.com/surhud004/Foodish#readme",
+        "Category": "Food & Drink"
+    },
+    {
+        "API": "HealthyFastFood",
+        "Description": "Verified restaurant menu nutrition, calories, macros, allergens, and swaps across 380+ chains in 6 countries",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://healthyfastfood.org/developers",
         "Category": "Food & Drink"
     },
     {
