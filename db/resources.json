@@ -1,5 +1,5 @@
 {
-"count": 2821,
+"count": 2822,
 "entries": [
     {
         "API": "11book",
@@ -6055,6 +6055,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://extendsclass.com/json-storage.html",
+        "Category": "Development"
+    },
+    {
+        "API": "FetchFox",
+        "Description": "Build reusable web scrapers from example URLs and field descriptions for fast, low-cost repeat runs. Get JSON records with source citations.",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://fetchfox.ai/",
         "Category": "Development"
     },
     {
