@@ -1,5 +1,5 @@
 {
-"count": 2825,
+"count": 2826,
 "entries": [
     {
         "API": "11book",
@@ -20935,6 +20935,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://doc.navitia.io/",
+        "Category": "Transportation"
+    },
+    {
+        "API": "NuboTrip",
+        "Description": "Global visa rules, digital arrival portals, power plugs & EU261 travel dossiers",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://nubotrip.com/openapi.json",
         "Category": "Transportation"
     },
     {
