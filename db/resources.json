@@ -1,5 +1,5 @@
 {
-"count": 2836,
+"count": 2837,
 "entries": [
     {
         "API": "11book",
@@ -9791,6 +9791,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://eunormia.com",
+        "Category": "Finance"
+    },
+    {
+        "API": "ExecScout",
+        "Description": "S&P 500 director elections, shareholder votes on executive pay, CEO changes and shared board seats from SEC filings",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://execscout.org",
         "Category": "Finance"
     },
     {
