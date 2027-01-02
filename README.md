@@ -2234,6 +2234,7 @@
 | [Gainful](https://gainful.dev) | US pay and employment facts by occupation, industry and place from BLS OEWS May 2025 and QCEW 2025, over REST and MCP, with source and status on every value | `apiKey` | No |
 | [Generate Link Preview (including checking for malicious links)](https://apyhub.com/utility/link-preview) | Fetches metadata from any URL passed to it, including Open Graph tags. | `apiKey` | Yes |
 | [GENESIS](https://www.destatis.de/EN/Service/OpenData/api-webservice.html) | Federal Statistical Office Germany | `OAuth` | Unknown |
+| [GiftBack](https://joingiftback.com) | Free no-auth Streamable HTTP MCP API (14 tools) and CC BY 4.0 datasets for US baby, wedding & doula registry fees, perks, and gift exchange planning | No | Yes |
 | [GlobalVisions Agent Data](https://globalvisions.it/agent-data/) | Structured JSON feeds for SEC EDGAR, EU TED tenders, DeFiLlama, Polymarket, ECB FX, US Treasury, Federal Register, ClinicalTrials, openFDA & CISA KEV | `apiKey` | Yes |
 | [InfraNode](https://infranode.dev) | Unified German city open data: weather, air quality, EV chargers, transit, demographics | No | Yes |
 | [Joshua Project](https://api.joshuaproject.net/) | People groups of the world with the fewest followers of Christ | `apiKey` | Unknown |
