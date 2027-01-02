@@ -119,6 +119,7 @@
 | [APIClaw](https://apiclaw.biz) | Flat-rate OpenAI-compatible gateway for Claude, GPT, DeepSeek, Qwen, Kimi and GLM models | `apiKey` | Yes |
 | [APIModels](https://apimodels.app) | OpenAI-compatible API for 150+ image, video, audio and LLM models: automatic channel failover, failed calls not billed, most prices below official rates | `apiKey` | Yes |
 | [ApiRuna](https://apiruna.ai/) | Unified pay-as-you-go AI model API for developers in Russia, compatible with OpenAI and Anthropic protocols, for Claude Code and Codex | `apiKey` | Yes |
+| [AskCrawl](https://www.askcrawl.com/) | Ask ChatGPT, Gemini, Perplexity, Google AI Mode, Doubao, DeepSeek or Qwen on its website or app and get the answer and its sources as JSON | `apiKey` | No |
 | [AskPull](https://askpull.app) | Answers, sources and citations from Doubao, DeepSeek, ChatGPT, Gemini and other AI platforms, paid per valid answer | `apiKey` | No |
 | [AssetFeed](https://assetfeed.com) | Embedding, reranking, OCR and AI text detection models behind one API key, plus market data over remote MCP | `apiKey` | No |
 | [Atlara](https://atlara.ai) | Local-first, OpenAI-compatible AI API: open models (DeepSeek, GLM, Qwen) plus Claude, GPT and Gemini with one key, prepaid credits | `apiKey` | Yes |
