@@ -1,5 +1,5 @@
 {
-"count": 2842,
+"count": 2843,
 "entries": [
     {
         "API": "11book",
@@ -14255,6 +14255,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://bebee.com/ai-apps",
+        "Category": "Jobs"
+    },
+    {
+        "API": "BellAveGo",
+        "Description": "Open US finance, law and real estate jobs from employers' career sites, via a keyless remote MCP server and CSV feed",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://www.bellavego.com",
         "Category": "Jobs"
     },
     {
