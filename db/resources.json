@@ -1,5 +1,5 @@
 {
-"count": 2838,
+"count": 2839,
 "entries": [
     {
         "API": "11book",
@@ -5103,6 +5103,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://realmarketapi.com/docs",
+        "Category": "Currency Exchange"
+    },
+    {
+        "API": "SendMoneyCompare",
+        "Description": "Money transfer quotes from banks and transfer services after fees, and mid-market rate history",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://sendmoneycompare.com",
         "Category": "Currency Exchange"
     },
     {
