@@ -1086,6 +1086,7 @@
 | [ScreenshotAPI.net](https://screenshotapi.net/) | Create pixel-perfect website screenshots | `apiKey` | Yes |
 | [Screenshotbase](https://screenshotbase.com/) | Screenshot API, 1000 free requests per month | `apiKey` | Yes |
 | [ScreenshotOne.com](https://screenshotone.com/) | Convert URLs, HTML, or Markdown into PNG, JPEG, WebP, or PDF with a simple screenshot API | `apiKey` | Yes |
+| [ScreenshotRun](https://screenshotrun.com) | Capture any public web page as PNG, JPEG or WebP, with full-page shots and custom viewports. 200 free screenshots a month | `apiKey` | Yes |
 | [Scrnify](https://scrnify.com/docs) | Screenshot and video capture API to transform any URL into high-quality images and recordings | `apiKey` | Yes |
 | [SearchApi](https://www.searchapi.io/) | Real-Time Google SERP API | `apiKey` | No |
 | [Searlo](https://searlo.tech) | Live data API: search results pages with the AI Overview, news, maps, shopping, and ChatGPT, Gemini and Copilot answers with their sources, as JSON | `apiKey` | No |
