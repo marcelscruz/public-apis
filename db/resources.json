@@ -1,5 +1,5 @@
 {
-"count": 2832,
+"count": 2833,
 "entries": [
     {
         "API": "11book",
@@ -15319,6 +15319,14 @@
         "Auth": "",
         "Cors": "yes",
         "Link": "https://argentinadatos.com/",
+        "Category": "Open Data"
+    },
+    {
+        "API": "Atlas Anatolia",
+        "Description": "Global archaeological sites in GeoJSON and CSV with Pleiades IDs, eras, UNESCO flags, and MCP",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://atlasanatolia.com/open-data",
         "Category": "Open Data"
     },
     {
