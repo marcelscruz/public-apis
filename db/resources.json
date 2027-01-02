@@ -16459,7 +16459,7 @@
     },
     {
         "API": "PlaceCall",
-        "Description": "Voice AI agent that phones US businesses for bookings, appointments and quotes, gets through IVR menus and holds, and returns the outcome and transcript",
+        "Description": "Voice AI agent that phones businesses in the US, UK, Canada, Australia and 25+ more countries for bookings and quotes, and returns the outcome and transcript",
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://voygr.tech/placecall/",
