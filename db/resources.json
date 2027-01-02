@@ -1,5 +1,5 @@
 {
-"count": 2829,
+"count": 2830,
 "entries": [
     {
         "API": "11book",
@@ -16391,6 +16391,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://diotp.diorbit.com",
+        "Category": "Phone"
+    },
+    {
+        "API": "Faraz SMS",
+        "Description": "Send transactional SMS, OTP verification codes, and pattern-based alerts via REST API with OpenAPI spec and MCP server",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://farazsms.com",
         "Category": "Phone"
     },
     {
