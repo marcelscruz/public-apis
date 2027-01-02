@@ -1,5 +1,5 @@
 {
-"count": 2843,
+"count": 2844,
 "entries": [
     {
         "API": "11book",
@@ -1047,6 +1047,14 @@
         "Auth": "apiKey",
         "Cors": "yes",
         "Link": "https://sparkray.ai",
+        "Category": "AI"
+    },
+    {
+        "API": "SpideyData",
+        "Description": "Web data, scraping, SERP, Reddit, YouTube, and MCP API for AI agents (free tier: 1,000 credits/mo)",
+        "Auth": "apiKey",
+        "Cors": "yes",
+        "Link": "https://kieapi.com",
         "Category": "AI"
     },
     {
