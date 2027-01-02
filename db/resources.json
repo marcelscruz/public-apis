@@ -1,5 +1,5 @@
 {
-"count": 2817,
+"count": 2818,
 "entries": [
     {
         "API": "11book",
@@ -17863,6 +17863,14 @@
         "Auth": "apiKey",
         "Cors": "unknown",
         "Link": "https://spyse-dev.readme.io/reference/quick-start",
+        "Category": "Security"
+    },
+    {
+        "API": "Sumlator",
+        "Description": "Free zero-auth web stack, DNS, backlink, reverse IP, and passive CVE telemetry API across 6.6M+ sites and 19.39M+ ranked domains",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://sumlator.com",
         "Category": "Security"
     },
     {
