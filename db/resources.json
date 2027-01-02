@@ -1,5 +1,5 @@
 {
-"count": 2841,
+"count": 2842,
 "entries": [
     {
         "API": "11book",
@@ -1159,6 +1159,14 @@
         "Auth": "apiKey",
         "Cors": "no",
         "Link": "https://translatemyimage.com",
+        "Category": "AI"
+    },
+    {
+        "API": "Trellis 2",
+        "Description": "Image-to-3D generation REST API: send an image URL, poll the task, and download a GLB 3D model; credit-based billing with dashboard-issued API keys",
+        "Auth": "apiKey",
+        "Cors": "no",
+        "Link": "https://trellis2.app/docs",
         "Category": "AI"
     },
     {
