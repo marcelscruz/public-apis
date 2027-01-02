@@ -2969,6 +2969,7 @@
 | [Carrier Ledger](https://carrierledger.steellantern.com) | FMCSA carrier records with authority, insurance and suspension notices, and daily change alerts for brokers | `apiKey` | Unknown |
 | [Community Transit](https://github.com/transitland/transitland-datastore/blob/master/README.md#api-endpoints) | Transitland API | No | Unknown |
 | [CTS](https://api.cts-strasbourg.eu/) | CTS Realtime API | `apiKey` | Yes |
+| [Deutsche Kfz-Daten](https://hamo-png.github.io/deutsche-kfz-daten/) | Free keyless JSON API for all 413 German vehicle registration offices (8,205 postal codes), 769 official license plate codes, and 2027 holidays | No | Yes |
 | [DOT Verdict](https://dotverdict.com) | US FMCSA USDOT and MC carrier authority, active BMC-91X insurance filings, OSHA citations and USCG vessel lookups | No | Yes |
 | [EVStationData](https://evstationdata.com) | Public EV charging stations in Europe, North America and beyond, with plugs, power, prices and live availability where reported | `apiKey` | Yes |
 | [facha](https://docs.api.facha.dev/) | Aircraft Tracking, AIS Ship Tracking, Temporary Email Detection, IP GeoLocation, Package Tracking | No | Unknown |
