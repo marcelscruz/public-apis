@@ -1,5 +1,5 @@
 {
-"count": 2815,
+"count": 2816,
 "entries": [
     {
         "API": "11book",
@@ -3119,6 +3119,14 @@
         "Auth": "",
         "Cors": "unknown",
         "Link": "https://markerapi.com",
+        "Category": "Business"
+    },
+    {
+        "API": "MarketScope",
+        "Description": "Query live SaaS pricing, App Store, Google Play and Chrome extension market data via REST, OpenAPI and MCP; 2 free calls/day without a key, optional API key",
+        "Auth": "",
+        "Cors": "yes",
+        "Link": "https://marketscope.windseed.app",
         "Category": "Business"
     },
     {
